@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Animação: sistema SaaS sendo construído</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="eb50c8e6-572c-49aa-801d-5f2de6ef8cc0" data-page="SaasAnimado.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/oncall/tokens.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+.e{opacity:1;outline:2px solid transparent;outline-offset:3px;animation-duration:10s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.22,1,.36,1)}
+.e1{animation-name:a1}.e2{animation-name:a2}.e3{animation-name:a3}.e4{animation-name:a4}.e5{animation-name:a5}.e6{animation-name:a6}.e7{animation-name:a7}.e8{animation-name:a8}.e9{animation-name:a9}
+@keyframes a1{0%,8%{opacity:0;transform:scale(.94)}9%{opacity:1;transform:none;outline-color:#16a34a}15%,92%{opacity:1;outline-color:transparent}97%,100%{opacity:0}}
+@keyframes a2{0%,16%{opacity:0;transform:scale(.9)}17%{opacity:1;transform:none;outline-color:#16a34a}23%,92%{opacity:1;outline-color:transparent}97%,100%{opacity:0}}
+@keyframes a3{0%,26%{opacity:0;transform:translateY(12px)}27%{opacity:1;transform:none;outline-color:#16a34a}33%,92%{opacity:1;outline-color:transparent}97%,100%{opacity:0}}
+@keyframes a4{0%,34%{opacity:0;transform:translateY(10px)}35%{opacity:1;transform:none;outline-color:#16a34a}40%,92%{opacity:1;outline-color:transparent}97%,100%{opacity:0}}
+@keyframes a5{0%,40%{opacity:0;transform:scale(.9)}41%{opacity:1;transform:none;outline-color:#16a34a}46%,92%{opacity:1;outline-color:transparent}97%,100%{opacity:0}}
+@keyframes a6{0%,48%{opacity:0;transform:translateY(16px)}49%{opacity:1;transform:none;outline-color:#16a34a}54%,92%{opacity:1;outline-color:transparent}97%,100%{opacity:0}}
+@keyframes a7{0%,54%{opacity:0;transform:translateY(16px)}55%{opacity:1;transform:none;outline-color:#16a34a}60%,92%{opacity:1;outline-color:transparent}97%,100%{opacity:0}}
+@keyframes a8{0%,60%{opacity:0;transform:translateY(16px)}61%{opacity:1;transform:none;outline-color:#16a34a}66%,92%{opacity:1;outline-color:transparent}97%,100%{opacity:0}}
+@keyframes a9{0%,72%{opacity:0;transform:translateY(-14px) scale(.92)}74%,92%{opacity:1;transform:none}97%,100%{opacity:0}}
+.cur{position:absolute;left:0;top:0;z-index:20;animation:cur 10s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes cur{0%{transform:translate(600px,360px)}8%{transform:translate(160px,150px)}16%{transform:translate(240px,250px)}26%{transform:translate(240px,385px)}34%{transform:translate(240px,480px)}40%{transform:translate(240px,630px)}48%{transform:translate(720px,170px)}54%{transform:translate(700px,450px)}60%{transform:translate(990px,450px)}68%,92%{transform:translate(860px,90px)}100%{transform:translate(600px,360px)}}
+@media (prefers-reduced-motion:reduce){.e,.cur{animation:none}.cur{display:none}}
+.w{border-radius:28px;color:#fff;padding:22px;box-sizing:border-box;box-shadow:0 18px 40px rgba(60,40,120,.18)}
+.ios{font-family:-apple-system,'SF Pro Display',Inter,sans-serif}
+</style>
+</helmet>
+<div class="ios" style="width:1200px;height:720px;position:relative;overflow:hidden;background:#ffffff;color:#1c1c1e">
+<div style="position:absolute;inset:0;background:radial-gradient(circle at 12% 20%,rgba(255,149,0,.16),transparent 35%),radial-gradient(circle at 88% 12%,rgba(175,82,222,.16),transparent 38%),radial-gradient(circle at 70% 92%,rgba(0,122,255,.14),transparent 40%);filter:blur(10px)"></div>
+<div style="position:absolute;left:420px;top:20px;width:750px;height:680px;border-radius:24px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border:1px solid rgba(0,0,0,.06);box-shadow:0 24px 60px rgba(30,30,60,.12);overflow:hidden">
+<div style="height:46px;display:flex;align-items:center;gap:8px;padding:0 16px;border-bottom:1px solid rgba(0,0,0,.06)"><span style="width:11px;height:11px;border-radius:99px;background:#FF5F57"></span><span style="width:11px;height:11px;border-radius:99px;background:#FEBC2E"></span><span style="width:11px;height:11px;border-radius:99px;background:#28C840"></span><span style="margin-left:14px;font-size:13px;font-weight:600">Fluxo · Painel</span><span style="margin-left:auto;background:rgba(0,0,0,.05);border-radius:10px;padding:5px 12px;font-size:12px;color:#8e8e93">Buscar…</span></div>
+<div style="position:absolute;left:0;top:46px;bottom:0;width:140px;border-right:1px solid rgba(0,0,0,.06);padding:16px 12px;display:flex;flex-direction:column;gap:6px;font-size:13px;color:#3a3a3c"><span style="background:#007AFF;color:#fff;border-radius:10px;padding:7px 10px;font-weight:600">Painel</span><span style="padding:7px 10px">Agenda</span><span style="padding:7px 10px">Clientes</span><span style="padding:7px 10px">Vendas</span><span style="padding:7px 10px">Estoque</span><span style="padding:7px 10px">Automações</span><span style="padding:7px 10px">Relatórios</span></div>
+</div>
+
+<div style="position:absolute;left:80px;top:40px;width:310px;height:640px;background:#111;border-radius:56px;padding:10px;box-sizing:border-box;box-shadow:0 30px 60px rgba(0,0,0,.25)">
+<div style="position:relative;width:100%;height:100%;border-radius:46px;background:#F2F2F7;overflow:hidden;padding:54px 14px 0;box-sizing:border-box">
+<div style="position:absolute;left:50%;top:12px;transform:translateX(-50%);width:96px;height:28px;border-radius:999px;background:#000"></div>
+<div style="position:absolute;left:24px;top:16px;font-size:13px;font-weight:600">9:41</div>
+
+<div class="e e1"><div style="font-size:12px;color:#8e8e93">Segunda, 22 de dezembro</div><div style="font-size:30px;font-weight:700;letter-spacing:-.02em">Fluxo</div></div>
+
+<div class="e e2" style="margin-top:10px;background:#fff;border-radius:20px;padding:12px;display:flex;align-items:center;gap:12px">
+<svg width="74" height="74" viewBox="0 0 74 74"><circle cx="37" cy="37" r="32" fill="none" stroke="#ffd5dc" stroke-width="8"></circle><circle cx="37" cy="37" r="32" fill="none" stroke="#FF2D55" stroke-width="8" stroke-linecap="round" stroke-dasharray="160 201" transform="rotate(-90 37 37)"></circle><circle cx="37" cy="37" r="21" fill="none" stroke="#d6f5dc" stroke-width="8"></circle><circle cx="37" cy="37" r="21" fill="none" stroke="#34C759" stroke-width="8" stroke-linecap="round" stroke-dasharray="100 132" transform="rotate(-90 37 37)"></circle></svg>
+<div style="font-size:12px;line-height:1.35"><b style="font-size:14px">Meta do mês</b><br><span style="color:#FF2D55">● Vendas 78%</span><br><span style="color:#34C759">● Clientes 76%</span></div></div>
+
+<div class="e e3" style="margin-top:10px;display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<div style="border-radius:18px;padding:12px;color:#fff;background:linear-gradient(135deg,#007AFF,#5AC8FA)"><div style="font-size:11px;opacity:.9">Agendamentos</div><div style="font-size:26px;font-weight:700">24</div></div>
+<div style="border-radius:18px;padding:12px;color:#fff;background:linear-gradient(135deg,#FF9500,#FF2D55)"><div style="font-size:11px;opacity:.9">Novos clientes</div><div style="font-size:26px;font-weight:700">9</div></div></div>
+
+<div class="e e4" style="margin-top:10px;display:flex;flex-direction:column;gap:6px"><div style="font-size:13px;font-weight:600">Próximos</div>
+<div style="display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:9px 10px"><span style="width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#AF52DE,#5856D6);flex:none"></span><span style="flex:1;font-size:12px;line-height:1.25"><b>Corte e barba</b><br><span style="color:#8e8e93">10:30 · Rafael</span></span><span style="color:#c7c7cc">›</span></div><div style="display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:9px 10px"><span style="width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#34C759,#30D158);flex:none"></span><span style="flex:1;font-size:12px;line-height:1.25"><b>Entrega confirmada</b><br><span style="color:#8e8e93">11:00 · Pedido 482</span></span><span style="color:#c7c7cc">›</span></div><div style="display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:9px 10px"><span style="width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#FF9500,#FFCC00);flex:none"></span><span style="flex:1;font-size:12px;line-height:1.25"><b>Pagamento recebido</b><br><span style="color:#8e8e93">Pix · agora</span></span><span style="color:#c7c7cc">›</span></div></div>
+
+<div class="e e5" style="position:absolute;left:12px;right:12px;bottom:12px;height:58px;border-radius:24px;background:rgba(255,255,255,.75);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);display:flex;justify-content:space-around;align-items:center;font-size:10px;color:#8e8e93;box-shadow:0 6px 18px rgba(0,0,0,.08)"><span style="color:#007AFF;font-weight:600">● Início</span><span>Agenda</span><span>Vendas</span><span>Ajustes</span></div>
+</div></div>
+
+<div class="e e6 w" style="position:absolute;left:580px;top:110px;width:570px;height:250px;background:linear-gradient(135deg,#5856D6,#AF52DE 55%,#FF2D55)">
+<div style="font-size:14px;opacity:.9">Faturamento do mês</div>
+<div style="font-size:46px;font-weight:700;letter-spacing:-.02em">R$ 48,2 mil <span style="font-size:18px;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 10px;vertical-align:middle">▲ 18%</span></div>
+<svg width="520" height="110" viewBox="0 0 610 110" preserveAspectRatio="none" style="margin-top:6px"><path d="M0 90 C60 80 90 95 140 70 S230 60 280 52 S380 70 430 40 S530 30 610 8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"></path><path d="M0 90 C60 80 90 95 140 70 S230 60 280 52 S380 70 430 40 S530 30 610 8 L610 110 L0 110Z" fill="rgba(255,255,255,.16)"></path></svg></div>
+
+<div class="e e7 w" style="position:absolute;left:580px;top:380px;width:275px;height:230px;background:linear-gradient(135deg,#FF9500,#FF2D55)">
+<div style="font-size:14px;opacity:.9">Estoque</div><div style="font-size:26px;font-weight:700;margin-bottom:12px">3 itens acabando</div>
+<div style="display:flex;align-items:flex-end;gap:10px;height:90px"><div style="flex:1;height:80%;background:rgba(255,255,255,0.9);border-radius:8px"></div><div style="flex:1;height:55%;background:rgba(255,255,255,0.75);border-radius:8px"></div><div style="flex:1;height:30%;background:rgba(255,255,255,0.6);border-radius:8px"></div><div style="flex:1;height:65%;background:rgba(255,255,255,0.85);border-radius:8px"></div><div style="flex:1;height:20%;background:rgba(255,255,255,0.5);border-radius:8px"></div><div style="flex:1;height:45%;background:rgba(255,255,255,0.7);border-radius:8px"></div></div></div>
+
+<div class="e e8 w" style="position:absolute;left:875px;top:380px;width:275px;height:230px;background:linear-gradient(135deg,#34C759,#30B0C7)">
+<div style="font-size:14px;opacity:.9">Automação ativa</div><div style="font-size:38px;font-weight:700">132</div><div style="font-size:14px;opacity:.95">lembretes enviados sozinhos este mês</div>
+<div style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.22);border-radius:999px;padding:6px 12px;font-size:12px"><span style="width:8px;height:8px;border-radius:99px;background:#fff"></span>Rodando agora</div></div>
+
+<div class="e e9" style="position:absolute;left:600px;top:58px;width:530px;border-radius:22px;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);padding:12px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 14px 34px rgba(0,0,0,.14);z-index:5">
+<img src="./assets/e69838f941182da8daffd50422eca271.svg" alt="" style="width:36px;height:36px;border-radius:10px;background:#fff">
+<span style="flex:1;font-size:13px;line-height:1.35"><b>OnCall · Sistema no ar</b> <span style="color:#8e8e93">agora</span><br>Primeiro cliente agendou sozinho pelo app</span></div>
+
+<div class="cur" aria-hidden="true">
+<svg width="26" height="30" viewBox="0 0 26 30" style="display: block"><path d="M3 2 L3 24 L9 18.5 L13 27 L17 25 L13 16.5 L21 16.5 Z" fill="#0a0a0a" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"></path></svg>
+<span style="position: absolute; left: 20px; top: 24px; background: #166534; color: #ffffff; border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 600; white-space: nowrap">OnCall</span>
+</div>
+<p style="position:absolute;right:90px;bottom:14px;margin:0;font-size:12px;color:#6b6b70">*Sistema ilustrativo de um cliente fictício</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":720}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

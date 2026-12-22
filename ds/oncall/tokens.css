@@ -1,0 +1,94 @@
+/* OnCall Solution — generated from tokens.json */
+:root, [data-theme="light"] {
+  --surface: #ffffff; /* Fundo padrão de páginas, propostas e posts. A marca vive sobre o branco. */
+  --surface-alt: #f5f5f4; /* Faixas de seção, blocos de destaque suave e fundo de cards sobre surface. */
+  --line: #e4e4e2; /* Bordas de cards, divisórias e campos de formulário (decorativo, não carrega significado). */
+  --ink: #0a0a0a; /* Texto principal (o preto da marca), legível sobre surface e surface-alt. */
+  --ink-muted: #5c5c5c; /* Texto secundário, legendas e metadados, sobre surface e surface-alt. */
+  --contraste: #0a0a0a; /* Bloco sólido invertido: botão primário, faixa de chamada, rodapé, slab da capa. Sempre preto. */
+  --on-contraste: #ffffff; /* Texto e ícones sobre um preenchimento contraste (rótulo do botão primário). */
+  --online: #16a34a; /* O sinal de online, de plantão: o ponto do logo, o ponto das etiquetas, indicadores de status e a luz (glow-online) do botão primário e do hero. Nunca em texto, fundo grande ou preenchimento de botão. 3,3:1 sobre surface, 6:1 sobre contraste. */
+  --focus-ring: var(--ink); /* Anel de foco do teclado: 2px de surface e depois 2px de ink; alias de ink. */
+  --shadow-card: 0 8px 24px rgba(10, 10, 10, 0.06); /* Card de serviço em destaque; nunca em mais de um card por tela. */
+  --glow-online: 0 0 0 1px rgba(22, 163, 74, 0.35), 0 10px 32px rgba(22, 163, 74, 0.35); /* Luz verde do botão primário no hover e do anel do hero. Uma vez por tela. */
+}
+:root {
+  --space-1: 4px; /* Espaço entre ícone e texto. */
+  --space-2: 8px; /* Espaço interno de etiquetas. */
+  --space-3: 12px; /* Espaço entre elementos de um card. */
+  --space-4: 16px; /* Padding de botões na horizontal e de campos. */
+  --space-6: 24px; /* Padding de cards. */
+  --space-8: 32px; /* Espaço entre blocos de conteúdo. */
+  --space-12: 48px; /* Respiro entre seções de página. */
+  --space-16: 64px; /* Margem de capas e seções de abertura. */
+  --radius-sm: 8px; /* Campos, etiquetas e miniaturas. */
+  --radius-md: 14px; /* Botões e blocos pequenos. */
+  --radius-lg: 24px; /* Cards de serviço, blocos de capa e imagens. */
+  --radius-full: 999px; /* Pílulas e o anel do símbolo. */
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --text-hero: 700 96px/92px var(--font-display); /* Só o título do hero do site e capas de impacto. Uma vez por página; no celular, 52px/52px. */
+  --text-display: 700 56px/60px var(--font-display); /* Capa de site, capa de proposta, post de impacto. Uma vez por peça. */
+  --text-titulo: 600 36px/44px var(--font-display); /* Título de página, de slide e de seção principal. */
+  --text-subtitulo: 600 24px/32px var(--font-display); /* Subtítulos e nome de serviço em cards. */
+  --text-corpo-grande: 400 18px/28px var(--font-sans); /* Parágrafo de abertura e textos de landing page. */
+  --text-corpo: 400 16px/24px var(--font-sans); /* Texto padrão de propostas, sites e documentos. */
+  --text-rotulo: 500 14px/20px var(--font-sans); /* Botões, abas, etiquetas e campos. */
+  --text-legenda: 400 12px/16px var(--font-sans); /* Fontes, notas e rodapés, em ink-muted. */
+}
+.hero {
+  font-family: var(--font-display);
+  font-size: 96px;
+  line-height: 92px;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+.display {
+  font-family: var(--font-display);
+  font-size: 56px;
+  line-height: 60px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.titulo {
+  font-family: var(--font-display);
+  font-size: 36px;
+  line-height: 44px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.subtitulo {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.corpo-grande {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.corpo {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.rotulo {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.legenda {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+}

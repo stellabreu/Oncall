@@ -1,226 +1,590 @@
 <!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--surface:#ffffff;--surface-alt:#f5f5f4;--line:#e4e4e2;--ink:#0a0a0a;--ink-muted:#5c5c5c;--contraste:#0a0a0a;--on-contraste:#ffffff;--online:#16a34a;--focus-ring:#0a0a0a;--shadow-card:0 8px 24px rgba(10, 10, 10, 0.06);--glow-online:0 0 0 1px rgba(22, 163, 74, 0.35), 0 10px 32px rgba(22, 163, 74, 0.35);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-12:48px;--space-16:64px;--radius-sm:8px;--radius-md:14px;--radius-lg:24px;--radius-full:999px;--font-display:"Outfit", ui-sans-serif, system-ui, sans-serif;--font-sans:"Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;--text-hero:700 96px/92px var(--font-display);--text-display:700 56px/60px var(--font-display);--text-titulo:600 36px/44px var(--font-display);--text-subtitulo:600 24px/32px var(--font-display);--text-corpo-grande:400 18px/28px var(--font-sans);--text-corpo:400 16px/24px var(--font-sans);--text-rotulo:500 14px/20px var(--font-sans);--text-legenda:400 12px/16px var(--font-sans);}}</style>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OnCall Solution — IA de plantão para o seu negócio</title>
-  <meta name="description" content="Chatbot de WhatsApp, automação de processos e dashboards com IA para pequenas e médias empresas. Implantação, treinamento e suporte mensal. Juiz de Fora e todo o Brasil.">
-  <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:site_name" content="OnCall Solution">
-  <meta property="og:title" content="OnCall Solution — IA de plantão para o seu negócio">
-  <meta property="og:description" content="Atendimento no WhatsApp a qualquer hora, processos que andam sozinhos e seus números em uma tela.">
-  <meta property="og:image" content="/og-image.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="preload" href="/assets/fonts/sora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "OnCall Solution",
-    "description": "Soluções com inteligência artificial para pequenas e médias empresas: chatbot de WhatsApp, automação de processos, dashboards e mais.",
-    "areaServed": "BR",
-    "address": { "@type": "PostalAddress", "addressLocality": "Juiz de Fora", "addressRegion": "MG", "addressCountry": "BR" },
-    "founder": { "@type": "Person", "name": "Stella Abreu" }
-  }
-  </script>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sites, sistemas e automações que colocam seu negócio online de verdade.">
+<title>Site OnCall Solution</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="eb50c8e6-572c-49aa-801d-5f2de6ef8cc0" data-page="Main.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/oncall/tokens.css">
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&amp;family=Instrument+Serif:ital@1&amp;family=Fredoka:wght@600&amp;family=Anton&amp;family=Inter:wght@400;700&amp;family=Nunito:wght@400;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#0a0a0a;text-decoration:none}a:hover{color:#5c5c5c}.st{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:7px 14px;background:#ffffff;color:#5c5c5c;border:1px solid #e4e4e2;animation-duration:10s;animation-iteration-count:infinite}
+.st1{animation-name:s1}.st2{animation-name:s2}.st3{animation-name:s3}.st4{animation-name:s4}.st5{animation-name:s5}
+@keyframes s1{0%,7%{background:#ffffff;color:#5c5c5c}8%,15%{background:#0a0a0a;color:#ffffff}16%,100%{background:#ffffff;color:#5c5c5c}}
+@keyframes s2{0%,15%{background:#ffffff;color:#5c5c5c}16%,25%{background:#0a0a0a;color:#ffffff}26%,100%{background:#ffffff;color:#5c5c5c}}
+@keyframes s3{0%,25%{background:#ffffff;color:#5c5c5c}26%,46%{background:#0a0a0a;color:#ffffff}47%,100%{background:#ffffff;color:#5c5c5c}}
+@keyframes s4{0%,46%{background:#ffffff;color:#5c5c5c}47%,68%{background:#0a0a0a;color:#ffffff}69%,100%{background:#ffffff;color:#5c5c5c}}
+@keyframes s5{0%,71%{background:#ffffff;color:#5c5c5c}72%,94%{background:#0a0a0a;color:#ffffff}95%,100%{background:#ffffff;color:#5c5c5c}}
+@media (prefers-reduced-motion:reduce){.st{animation:none}}
+.glass{position:relative;overflow:hidden;background:linear-gradient(160deg,rgba(255,255,255,.9),rgba(232,235,238,.6));-webkit-backdrop-filter:blur(24px) saturate(150%);backdrop-filter:blur(24px) saturate(150%);border:2px solid rgba(255,255,255,.95);box-shadow:inset 0 0 28px rgba(255,255,255,.85),inset 0 1px 2px rgba(255,255,255,1),0 10px 34px rgba(10,10,10,.09)}
+.bigword{position:absolute;right:-6px;top:-14px;font-family:'Outfit',sans-serif;font-weight:700;font-size:84px;letter-spacing:-.04em;line-height:1;color:rgba(10,10,10,.05);pointer-events:none;user-select:none}
+.glass-dark{background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.04));-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 1px rgba(255,255,255,.22),0 10px 28px rgba(0,0,0,.35)}
+.serif{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:1.12em;letter-spacing:-0.01em}
+.hero-track{animation:heroSlide 20s cubic-bezier(.77,0,.18,1) infinite}
+@keyframes heroSlide{0%,47%{transform:translateX(0)}50%,97%{transform:translateX(-1200px)}100%{transform:translateX(0)}}
+.cap1{animation:cap1 20s infinite}.cap2{opacity:0;animation:cap2 20s infinite}
+@keyframes cap1{0%,47%{opacity:1}50%,97%{opacity:0}100%{opacity:1}}
+@keyframes cap2{0%,47%{opacity:0}50%,97%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.hero-track,.cap1,.cap2{animation:none}}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr !important}}
+.pf-cur{position:absolute;z-index:4;pointer-events:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+.pf-cv{animation:pfCv 12s ease-in-out infinite}
+@keyframes pfCv{0%,6%{left:62%;top:22%;transform:scale(1)}16%{left:14%;top:60%;transform:scale(1)}18%{transform:scale(.75)}20%,24%{left:14%;top:60%;transform:scale(1)}32%{left:69%;top:42%;transform:scale(1)}34%{transform:scale(.75)}36%,46%{left:69%;top:42%;transform:scale(1)}54%,90%{left:55%;top:70%}100%{left:62%;top:22%}}
+.pf-btn{animation:pfBtn 12s infinite}
+@keyframes pfBtn{0%,17%,22%,100%{transform:scale(1)}18%{transform:scale(.9)}}
+.pf-modal{opacity:0;animation:pfModal 12s infinite}
+@keyframes pfModal{0%,19%{opacity:0;visibility:hidden}21%,46%{opacity:1;visibility:visible}50%,100%{opacity:0;visibility:hidden}}
+.pf-toast{opacity:0;animation:pfToast 12s infinite}
+@keyframes pfToast{0%,34%{opacity:0;transform:translateY(6px)}36%,46%{opacity:1;transform:none}50%,100%{opacity:0}}
+.pf-buy{animation:pfBuy 12s infinite}
+@keyframes pfBuy{0%,33%,36%,100%{transform:scale(1)}34%{transform:scale(.88)}}
+.pf-ls{animation:pfLs 12s ease-in-out infinite}
+@keyframes pfLs{0%,52%{transform:translateY(0)}64%,88%{transform:translateY(-50%)}96%,100%{transform:translateY(0)}}
+.pf-ps{animation:pfLs 12s ease-in-out infinite}
+.pf-cb{animation:pfCb 12s ease-in-out infinite}
+@keyframes pfCb{0%,6%{left:58%;top:67px;transform:scale(1)}14%{left:22px;top:166px;transform:scale(1)}16%{transform:scale(.75)}18%,40%{left:22px;top:166px;transform:scale(1)}48%{left:22px;top:191px;transform:scale(1)}50%{transform:scale(.75)}52%,72%{left:22px;top:191px;transform:scale(1)}80%{left:22px;top:67px;transform:scale(1)}82%{transform:scale(.75)}84%,100%{left:22px;top:67px;transform:scale(1)}}
+.bp-b,.bp-c{opacity:0}.mi-a{background:#E8742A;color:#fff}
+.bp{animation:12s infinite}
+.bp-a{animation-name:bpA}.bp-b{animation-name:bpB}.bp-c{animation-name:bpC}
+@keyframes bpA{0%,15%{opacity:1}17%,81%{opacity:0}83%,100%{opacity:1}}
+@keyframes bpB{0%,15%{opacity:0;transform:translateY(6px)}17%,49%{opacity:1;transform:none}51%,100%{opacity:0}}
+@keyframes bpC{0%,49%{opacity:0;transform:translateY(6px)}51%,81%{opacity:1;transform:none}83%,100%{opacity:0}}
+.mi{animation:12s infinite}
+.mi-a{animation-name:miA}.mi-b{animation-name:miB}.mi-c{animation-name:miC}
+@keyframes miA{0%,15%{background:#E8742A;color:#fff}17%,81%{background:transparent;color:inherit}83%,100%{background:#E8742A;color:#fff}}
+@keyframes miB{0%,15%{background:transparent;color:inherit}17%,49%{background:#E8742A;color:#fff}51%,100%{background:transparent;color:inherit}}
+@keyframes miC{0%,49%{background:transparent;color:inherit}51%,81%{background:#E8742A;color:#fff}83%,100%{background:transparent;color:inherit}}
 
-  <header class="site-header">
-    <div class="container">
-      <a class="brand" href="/">
-        <img src="/assets/img/logo.svg" alt="" width="40" height="40">
-        <span><b>OnCall</b> Solution</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-      <nav id="menu" class="nav" aria-label="Principal">
-        <a href="#servicos">Serviços</a>
-        <a href="#como-funciona">Como funciona</a>
-        <a href="#sobre">Sobre</a>
-        <a class="btn btn-primary" href="https://wa.me/" data-whatsapp>Falar no WhatsApp</a>
-      </nav>
-    </div>
-  </header>
+.pf-bar:nth-child(2){animation-delay:.2s}.pf-bar:nth-child(3){animation-delay:.4s}.pf-bar:nth-child(4){animation-delay:.6s}.pf-bar:nth-child(5){animation-delay:.8s}.pf-bar:nth-child(6){animation-delay:1s}.pf-bar:nth-child(7){animation-delay:1.2s}
+@keyframes pfBar{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.6)}}
+@media (prefers-reduced-motion:reduce){.pf-cur,.pf-btn,.pf-modal,.pf-toast,.pf-buy,.pf-ls,.pf-ps,.bp,.mi,.pf-bar{animation:none}.pf-cur,.pf-modal,.bp-b,.bp-c{display:none}}
+.one-line{white-space:nowrap}
+@media (max-width: 720px){.one-line{white-space:normal}}
+@media (max-width: 640px){
+header{padding:12px 12px 10px 16px !important;gap:8px !important}
+header nav{width:100%;justify-content:space-between;gap:8px !important;font-size:13px !important}
+header nav a:last-child{padding:8px 12px !important;font-size:12.5px;border-radius:12px !important}
+.glass{-webkit-backdrop-filter:none !important;backdrop-filter:none !important;background:linear-gradient(160deg,#ffffff,#f2f4f6) !important}
+.glass-dark{-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+.lf-halo{animation:none !important;opacity:0}
+.btn-row{display:grid !important;grid-template-columns:1fr 1fr;gap:8px}
+.btn-row a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:10px 12px !important;font-size:13px !important;box-sizing:border-box}
+.steps{flex-wrap:nowrap !important;justify-content:flex-start !important;overflow-x:auto;gap:6px !important;font-size:12px !important;padding-bottom:4px;scrollbar-width:none}
+.steps .st{flex:none;padding:6px 11px;white-space:nowrap}
+}
+.logo-flow{position:fixed;left:0;top:0;width:120px;height:120px;z-index:0;pointer-events:none;will-change:transform;transform:translate(calc(max(24px, 50vw - 576px) - 22px),-12px) scale(.3)}
+.logo-flow svg{overflow:visible}
+.logo-flow svg{display:block;width:100%;height:100%}
+.logo-flow .lf-ring{opacity:1}
+@supports (animation-timeline: scroll()){
+.logo-flow{animation:lfGo linear both;animation-timeline:scroll(root)}
+.logo-flow .lf-spin{animation:lfSpin linear both;animation-timeline:scroll(root);transform-origin:50% 50%}
+.logo-flow .lf-ring{animation:lfOp linear both;animation-timeline:scroll(root)}
+}
+@supports not (animation-timeline: scroll()){.logo-flow{display:none}}
+@keyframes lfGo{
+0%{transform:translate(calc(max(24px, 50vw - 576px) - 22px),-12px) scale(.3);opacity:1}
+12%{opacity:1}
+20%{transform:translate(calc(100vw - 60px),18vh) scale(5)}
+42%{transform:translate(-60px,50vh) scale(6)}
+64%{transform:translate(calc(50vw - 60px),40vh) scale(8)}
+84%{transform:translate(calc(50vw - 60px),calc(100vh - 620px)) scale(1.2);opacity:1}
+100%{transform:translate(calc(50vw - 60px),calc(100vh - 360px)) scale(16);opacity:0}}
+@keyframes lfGoM{
+0%{transform:translate(18px,6px) scale(.45)}
+20%{transform:translate(calc(100vw - 60px),18vh) scale(5)}
+42%{transform:translate(-60px,50vh) scale(6)}
+64%{transform:translate(calc(50vw - 60px),40vh) scale(8)}
+84%{transform:translate(calc(50vw - 60px),calc(100vh - 620px)) scale(1.2);opacity:1}
+100%{transform:translate(calc(50vw - 60px),calc(100vh - 360px)) scale(16);opacity:0}}
+@keyframes lfSpin{to{transform:rotate(720deg)}}
+@keyframes lfOp{0%{opacity:1}12%,100%{opacity:.07}}
+@keyframes lfOpM{0%,100%{opacity:.07}}
+.lf-draw{stroke-dasharray:120;stroke-dashoffset:0;animation:lfDraw 1.8s cubic-bezier(.65,0,.35,1) .2s both}
+.lf-dot{transform-box:fill-box;transform-origin:center;animation:lfPop .7s cubic-bezier(.34,1.56,.64,1) 1.6s both}
+.lf-halo{transform-box:fill-box;transform-origin:center;animation:lfHalo 2.4s ease-out 2.2s infinite both}
+@keyframes lfDraw{from{stroke-dashoffset:120}to{stroke-dashoffset:0}}
+@keyframes lfPop{from{transform:scale(0)}to{transform:scale(1)}}
+.lf-orbit{transform-box:view-box;transform-origin:30px 34px;animation:lfOrbit 5s cubic-bezier(.65,0,.35,1) 2.6s infinite}
+.lf-ring{transform-box:view-box;transform-origin:30px 34px}
+@keyframes lfOrbit{0%,50%{transform:rotate(0)}90%,100%{transform:rotate(360deg)}}
+@keyframes lfHalo{0%{transform:scale(1);opacity:.5}100%{transform:scale(2.6);opacity:0}}
+@media (max-width:640px){.logo-flow{width:80px;height:80px;animation-name:lfGoM}.logo-flow .lf-ring{animation-name:lfOpM}}
+@media (prefers-reduced-motion:reduce){.logo-flow,.logo-flow .lf-spin,.logo-flow .lf-ring,.lf-draw,.lf-dot,.lf-halo,.lf-orbit{animation:none}.lf-halo{opacity:0}.logo-flow{transform:translate(calc(max(24px, 50vw - 576px) - 22px),-12px) scale(.3)}.logo-flow .lf-ring{opacity:1}}
+</style>
+</helmet>
+<div class="logo-flow" aria-hidden="true"><svg viewBox="0 0 64 64"><g class="lf-spin"><g class="lf-ring"><circle class="lf-draw" cx="30" cy="34" r="19" fill="none" stroke="#0A0A0A" stroke-width="8" transform="rotate(-50 30 34)"></circle></g><g class="lf-orbit"><circle class="lf-halo" cx="48" cy="15" r="6.5" fill="#16A34A"></circle><circle class="lf-dot" cx="48" cy="15" r="6.5" fill="#16A34A"></circle></g></g></svg></div>
+<div style="position: relative; z-index: 1; background: transparent; color: #0a0a0a; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 16px; line-height: 1.6">
 
-  <main id="conteudo">
-    <section class="hero">
-      <div class="container">
-        <div class="hero-text">
-          <span class="pill"><span class="dot" aria-hidden="true"></span>Online agora · Juiz de Fora e todo o Brasil</span>
-          <h1>IA de plantão para o seu negócio.</h1>
-          <p class="lead">Atendimento no WhatsApp a qualquer hora, processos que andam sozinhos e seus números em uma tela. A gente implanta, treina sua equipe e acompanha todo mês.</p>
-          <div class="actions">
-            <a class="btn btn-primary btn-lg" href="https://wa.me/" data-whatsapp>Agendar diagnóstico gratuito <span aria-hidden="true">→</span></a>
-            <a class="btn btn-secondary btn-lg" href="#servicos">Ver serviços</a>
-          </div>
-        </div>
-        <div class="hero-art">
-          <div class="ring" aria-hidden="true"></div>
-          <div class="ring-dot" aria-hidden="true"></div>
-          <div class="chat-card" role="img" aria-label="Exemplo de conversa no WhatsApp respondida automaticamente às 22h14">
-            <span class="chat-meta">WhatsApp · 22:14</span>
-            <span class="bubble bubble-in">Oi! Vocês abrem no sábado?</span>
-            <span class="bubble bubble-out">Abrimos sim, das 9h às 13h. Quer que eu reserve um horário?</span>
-            <span class="chat-meta"><span class="dot dot-sm"></span>Respondido em segundos, sem ninguém no balcão</span>
-          </div>
-        </div>
-      </div>
-    </section>
+<header class="glass" style="max-width: 1152px; margin: 16px auto 0; width: calc(100% - 48px); box-sizing: border-box; border-radius: 28px; padding: 10px 10px 10px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#topo" style="display: flex; align-items: center; gap: 10px">
+<img src="./assets/e69838f941182da8daffd50422eca271.svg" alt="Logo OnCall" style="width: 36px; height: 36px">
+<span style="font-family: 'Outfit', sans-serif; font-size: 19px"><span style="font-weight: 700">OnCall</span> Solution</span>
+</a>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 14px; font-weight: 500">
+<a href="#servicos">Serviços</a>
+<a href="#portfolio">Portfólio</a>
+<a href="#diferenciais">Diferenciais</a>
+<a href="https://wa.me/5532988618246?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento" style="background: #0a0a0a; color: #ffffff; border-radius: 14px; padding: 11px 18px">Pedir orçamento</a>
+</nav>
+</header>
 
-    <section class="stats" aria-label="Dados de mercado">
-      <div class="container">
-        <div class="stat"><strong>56%</strong><span>dos pequenos negócios de Minas já usam IA de alguma forma.</span></div>
-        <div class="stat"><strong>11,2%</strong><span>usam de forma integrada à operação. É aqui que a OnCall entra.</span></div>
-        <div class="stat"><strong>82%</strong><span>dos pequenos negócios vendem pelo WhatsApp.</span></div>
-        <small>Fontes: <a href="https://diariodocomercio.com.br/negocios/ia-pequenos-negocios-minas/" rel="noopener" target="_blank">Sebrae Minas, Digitalização nos Pequenos Negócios 2026</a>; <a href="https://www.jornalopcao.com.br/ultimas-noticias/whatsapp-lidera-vendas-on-line-entre-pequenos-negocios-aponta-pesquisa-do-sebrae-816391/" rel="noopener" target="_blank">Sebrae, Pulso dos Pequenos Negócios 2026</a>.</small>
-      </div>
-    </section>
+<section id="topo" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px 0; position: relative; overflow-x: clip">
 
-    <section class="section" style="padding-bottom: 48px;">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Você se reconhece?</span>
-          <h2 class="h2">O negócio cresce, mas tudo ainda depende de você.</h2>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <span class="card-number" aria-hidden="true">01</span>
-            <h3>Cliente sem resposta</h3>
-            <p>A mensagem chega às 22h e só é respondida no dia seguinte. Até lá, o cliente já comprou do concorrente.</p>
-          </div>
-          <div class="card">
-            <span class="card-number" aria-hidden="true">02</span>
-            <h3>Tarefa repetida todo dia</h3>
-            <p>Copiar dados de um lugar para outro, mandar a mesma cobrança, montar a mesma planilha. Horas que não voltam.</p>
-          </div>
-          <div class="card">
-            <span class="card-number" aria-hidden="true">03</span>
-            <h3>Decisão no achismo</h3>
-            <p>Vendas, caixa e metas espalhados em planilhas. Quando o número aparece, a decisão já passou.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+<div class="hero-grid" style="position: relative; display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); align-items: center; gap: clamp(28px, 4vw, 56px); padding-top: 24px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 18px" class="hero-copy">
 
-    <section class="section" id="servicos" style="padding-top: 72px;">
-      <div class="container">
-        <div class="section-head-row">
-          <div class="section-head">
-            <span class="eyebrow">Serviços</span>
-            <h2 class="h2">O que a OnCall coloca de plantão.</h2>
-          </div>
-          <p class="muted" style="max-width: 360px;">Começamos pelo problema que mais pesa. A tecnologia vem depois, escolhida para o seu caso.</p>
-        </div>
-        <div class="grid-3">
-          <article class="card">
-            <span class="tag"><span class="dot dot-sm" aria-hidden="true"></span>Carro-chefe</span>
-            <h3>Chatbot WhatsApp</h3>
-            <p>Seu WhatsApp responde, agenda e qualifica clientes 24 horas por dia, e passa para um humano quando precisa.</p>
-            <a class="card-link" href="/chatbot-whatsapp">Ver como funciona →</a>
-          </article>
-          <article class="card card-featured">
-            <span class="tag tag-dark"><span class="dot dot-sm" aria-hidden="true"></span>Mais procurado</span>
-            <h3>Automação de processos</h3>
-            <p>Cobranças, cadastros, notas e relatórios que acontecem sozinhos, sem copiar e colar.</p>
-            <a class="card-link" href="https://wa.me/" data-whatsapp data-msg="Olá! Vim pelo site e quero saber sobre automação de processos.">Quero automatizar →</a>
-          </article>
-          <article class="card">
-            <span class="tag"><span class="dot dot-sm" aria-hidden="true"></span>Carro-chefe</span>
-            <h3>Dashboard e BI</h3>
-            <p>Vendas, caixa e metas em uma tela que se atualiza sozinha. Você decide com número, não com palpite.</p>
-            <a class="card-link" href="https://wa.me/" data-whatsapp data-msg="Olá! Vim pelo site e quero um dashboard com os números da minha empresa.">Ver meus números →</a>
-          </article>
-        </div>
-        <div class="also">
-          <strong>E também:</strong>
-          <ul>
-            <li>Agente de IA interno</li>
-            <li>Site e landing page</li>
-            <li>Sistema web sob medida</li>
-            <li>Aplicativo</li>
-            <li>Edição de vídeo em escala</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+<h1 style="margin: 0; font-family: 'Outfit', sans-serif; font-size: clamp(32px, 4.8vw, 68px); line-height: 1.02; font-weight: 700; letter-spacing: -0.04em; text-wrap: balance">Seu negócio, <span class="serif">online</span> de verdade</h1>
+<p style="margin: 0; font-size: 18px; line-height: 28px; color: #5c5c5c; max-width: 440px">Sites, sistemas e apps que colocam seu negócio online de verdade</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 10px; margin-top: 6px">
+<a href="https://wa.me/5532988618246?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento" style="background: #0a0a0a; color: #ffffff; border-radius: 14px; padding: 15px 24px; font-size: 15px; font-weight: 500">Pedir orçamento</a>
+<a href="#portfolio" style="border: 1px solid #0a0a0a; border-radius: 14px; padding: 14px 22px; font-size: 15px; font-weight: 500">Ver projetos</a>
+</div>
+</div>
+<div class="glass" style="width: 100%; border-radius: 32px; padding: clamp(12px, 2.4vw, 28px); box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; background-color: transparent; background-image: none">
 
-    <section class="section" id="como-funciona" style="padding-top: 48px;">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Como funciona</span>
-          <h2 class="h2">Do primeiro papo ao plantão, em 4 passos.</h2>
-        </div>
-        <ol class="steps">
-          <li><span class="num">01</span><h3>Diagnóstico</h3><p>30 minutos, gratuito. Você sai sabendo onde está perdendo tempo e cliente.</p></li>
-          <li><span class="num">02</span><h3>Proposta clara</h3><p>Três opções, escopo fechado, preço e prazo por escrito. Sem letra miúda.</p></li>
-          <li><span class="num">03</span><h3>Implantação</h3><p>Uma entrega por semana, treinamento da equipe e período de ajuste.</p></li>
-          <li><span class="num">04 <span class="dot dot-sm" aria-hidden="true"></span></span><h3>Plantão</h3><p>Suporte mensal, ajustes e um relatório do que melhorou. Você nunca fica sozinho.</p></li>
-        </ol>
-      </div>
-    </section>
+<div ref="{{ heroBoxRef }}" style="position: relative; width: 100%; aspect-ratio: 1200 / 720; overflow: hidden; border-radius: 22px; background: #ffffff">
+<div style="position: absolute; left: 0; top: 0; width: 1200px; height: 720px; transform-origin: 0 0; transform: {{ heroTransform }}">
+<div class="hero-track" style="display: flex; width: 2400px; height: 720px"><div style="width: 1200px; height: 720px; flex: none"><dc-import name="HeroAnimado" hint-size="1200px,720px"></dc-import></div><div style="width: 1200px; height: 720px; flex: none"><dc-import name="SaasAnimado" hint-size="1200px,720px"></dc-import></div></div>
+</div>
+</div>
+<div class="steps" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; font-size: 12px; font-weight: 500">
+<span class="st st1">1 · Estrutura</span>
+<span class="st st2">2 · Fotos</span>
+<span class="st st3">3 · Textos e botão</span>
+<span class="st st4">4 · Cards</span>
+<span class="st st5"><span style="width: 8px; height: 8px; border-radius: 999px; background: #16a34a; display: inline-block"></span>Site no ar</span>
+</div>
+</div>
+</div>
+</section>
 
-    <section aria-labelledby="compromissos">
-      <div class="container">
-        <div class="dark-block">
-          <h2 class="h2" id="compromissos" style="max-width: 640px;">Três compromissos em cada projeto.</h2>
-          <div class="pillars">
-            <div><h3>Clareza</h3><p>Entendemos seu processo e seu caixa antes de propor qualquer coisa. Falamos a sua língua, não a do técnico.</p></div>
-            <div><h3>Resultado</h3><p>Escopo e prazo fechados, entrega toda semana e ganho medido em horas ou em reais.</p></div>
-            <div><h3>Presença <span class="dot" style="width: 12px; height: 12px;" aria-hidden="true"></span></h3><p>Resposta em até 1 hora útil, treinamento e suporte mensal. De plantão de verdade.</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
+<section id="servicos" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 0">
+<p style="margin: 0 0 8px; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: {{accent}}"><span style="width: 8px; height: 8px; border-radius: 999px; background: {{accent}}; display: inline-block"></span>Serviços</p>
+<h2 style="margin: 0 0 12px; font-family: 'Outfit', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; font-weight: 600; letter-spacing: -0.02em; max-width: 680px">Você cuida do negócio. A gente faz ele ser <span class="serif">encontrado</span>, vender e funcionar online.</h2>
+<p style="margin: 0 0 32px; font-size: 17px; color: #5c5c5c; max-width: 620px">Três frentes que se completam. Você começa pela que mais dói hoje e soma as outras quando fizer sentido.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
 
-    <section class="section" id="sobre">
-      <div class="container about">
-        <!-- Troque pela sua foto: salve em assets/img/stella.jpg e use
-             <img class="about-photo" src="/assets/img/stella.jpg" alt="Stella Abreu, fundadora da OnCall Solution"> -->
-        <div class="about-photo about-photo-empty">[Foto da Stella Abreu, fundadora]</div>
-        <div class="about-text">
-          <span class="eyebrow">Quem está de plantão</span>
-          <h2 class="h2">Tecnologia com cabeça de gestora.</h2>
-          <p>A OnCall foi criada por Stella Abreu, administradora com carreira em fluxo de caixa, contas a pagar e receber e folha de pagamento. Por isso cada solução começa pelos seus números e termina em resultado que você consegue ver.</p>
-          <p>Somos de Juiz de Fora: atendemos presencialmente na região e on-line em todo o Brasil.</p>
-        </div>
-      </div>
-    </section>
+<div style="border: 1px solid #e4e4e2; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 18px; background: #ffffff">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<span style="font-family: 'Outfit', sans-serif; font-size: 15px; font-weight: 600; color: #5c5c5c">01</span>
+<span class="glass" style="font-size: 12px; font-weight: 500; border-radius: 999px; padding: 5px 12px; color: #0a0a0a">Para ser encontrado</span>
+</div>
+<div class="glass" style="border-radius: 18px; padding: 16px 18px">
+<p style="margin: 0; font-size: 13px; color: #5c5c5c">Soa familiar?</p>
+<p style="margin: 0; font-size: 16px; font-weight: 500">"Quem procura meu negócio no Google não acha nada."</p>
+</div>
+<div>
+<h3 style="margin: 0 0 6px; font-family: 'Outfit', sans-serif; font-size: 28px; font-weight: 600; letter-spacing: -0.02em">Sites</h3>
+<p style="margin: 0; font-size: 15px; color: #333333">Um site que aparece nas buscas, fica perfeito no celular e leva o cliente direto para o seu WhatsApp.</p>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 7px; height: 7px; border-radius: 999px; background: {{accent}}; flex: none"></span>Feito para celular e computador</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 7px; height: 7px; border-radius: 999px; background: {{accent}}; flex: none"></span>Botão de WhatsApp, mapa e horários</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 7px; height: 7px; border-radius: 999px; background: {{accent}}; flex: none"></span>Configurado para aparecer no Google</li>
+</ul>
+<a href="https://wa.me/5532988618246?text=Ol%C3%A1%2C%20quero%20um%20site" style="margin-top: auto; border-top: 1px solid #e4e4e2; padding-top: 16px; font-size: 15px; font-weight: 600; display: flex; justify-content: space-between">Quero um site <span aria-hidden="true">→</span></a>
+</div>
 
-    <section id="contato" style="padding-bottom: 96px;">
-      <div class="container">
-        <div class="cta">
-          <div class="cta-text">
-            <h2>Seu negócio merece alguém de plantão.</h2>
-            <p>Agende um diagnóstico gratuito de 30 minutos. Sem compromisso.</p>
-          </div>
-          <a class="btn btn-primary btn-lg" href="https://wa.me/" data-whatsapp><span class="dot" aria-hidden="true"></span>Falar no WhatsApp</a>
-        </div>
-      </div>
-    </section>
-  </main>
+<div style="border: 1px solid #0a0a0a; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 18px; background: #0a0a0a; color: #ffffff">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<span style="font-family: 'Outfit', sans-serif; font-size: 15px; font-weight: 600; color: #bdbdbb">02</span>
+<span class="glass-dark" style="font-size: 12px; font-weight: 500; border-radius: 999px; padding: 5px 12px; color: #ffffff">Para organizar</span>
+</div>
+<div class="glass-dark" style="border-radius: 18px; padding: 16px 18px">
+<p style="margin: 0; font-size: 13px; color: #bdbdbb">Soa familiar?</p>
+<p style="margin: 0; font-size: 16px; font-weight: 500">"Pedido no caderno, estoque na planilha e financeiro na cabeça."</p>
+</div>
+<div>
+<h3 style="margin: 0 0 6px; font-family: 'Outfit', sans-serif; font-size: 28px; font-weight: 600; letter-spacing: -0.02em">Sistemas e apps sob medida</h3>
+<p style="margin: 0; font-size: 15px; color: #d6d6d4">Pedidos, estoque, agenda e financeiro num lugar só, do jeito que o seu negócio funciona.</p>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 7px; height: 7px; border-radius: 999px; background: #16a34a; flex: none"></span>Painel com o que importa no dia</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 7px; height: 7px; border-radius: 999px; background: #16a34a; flex: none"></span>Acesso pelo celular, de qualquer lugar</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 7px; height: 7px; border-radius: 999px; background: #16a34a; flex: none"></span>Cada pessoa da equipe com seu acesso</li>
+</ul>
+<a href="https://wa.me/5532988618246?text=Ol%C3%A1%2C%20quero%20um%20sistema" style="margin-top: auto; border-top: 1px solid #333333; padding-top: 16px; font-size: 15px; font-weight: 600; display: flex; justify-content: space-between; color: #ffffff">Quero organizar meu negócio <span aria-hidden="true">→</span></a>
+</div>
 
-  <footer class="site-footer">
-    <div class="container">
-      <a class="brand" href="/"><img src="/assets/img/logo.svg" alt="" width="28" height="28"><span><b>OnCall</b> Solution</span></a>
-      <nav aria-label="Rodapé">
-        <a href="/chatbot-whatsapp">Chatbot WhatsApp</a>
-        <a href="/privacidade">Privacidade</a>
-        <a href="https://instagram.com/" rel="noopener" target="_blank">Instagram</a>
-      </nav>
-      <span>Juiz de Fora – MG · © <span data-ano>2026</span> OnCall Solution</span>
-    </div>
-  </footer>
+<div style="border: 1px solid #e4e4e2; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 18px; background: #ffffff">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<span style="font-family: 'Outfit', sans-serif; font-size: 15px; font-weight: 600; color: #5c5c5c">03</span>
+<span class="glass" style="font-size: 12px; font-weight: 500; border-radius: 999px; padding: 5px 12px; color: #0a0a0a">Para ganhar tempo</span>
+</div>
+<div class="glass" style="border-radius: 18px; padding: 16px 18px">
+<p style="margin: 0; font-size: 13px; color: #5c5c5c">Soa familiar?</p>
+<p style="margin: 0; font-size: 16px; font-weight: 500">"Faço a mesma tarefa todo dia e não sobra tempo para vender."</p>
+</div>
+<div>
+<h3 style="margin: 0 0 6px; font-family: 'Outfit', sans-serif; font-size: 28px; font-weight: 600; letter-spacing: -0.02em">Automações</h3>
+<p style="margin: 0; font-size: 15px; color: #333333">As tarefas repetidas rodam sozinhas. O atendimento continua com quem entende: você.</p>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 7px; height: 7px; border-radius: 999px; background: {{accent}}; flex: none"></span>Lembretes e confirmações automáticas</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 7px; height: 7px; border-radius: 999px; background: {{accent}}; flex: none"></span>Relatórios prontos, sem copiar planilha</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 7px; height: 7px; border-radius: 999px; background: {{accent}}; flex: none"></span>Suas ferramentas conversando entre si</li>
+</ul>
+<a href="https://wa.me/5532988618246?text=Ol%C3%A1%2C%20quero%20automatizar%20tarefas" style="margin-top: auto; border-top: 1px solid #e4e4e2; padding-top: 16px; font-size: 15px; font-weight: 600; display: flex; justify-content: space-between">Quero ganhar tempo <span aria-hidden="true">→</span></a>
+</div>
 
-  <a class="wa-float" href="https://wa.me/" data-whatsapp aria-label="Falar com a OnCall no WhatsApp"><span class="dot" aria-hidden="true"></span><span class="label">WhatsApp</span></a>
+</div>
+</section>
 
-  <script src="/assets/js/main.js" defer></script>
+<section id="portfolio" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 0">
+<p style="margin: 0 0 8px; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: {{accent}}"><span style="width: 8px; height: 8px; border-radius: 999px; background: {{accent}}; display: inline-block"></span>Portfólio</p>
+<h2 style="margin: 0 0 32px; font-family: 'Outfit', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; font-weight: 600; letter-spacing: -0.02em">Projetos <span class="serif">no ar</span></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div class="glass" style="width: 100%; aspect-ratio: 4 / 3; border-radius: 24px; position: relative; display: flex; align-items: center; justify-content: center; padding: 6%; box-sizing: border-box">
+<div style="width:84%;position:relative">
+<div style="background:#1a1a1a;border-radius:3% 3% 0 0 / 5% 5% 0 0;padding:1.6%;box-shadow:0 18px 40px rgba(10,10,10,.22)"><div style="aspect-ratio:16/10;border-radius:4px;overflow:hidden"><div style="container-type:inline-size;height:100%;position:relative;overflow:hidden;font-family:Inter,sans-serif;color:#F6EAD3"><div class="pf-ls" style="height:200%"><div style="height:50%;position:relative;display:flex;flex-direction:column;background:radial-gradient(circle at 80% 30%,rgba(226,103,43,.45),transparent 55%),#0E3B4A">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:2cqw 3cqw;font-size:1.8cqw"><b style="color:#D9A227;font-family:Anton,sans-serif;letter-spacing:.04em;font-size:2.4cqw">VIOLA &amp; PAGODE</b><span style="opacity:.8">Sobre · Palco 360° · Ingressos</span></div>
+<div style="flex:1;padding:2.5cqw 3cqw">
+<div style="font-family:Anton,sans-serif;line-height:1.05;text-transform:uppercase;font-size:6.4cqw">Viola, Pagode,<br><span style="color:#E2672B">Cachaça</span> &amp;<br>Torresmo</div>
+<div style="margin-top:1.5cqw;font-size:1.8cqw;opacity:.85">Palco 360° · Santos Dumont – MG</div>
+<span class="pf-btn" style="display:inline-block;margin-top:2cqw;background:#E2672B;color:#fff;border-radius:99px;padding:1.2cqw 2.6cqw;font-size:1.8cqw;font-weight:700">Garanta seu ingresso</span></div>
+<div style="height:1.2cqw;background:#D9A227"></div></div><div style="height:50%;background:#F6EAD3;color:#0E3B4A;padding:3cqw;box-sizing:border-box;display:flex;flex-direction:column;gap:2cqw">
+<div style="font-family:Anton,sans-serif;text-transform:uppercase;font-size:4cqw">Palco <span style="color:#E2672B">360°</span></div>
+<div style="display:flex;gap:1.5cqw;flex:1;color:#fff"><div style="flex:1;border-radius:1.5cqw;background:linear-gradient(160deg,#E2672B,#7a2f12);display:flex;align-items:flex-end;padding:1.2cqw;font-size:1.6cqw;font-weight:700">Palco 360°</div><div style="flex:1;border-radius:1.5cqw;background:linear-gradient(160deg,#D9A227,#6b4f10);display:flex;align-items:flex-end;padding:1.2cqw;font-size:1.6cqw;font-weight:700">Roda de viola</div><div style="flex:1;border-radius:1.5cqw;background:linear-gradient(160deg,#2a6f86,#0b2a35);display:flex;align-items:flex-end;padding:1.2cqw;font-size:1.6cqw;font-weight:700">Pagode</div></div>
+<div style="font-size:1.7cqw">Sobre · Ingressos · Como chegar</div></div></div><div class="pf-cur pf-cv" aria-hidden="true"><svg width="16" height="19" viewBox="0 0 26 30"><path d="M3 2 L3 24 L9 18.5 L13 27 L17 25 L13 16.5 L21 16.5 Z" fill="#0a0a0a" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"></path></svg></div><div class="pf-modal" style="position:absolute;inset:0;background:rgba(5,20,26,.55);display:flex;align-items:center;justify-content:center">
+<div style="width:56%;background:#F6EAD3;border-radius:2.4cqw;padding:2.6cqw;display:flex;flex-direction:column;gap:1.4cqw;color:#0E3B4A">
+<div style="font-family:Anton,sans-serif;font-size:3.4cqw;text-transform:uppercase">Ingressos</div><div style="display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:1.5cqw;padding:1.4cqw 2cqw;font-size:1.8cqw;color:#0E3B4A"><span><b>Pista</b><br><span style="color:#E2672B">Lote 1</span></span><span class="pf-buy" style="background:#E2672B;color:#fff;border-radius:99px;padding:1cqw 2.2cqw;font-weight:700">Comprar</span></div><div style="display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:1.5cqw;padding:1.4cqw 2cqw;font-size:1.8cqw;color:#0E3B4A"><span><b>Camarote</b><br><span style="color:#E2672B">Lote 2</span></span><span class="" style="background:#E2672B;color:#fff;border-radius:99px;padding:1cqw 2.2cqw;font-weight:700">Comprar</span></div>
+<div class="pf-toast" style="background:#16a34a;color:#fff;border-radius:1.4cqw;padding:1.2cqw 2cqw;font-size:1.7cqw;font-weight:600">✓ Ingresso separado · finalize no WhatsApp</div></div></div></div></div></div>
+<div style="height:3%;min-height:6px;background:linear-gradient(#d9d9d9,#bdbdbd);border-radius:0 0 14px 14px;margin:0 -5%"></div>
+<div style="position:absolute;right:-7%;bottom:-10%;width:26%;background:#111;border-radius:18%/9%;padding:1.5%;box-shadow:0 14px 30px rgba(10,10,10,.3)"><div style="aspect-ratio:9/19;border-radius:16%/8%;overflow:hidden"><div style="container-type:inline-size;height:100%;position:relative;overflow:hidden;font-family:Inter,sans-serif;color:#F6EAD3"><div class="pf-ps" style="height:200%"><div style="height:50%;position:relative;display:flex;flex-direction:column;background:radial-gradient(circle at 80% 30%,rgba(226,103,43,.45),transparent 55%),#0E3B4A">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:5cqw 6cqw;font-size:6cqw"><b style="color:#D9A227;font-family:Anton,sans-serif;letter-spacing:.04em;font-size:7cqw">VIOLA &amp; PAGODE</b><span>☰</span></div>
+<div style="flex:1;padding:5cqw 6cqw">
+<div style="font-family:Anton,sans-serif;line-height:1.05;text-transform:uppercase;font-size:10.5cqw">Viola, Pagode,<br><span style="color:#E2672B">Cachaça</span> &amp;<br>Torresmo</div>
+<div style="margin-top:4cqw;font-size:5.5cqw;opacity:.85">Palco 360° · Santos Dumont – MG</div>
+<span class="" style="display:inline-block;margin-top:5cqw;background:#E2672B;color:#fff;border-radius:99px;padding:3cqw 5cqw;font-size:5.5cqw;font-weight:700">Garanta seu ingresso</span></div>
+<div style="height:3cqw;background:#D9A227"></div></div><div style="height:50%;background:#F6EAD3;color:#0E3B4A;padding:6cqw;box-sizing:border-box;display:flex;flex-direction:column;gap:4cqw">
+<div style="font-family:Anton,sans-serif;text-transform:uppercase;font-size:9cqw">Palco <span style="color:#E2672B">360°</span></div>
+<div style="display:flex;gap:3cqw;flex:1;color:#fff"><div style="flex:1;border-radius:3cqw;background:linear-gradient(160deg,#E2672B,#7a2f12);display:flex;align-items:flex-end;padding:3cqw;font-size:5cqw;font-weight:700">Palco 360°</div><div style="flex:1;border-radius:3cqw;background:linear-gradient(160deg,#D9A227,#6b4f10);display:flex;align-items:flex-end;padding:3cqw;font-size:5cqw;font-weight:700">Roda de viola</div></div>
+<div style="font-size:5cqw">Sobre · Ingressos · Como chegar</div></div></div></div></div></div>
+</div></div>
+<div>
+<h3 style="margin: 0; font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 600">Viola, Pagode, Cachaça &amp; Torresmo</h3>
+<p style="margin: 0; font-size: 14px; color: #5c5c5c">Site do evento · Santos Dumont, MG</p>
+</div>
+<div class="btn-row" style="display: flex; flex-wrap: wrap; gap: 8px">
+<span aria-disabled="true" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #f2f4f6; color: #5c5c5c; border: 1px dashed #c9cdd2; border-radius: 14px; padding: 12px 18px; font-size: 14px; font-weight: 500"><span style="width: 8px; height: 8px; border-radius: 999px; background: #16a34a"></span>Em breve</span>
+<a href="https://wa.me/5532988618246?text=Ol%C3%A1%2C%20quero%20um%20site%20para%20o%20meu%20evento" style="border: 1px solid #0a0a0a; border-radius: 14px; padding: 11px 17px; font-size: 14px; font-weight: 500">Quero um site assim</a>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div class="glass" style="width: 100%; aspect-ratio: 4 / 3; border-radius: 24px; padding: 10px; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; color: #0a0a0a">
+<div style="height:100%;display:flex;border-radius:16px;overflow:hidden;background:#FBF5EC radial-gradient(circle at 1px 1px,rgba(74,44,29,.08) 1px,transparent 0) 0 0/14px 14px;border:1px solid #EADBC8;font-family:Nunito,sans-serif;font-size:9px;line-height:1.3">
+<div style="position:relative;white-space:nowrap;overflow:hidden;width:22%;background:#4A2C1D;color:#E9D9C6;padding:10px 8px;display:flex;flex-direction:column;gap:5px"><div class="pf-cur pf-cb" aria-hidden="true"><svg width="16" height="19" viewBox="0 0 26 30"><path d="M3 2 L3 24 L9 18.5 L13 27 L17 25 L13 16.5 L21 16.5 Z" fill="#0a0a0a" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"></path></svg></div>
+<div style="color:#fff;font-family:Fredoka,sans-serif;font-weight:600;font-size:12px;margin-bottom:6px">Braz <span style="color:#E8742A">Coffee</span><br><span style="color:#E9D9C6;font-weight:400;font-size:8px">desde 1994</span><br><span style="color:#16a34a;font-weight:500;font-size:8px">● sistema online</span></div>
+<div class="mi mi-a" style="border-radius:6px;padding:4px 6px">Painel</div><div style="padding:4px 6px">Financeiro</div><div style="padding:4px 6px">Fechamento de caixa</div><div style="padding:4px 6px">Contas a pagar</div><div class="mi mi-b" style="border-radius:6px;padding:4px 6px">Estoque</div><div class="mi mi-c" style="border-radius:6px;padding:4px 6px">Equipe e escala</div><div style="padding:4px 6px">Contabilidade</div>
+<div style="margin-top:auto;border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:5px 6px;font-size:8px">WhatsApp conectado<br><span style="color:#16a34a">● recebendo dados da equipe</span></div>
+</div>
+<div style="flex:1;position:relative;min-width:0"><div class="bp bp-a" style="position:absolute;inset:0;padding:10px;display:flex;flex-direction:column;gap:7px;min-width:0">
+<div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:12px;font-family:Fredoka,sans-serif;color:#4A2C1D">Visão geral · hoje</b><span style="background:#E8742A;color:#fff;border-radius:999px;padding:3px 8px;font-size:8px">Atualizado agora</span></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px">
+<div style="background:#fff;border:1px solid #EADBC8;border-radius:10px;padding:8px"><span style="color:#6b6b6b">Vendas do dia</span><br><b style="font-size:13px">R$ 3.482</b> <span style="color:#16a34a">▲ 12%</span></div>
+<div style="background:#fff;border:1px solid #EADBC8;border-radius:10px;padding:8px"><span style="color:#6b6b6b">Caixa</span><br><b style="font-size:13px;color:#16a34a">Fechado ✓</b></div>
+<div style="background:#fff;border:1px solid #EADBC8;border-radius:10px;padding:8px"><span style="color:#6b6b6b">Contas a pagar</span><br><b style="font-size:13px">R$ 1.920</b> <span style="color:#dc2626">3 vencem</span></div>
+</div>
+<div style="display:grid;grid-template-columns:1.5fr 1fr;gap:6px;flex:1;min-height:0">
+<div style="background:#fff;border:1px solid #EADBC8;border-radius:10px;padding:8px;display:flex;flex-direction:column"><b>Entradas x saídas · 7 dias</b><div style="flex:1;display:flex;gap:6px;align-items:stretch;padding-top:6px"><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:2px" class="pf-bar"><div style="height:38%;background:#16a34a;border-radius:3px 3px 0 0"></div><div style="height:14%;background:#dc2626;border-radius:0 0 3px 3px;opacity:.85"></div></div><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:2px" class="pf-bar"><div style="height:52%;background:#16a34a;border-radius:3px 3px 0 0"></div><div style="height:18%;background:#dc2626;border-radius:0 0 3px 3px;opacity:.85"></div></div><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:2px" class="pf-bar"><div style="height:44%;background:#16a34a;border-radius:3px 3px 0 0"></div><div style="height:12%;background:#dc2626;border-radius:0 0 3px 3px;opacity:.85"></div></div><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:2px" class="pf-bar"><div style="height:66%;background:#16a34a;border-radius:3px 3px 0 0"></div><div style="height:20%;background:#dc2626;border-radius:0 0 3px 3px;opacity:.85"></div></div><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:2px" class="pf-bar"><div style="height:58%;background:#16a34a;border-radius:3px 3px 0 0"></div><div style="height:16%;background:#dc2626;border-radius:0 0 3px 3px;opacity:.85"></div></div><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:2px" class="pf-bar"><div style="height:80%;background:#16a34a;border-radius:3px 3px 0 0"></div><div style="height:22%;background:#dc2626;border-radius:0 0 3px 3px;opacity:.85"></div></div><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:2px" class="pf-bar"><div style="height:72%;background:#16a34a;border-radius:3px 3px 0 0"></div><div style="height:15%;background:#dc2626;border-radius:0 0 3px 3px;opacity:.85"></div></div></div></div>
+<div style="background:#fff;border:1px solid #EADBC8;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:4px"><b>Estoque</b>
+<div>Café em grãos<div style="height:5px;background:#F3E8DA;border-radius:9px"><div style="width:72%;height:100%;background:#16a34a;border-radius:9px"></div></div></div>
+<div>Leite<div style="height:5px;background:#F3E8DA;border-radius:9px"><div style="width:18%;height:100%;background:#dc2626;border-radius:9px"></div></div></div>
+<div>Copos 300 ml<div style="height:5px;background:#F3E8DA;border-radius:9px"><div style="width:54%;height:100%;background:#16a34a;border-radius:9px"></div></div></div>
+<div style="margin-top:auto;color:#dc2626;font-weight:600">⚠ Repor leite hoje</div></div>
+</div>
+<div style="background:#fff;border:1px solid #EADBC8;border-radius:10px;padding:8px;display:flex;justify-content:space-between;align-items:center"><span><b>Escala de hoje</b> · 3 pessoas no turno</span><span style="color:#16a34a;font-weight:600">● todos confirmados</span></div>
+</div><div class="bp bp-b" style="position:absolute;inset:0;padding:10px;display:flex;flex-direction:column;gap:7px">
+<div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:12px;font-family:Fredoka,sans-serif;color:#4A2C1D">Estoque</b><span style="background:#dc2626;color:#fff;border-radius:999px;padding:3px 8px;font-size:8px">2 itens para repor</span></div>
+<div style="background:#fff;border:1px solid #EADBC8;border-radius:10px;padding:8px;flex:1"><div style="display:grid;grid-template-columns:1.4fr .8fr 1.6fr;gap:8px;align-items:center;padding:6px 0;border-top:1px solid #F3E8DA"><span>Café em grãos</span><b>8 kg</b><div style="height:6px;background:#F3E8DA;border-radius:9px"><div style="width:72%;height:100%;background:#16a34a;border-radius:9px"></div></div></div><div style="display:grid;grid-template-columns:1.4fr .8fr 1.6fr;gap:8px;align-items:center;padding:6px 0;border-top:1px solid #F3E8DA"><span>Leite</span><b>6 L</b><div style="height:6px;background:#F3E8DA;border-radius:9px"><div style="width:18%;height:100%;background:#dc2626;border-radius:9px"></div></div></div><div style="display:grid;grid-template-columns:1.4fr .8fr 1.6fr;gap:8px;align-items:center;padding:6px 0;border-top:1px solid #F3E8DA"><span>Copos 300 ml</span><b>540 un</b><div style="height:6px;background:#F3E8DA;border-radius:9px"><div style="width:54%;height:100%;background:#16a34a;border-radius:9px"></div></div></div><div style="display:grid;grid-template-columns:1.4fr .8fr 1.6fr;gap:8px;align-items:center;padding:6px 0;border-top:1px solid #F3E8DA"><span>Açúcar sachê</span><b>1.200 un</b><div style="height:6px;background:#F3E8DA;border-radius:9px"><div style="width:80%;height:100%;background:#16a34a;border-radius:9px"></div></div></div><div style="display:grid;grid-template-columns:1.4fr .8fr 1.6fr;gap:8px;align-items:center;padding:6px 0;border-top:1px solid #F3E8DA"><span>Pão de queijo</span><b>3 kg</b><div style="height:6px;background:#F3E8DA;border-radius:9px"><div style="width:22%;height:100%;background:#dc2626;border-radius:9px"></div></div></div></div></div><div class="bp bp-c" style="position:absolute;inset:0;padding:10px;display:flex;flex-direction:column;gap:7px">
+<div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:12px;font-family:Fredoka,sans-serif;color:#4A2C1D">Equipe e escala · hoje</b><span style="background:#E8742A;color:#fff;border-radius:999px;padding:3px 8px;font-size:8px">3 no turno</span></div>
+<div style="background:#fff;border:1px solid #EADBC8;border-radius:10px;padding:8px;flex:1"><div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-top:1px solid #F3E8DA"><span><b>Barista</b><br><span style="color:#8a7565">7h às 13h</span></span><span style="color:#16a34a;font-weight:700">● confirmado</span></div><div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-top:1px solid #F3E8DA"><span><b>Caixa</b><br><span style="color:#8a7565">10h às 16h</span></span><span style="color:#16a34a;font-weight:700">● confirmado</span></div><div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-top:1px solid #F3E8DA"><span><b>Atendente</b><br><span style="color:#8a7565">13h às 19h</span></span><span style="color:#E8742A;font-weight:700">● aguardando</span></div></div></div></div></div></div>
+<div>
+<h3 style="margin: 0; font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 600">Braz Coffee</h3>
+<p style="margin: 0; font-size: 14px; color: #5c5c5c">Sistema de gestão · Juiz de Fora, MG</p>
+</div>
+<div class="btn-row" style="display: flex; flex-wrap: wrap; gap: 8px">
+<span aria-disabled="true" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #f2f4f6; color: #5c5c5c; border: 1px dashed #c9cdd2; border-radius: 14px; padding: 12px 18px; font-size: 14px; font-weight: 500"><span style="width: 8px; height: 8px; border-radius: 999px; background: #16a34a"></span>Em breve</span>
+<a href="https://wa.me/5532988618246?text=Ol%C3%A1%2C%20quero%20um%20sistema%20para%20o%20meu%20neg%C3%B3cio" style="border: 1px solid #0a0a0a; border-radius: 14px; padding: 11px 17px; font-size: 14px; font-weight: 500">Quero um sistema assim</a>
+</div>
+<p style="margin: 0; font-size: 12px; color: #5c5c5c">A demonstração usa dados fictícios.</p>
+</div>
+</div>
+</section>
+
+<section id="diferenciais" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 0; position: relative">
+<p style="margin: 0 0 8px; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: {{accent}}"><span style="width: 8px; height: 8px; border-radius: 999px; background: {{accent}}; display: inline-block"></span>Diferenciais</p>
+<h2 style="margin: 0 0 32px; font-family: 'Outfit', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; font-weight: 600; letter-spacing: -0.02em">Por que a <span class="serif">OnCall</span></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div class="glass" style="border-radius: 24px; padding: 28px">
+<h3 style="position: relative; margin: 0 0 8px; font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 600">Clareza</h3>
+<p style="margin: 0; font-size: 15px; color: #333333">Diagnóstico antes de tudo. Você entende o que vai receber, sem termo técnico.</p>
+<span class="bigword" aria-hidden="true" style="font-size: 72px; top: -9px; position: absolute; left: 41px; width: max-content">CLAREZA</span></div>
+<div class="glass" style="border-radius: 24px; padding: 28px">
+<span class="bigword" aria-hidden="true" style="width: 394px; height: 85px; left: -1px; font-size: 72px">RESULTADO</span><h3 style="position: relative; margin: 0 0 8px; font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 600">Resultado</h3>
+<p style="margin: 0; font-size: 15px; color: #333333">Entrega que se mede: mais contatos, menos tempo perdido no operacional.</p>
+</div>
+<div class="glass" style="border-radius: 24px; padding: 28px">
+<span class="bigword" aria-hidden="true" style="font-size: 72px; right: 18px; top: -9px; position: absolute">PRESENÇA</span><h3 style="position: relative; margin: 0 0 8px; font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 600">Presença</h3>
+<p style="margin: 0; font-size: 15px; color: #333333">De plantão de verdade. A gente acompanha depois que tudo vai ao ar.</p>
+</div>
+</div>
+</section>
+
+<section id="sobre" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 0">
+<div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: clamp(28px, 5vw, 72px); align-items: center">
+<div style="position: relative; max-width: 397.48px; width: 503px; justify-self: center; font-size: 14.45px; height: 530px">
+
+
+<div class="glass" style="position: absolute; border-radius: 902.46px; padding: 9.03px 16.26px; display: inline-flex; align-items: center; gap: 9.03px; font-size: 12.65px; font-weight: 600; border-width: 1.13px; box-shadow: rgba(255, 255, 255, 0.85) 0px 0px 25.29px 0px inset, rgb(255, 255, 255) 0px 0.9px 1.81px 0px inset, rgba(10, 10, 10, 0.09) 0px 9.03px 30.71px 0px; backdrop-filter: blur(21.68px) saturate(1.5); left: 307px; top: 530px; width: max-content"><span style="width: 9.03px; height: 9.03px; border-radius: 902.46px; background: #16a34a; box-shadow: 0 0 0 3.61px rgba(22,163,74,.18)"></span>Fundadora · OnCall</div><img src="./assets/5263e5287a9f5eb89d67c8dc44d061e4.png" alt="Stella, fundadora da OnCall" style="width: 477px; height: 601px; object-fit: cover; object-position: 0% 50%; display: block"></div>
+<div style="position: relative">
+<p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #16a34a">Quem está por trás</p>
+<h2 style="margin: 0 0 20px; font-family: 'Outfit', sans-serif; font-size: clamp(36px, 5vw, 60px); line-height: 1.02; font-weight: 700; letter-spacing: -0.04em; font-style: normal">Oi, eu sou a&nbsp;&nbsp;<span style="font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 1.18em; letter-spacing: -0.01em">Stella</span><span style="color: #16a34a">.</span></h2>
+<p style="margin: 0 0 14px; font-size: 18px; color: #3a3a3a; max-width: 520px">Crio sites, sistemas e automações para pequenos negócios que querem crescer sem complicação.</p>
+<p style="margin: 0 0 26px; font-size: 18px; color: #3a3a3a; max-width: 520px">Sou formada em Administração e trabalhei no financeiro de empresas, cuidando de fluxo de caixa, contas e conciliação. Vi de perto como a falta de organização trava um negócio. A OnCall nasceu para resolver isso com tecnologia, e cada projeto é feito comigo, do primeiro rascunho à entrega.</p>
+
+<a href="https://wa.me/5532988618246?text=Ol%C3%A1%20Stella%2C%20vim%20pelo%20site" style="display: inline-flex; align-items: center; gap: 12px; background: #0a0a0a; color: #ffffff; border-radius: 999px; padding: 8px 8px 8px 24px; font-weight: 600">Falar comigo<span style="width: 38px; height: 38px; border-radius: 999px; background: #16a34a; display: inline-flex; align-items: center; justify-content: center; font-size: 18px">→</span></a>
+</div>
+</div>
+</section>
+
+<section id="diagnostico" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 0">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: {{accent}}"><span style="width: 8px; height: 8px; border-radius: 999px; background: {{accent}}; display: inline-block"></span>Diagnóstico gratuito</p>
+<h2 style="margin: 0; font-family: 'Outfit', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; font-weight: 600; letter-spacing: -0.02em">Conta o que <span class="serif">trava</span> o seu negócio</h2>
+<p style="margin: 0; font-size: 17px; color: #5c5c5c">4 perguntas rápidas. No final, a gente indica a melhor solução para você: site, sistema, automação ou uma combinação.</p>
+</div>
+<div class="glass" style="flex: 1 1 460px; border-radius: 28px; padding: 28px; box-sizing: border-box; min-height: 520px; display: flex; flex-direction: column; gap: 18px">
+
+<sc-if value="{{ q.showProgress }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; font-size: 13px; color: #5c5c5c"><span>Pergunta {{ q.stepNumber }} de 4</span><span>{{ q.percent }}</span></div>
+<div style="height: 6px; border-radius: 999px; background: #e4e4e2; overflow: hidden"><div style="height: 6px; border-radius: 999px; background: #0a0a0a; width: {{ q.percent }}; transition: width 300ms cubic-bezier(.22,1,.36,1)"></div></div>
+</div>
+</sc-if>
+
+<sc-if value="{{ q.isStep1 }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Outfit', sans-serif; font-size: 24px; font-weight: 600">Qual é o seu tipo de negócio?</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px">
+<sc-for list="{{ q.negocios }}" as="o" hint-placeholder-count="6">
+<button type="button" onClick="{{ o.pick }}" aria-pressed="{{ o.pressed }}" style="text-align: left; min-height: 48px; border-radius: 14px; padding: 12px 14px; font: inherit; font-size: 14px; cursor: pointer; border: 1px solid {{ o.border }}; background: {{ o.bg }}; color: {{ o.fg }}">{{ o.label }}</button>
+</sc-for>
+</div>
+<sc-if value="{{ q.negocioIsOutro }}" hint-placeholder-val="{{ false }}">
+<label for="q-negocio-outro" style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500">Qual é o seu negócio?<input id="q-negocio-outro" type="text" value="{{ q.negocioOutro }}" onChange="{{ q.setNegocioOutro }}" placeholder="Ex.: estúdio de tatuagem" style="height: 46px; border: 1px solid #e4e4e2; border-radius: 12px; padding: 0 14px; font: inherit; background: #ffffff"></label>
+</sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ q.isStep2 }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Outfit', sans-serif; font-size: 24px; font-weight: 600">O que mais te atrapalha hoje?</h3>
+<p style="margin: 0; font-size: 13px; color: #5c5c5c">Pode marcar mais de uma.</p>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{ q.dores }}" as="o" hint-placeholder-count="5">
+<button type="button" onClick="{{ o.pick }}" aria-pressed="{{ o.pressed }}" style="text-align: left; min-height: 48px; border-radius: 14px; padding: 12px 14px; font: inherit; font-size: 14px; cursor: pointer; display: flex; align-items: center; gap: 10px; border: 1px solid {{ o.border }}; background: {{ o.bg }}; color: {{ o.fg }}"><span style="width: 18px; height: 18px; border-radius: 6px; flex: none; border: 1.5px solid {{ o.fg }}; background: {{ o.check }}"></span>{{ o.label }}</button>
+</sc-for>
+</div>
+<sc-if value="{{ q.dorIsOutro }}" hint-placeholder-val="{{ false }}">
+<label for="q-dor-outro" style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500">Conta qual é<input id="q-dor-outro" type="text" value="{{ q.dorOutro }}" onChange="{{ q.setDorOutro }}" placeholder="Ex.: não consigo controlar as entregas" style="height: 46px; border: 1px solid #e4e4e2; border-radius: 12px; padding: 0 14px; font: inherit; background: #ffffff"></label>
+</sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ q.isStep3 }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Outfit', sans-serif; font-size: 24px; font-weight: 600">Como os clientes chegam até você hoje?</h3>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{ q.canais }}" as="o" hint-placeholder-count="4">
+<button type="button" onClick="{{ o.pick }}" aria-pressed="{{ o.pressed }}" style="text-align: left; min-height: 48px; border-radius: 14px; padding: 12px 14px; font: inherit; font-size: 14px; cursor: pointer; border: 1px solid {{ o.border }}; background: {{ o.bg }}; color: {{ o.fg }}">{{ o.label }}</button>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ q.isStep4 }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Outfit', sans-serif; font-size: 24px; font-weight: 600">Para onde a gente manda a sua recomendação?</h3>
+<label for="q-nome" style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500">Seu nome<input id="q-nome" type="text" value="{{ q.nome }}" onChange="{{ q.setNome }}" placeholder="Como podemos te chamar" style="height: 46px; border: 1px solid #e4e4e2; border-radius: 12px; padding: 0 14px; font: inherit; background: #ffffff"></label>
+<label for="q-whats" style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500">WhatsApp<input id="q-whats" type="tel" value="{{ q.whats }}" onChange="{{ q.setWhats }}" placeholder="(00) 00000-0000" style="height: 46px; border: 1px solid #e4e4e2; border-radius: 12px; padding: 0 14px; font: inherit; background: #ffffff"></label>
+</div>
+</sc-if>
+
+<sc-if value="{{ q.isResult }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: {{accent}}"><span style="width: 8px; height: 8px; border-radius: 999px; background: {{accent}}; display: inline-block"></span>Sua recomendação</p>
+<h3 style="margin: 0; font-family: 'Outfit', sans-serif; font-size: 30px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em">{{ q.resultTitle }}</h3>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{ q.resultItems }}" as="r" hint-placeholder-count="2">
+<div style="background: #ffffff; border: 1px solid #e4e4e2; border-radius: 16px; padding: 14px 16px">
+<p style="margin: 0; font-family: 'Outfit', sans-serif; font-size: 17px; font-weight: 600">{{ r.title }}</p>
+<p style="margin: 0; font-size: 14px; color: #5c5c5c">{{ r.why }}</p>
+</div>
+</sc-for>
+</div>
+<a href="{{ q.whatsLink }}" style="margin-top: 4px; height: 52px; border-radius: 14px; background: #0a0a0a; color: #ffffff; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 999px; background: #16a34a"></span>Receber o orçamento no WhatsApp</a>
+<button type="button" onClick="{{ q.restart }}" style="border: 0; background: transparent; font: inherit; font-size: 13px; color: #5c5c5c; cursor: pointer; text-decoration: underline">Refazer o diagnóstico</button>
+</div>
+</sc-if>
+
+<p aria-live="polite" aria-atomic="true" style="margin: 0; min-height: 18px; font-size: 13px; color: #b42318">{{ q.error }}</p>
+
+<sc-if value="{{ q.showNav }}" hint-placeholder-val="{{ true }}">
+<div style="margin-top: auto; display: flex; justify-content: space-between; gap: 10px">
+<button type="button" onClick="{{ q.back }}" style="min-height: 48px; border: 1px solid {{ q.backBorder }}; border-radius: 14px; background: transparent; padding: 0 18px; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; color: {{ q.backColor }}">Voltar</button>
+<button type="button" onClick="{{ q.next }}" style="min-height: 48px; border: 0; border-radius: 14px; background: #0a0a0a; color: #ffffff; padding: 0 22px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer">{{ q.nextLabel }}</button>
+</div>
+</sc-if>
+
+</div>
+</div>
+</section>
+
+
+
+
+<div style="background: #0a0a0a; color: #ffffff; margin-top: 96px; border-radius: 40px 40px 0 0">
+<section id="contato" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 0">
+<div style="color: #ffffff; padding: clamp(24px, 4vw, 48px) 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
+<div style="max-width: 620px">
+<h2 style="margin: 0 0 10px; font-family: 'Outfit', sans-serif; font-size: clamp(30px, 4.5vw, 52px); line-height: 1.05; font-weight: 700; letter-spacing: -0.03em">Seu negócio online de verdade</h2>
+<p style="margin: 0; font-size: 17px; color: #d6d6d4">Conta pra gente o que você precisa. O orçamento é feito sob medida para o seu projeto.</p>
+</div>
+<a href="https://wa.me/5532988618246?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento" style="background: #ffffff; color: #0a0a0a; border-radius: 14px; padding: 16px 26px; font-size: 16px; font-weight: 600; display: inline-flex; align-items: center; gap: 10px"><span style="width: 9px; height: 9px; border-radius: 999px; background: #16a34a; display: inline-block"></span>Chamar no WhatsApp</a>
+</div>
+</section>
+
+<footer style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 48px; display: flex; flex-direction: column; gap: 20px; font-size: 13px; color: #a3a3a3">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid rgba(255,255,255,.14); padding-top: 32px">
+<nav aria-label="Redes sociais" style="display: flex; flex-wrap: wrap; gap: 8px">
+<a href="https://www.instagram.com/oncallsolution" style="border: 1px solid rgba(255,255,255,.2); border-radius: 999px; padding: 9px 16px; font-size: 13px; font-weight: 500; color: #ffffff">Instagram</a>
+<a href="https://www.tiktok.com/@oncallsolution" style="border: 1px solid rgba(255,255,255,.2); border-radius: 999px; padding: 9px 16px; font-size: 13px; font-weight: 500; color: #ffffff">TikTok</a>
+<a href="https://wa.me/5532988618246" style="border: 1px solid rgba(255,255,255,.2); border-radius: 999px; padding: 9px 16px; font-size: 13px; font-weight: 500; color: #ffffff">WhatsApp</a>
+</nav>
+<a href="#privacidade" style="font-size: 13px; color: #ffffff; text-decoration: underline">Política de privacidade</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid rgba(255,255,255,.14); padding-top: 16px">
+<p style="margin: 0">OnCall Solution · Sites, sistemas e automações para pequenos negócios em todo o Brasil</p>
+<p style="margin: 0">WhatsApp (32) 98861-8246 · @oncallsolution</p>
+</div>
+<details id="privacidade" style="border-top: 1px solid rgba(255,255,255,.14); padding-top: 16px; color: #a3a3a3; font-size: 13px; line-height: 1.6">
+<summary style="cursor: pointer; color: #ffffff; font-weight: 600">Política de privacidade</summary>
+<div style="max-width: 760px; margin-top: 12px">
+<p style="margin: 0 0 10px"><b style="color:#fff">Quem somos.</b> OnCall Solution, responsável por este site. Contato: WhatsApp (32) 98861-8246 · Instagram @oncallsolution.</p>
+<p style="margin: 0 0 10px"><b style="color:#fff">Quais dados coletamos.</b> Só o que você informa no diagnóstico ou ao falar com a gente: nome, WhatsApp e as respostas sobre o seu negócio.</p>
+<p style="margin: 0 0 10px"><b style="color:#fff">Para que usamos.</b> Para responder você, indicar a melhor solução e enviar o orçamento. Não vendemos nem repassamos seus dados.</p>
+<p style="margin: 0 0 10px"><b style="color:#fff">Por quanto tempo guardamos.</b> Enquanto houver conversa ou contrato, e depois só o que a lei exigir.</p>
+<p style="margin: 0 0 10px"><b style="color:#fff">Seus direitos (LGPD).</b> Você pode pedir a qualquer momento para ver, corrigir ou apagar seus dados, pelo nosso WhatsApp.</p>
+<p style="margin: 0">Última atualização: dezembro de 2026.</p>
+</div>
+</details>
+<p style="margin: 0; color: #737373">© 2026 OnCall Solution. Todos os direitos reservados.</p>
+</footer>
+</div>
+
+<a href="https://wa.me/5532988618246?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento" aria-label="Falar no WhatsApp" style="border: 1px solid rgba(255,255,255,.28); position: fixed; right: 20px; bottom: 20px; background: #0a0a0a; color: #ffffff; border-radius: 999px; padding: 14px 20px; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 8px 24px rgba(10, 10, 10, 0.18)"><span style="width: 9px; height: 9px; border-radius: 999px; background: #16a34a; display: inline-block"></span>WhatsApp</a>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#166534","options":["#166534","#16a34a","#0a0a0a"]},"$preview":{"width":1440,"height":4660}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { heroScale: 0.96, step: 1, negocio: '', negocioOutro: '', dores: [], dorOutro: '', canal: '', nome: '', whats: '', error: '' };
+this.heroBoxRef = (el) => { this.heroBox = el; };
+}
+componentDidMount() {
+if (this.heroBox && typeof ResizeObserver !== 'undefined') {
+this.heroObs = new ResizeObserver(() => {
+const w = this.heroBox ? this.heroBox.clientWidth : 0;
+if (w > 0) this.setState({ heroScale: w / 1200 });
+});
+this.heroObs.observe(this.heroBox);
+}
+}
+componentWillUnmount() {
+if (this.heroObs) this.heroObs.disconnect();
+}
+quizVals() {
+const st = this.state;
+const set = (o) => this.setState(Object.assign({ error: '' }, o));
+const look = (on) => ({ pressed: on ? 'true' : 'false', border: on ? '#0a0a0a' : '#e4e4e2', bg: on ? '#0a0a0a' : '#ffffff', fg: on ? '#ffffff' : '#0a0a0a', check: on ? '#16a34a' : 'transparent' });
+const negocios = ['Restaurante, café ou lanchonete', 'Loja', 'Saúde, beleza ou bem-estar', 'Escritório ou consultório', 'Eventos', 'Outro'].map((l) => Object.assign({ label: l, pick: () => set({ negocio: l }) }, look(st.negocio === l)));
+const doresList = [
+{ id: 'google', label: 'Os clientes não me encontram no Google' },
+{ id: 'whats', label: 'Respondo tudo no WhatsApp, na mão' },
+{ id: 'caderno', label: 'Pedidos e estoque no caderno ou na planilha' },
+{ id: 'tempo', label: 'Perco tempo com tarefas repetidas' },
+{ id: 'outro', label: 'Outro' }
+];
+const dores = doresList.map((d) => { const on = st.dores.indexOf(d.id) >= 0; return Object.assign({ label: d.label, pick: () => set({ dores: on ? st.dores.filter((x) => x !== d.id) : st.dores.concat([d.id]) }) }, look(on)); });
+const canais = ['Pelo Instagram', 'Por indicação', 'Pelo Google', 'Ainda não estou na internet'].map((l) => Object.assign({ label: l, pick: () => set({ canal: l }) }, look(st.canal === l)));
+const recs = [];
+const has = (id) => st.dores.indexOf(id) >= 0;
+if (has('google') || st.canal === 'Ainda não estou na internet' || st.canal === 'Pelo Instagram' || st.canal === 'Por indicação') recs.push({ title: 'Site', why: 'Para quem procura você no Google encontrar o seu negócio e chamar no WhatsApp.' });
+if (has('caderno')) recs.push({ title: 'Sistema sob medida', why: 'Para pedidos, estoque e financeiro ficarem num lugar só, sem caderno nem planilha.' });
+if (has('tempo') || has('whats')) recs.push({ title: 'Automações', why: 'Para lembretes, confirmações e relatórios rodarem sozinhos, enquanto o atendimento continua com você.' });
+if (recs.length === 0) recs.push({ title: 'Uma conversa de diagnóstico', why: 'Pelo que você contou, vale a gente entender melhor o seu caso antes de indicar a solução.' });
+const resultTitle = recs.length > 1 ? recs.map((r) => r.title).join(' + ') : recs[0].title;
+const negocioTxt = st.negocio === 'Outro' ? (st.negocioOutro || 'Outro') : st.negocio;
+const msg = 'Olá, fiz o diagnóstico no site. Sou ' + (st.nome || '') + ', meu negócio: ' + negocioTxt + '. O que me atrapalha: ' + doresList.filter((d) => has(d.id)).map((d) => d.id === 'outro' ? (st.dorOutro || 'Outro') : d.label).join('; ') + '. Clientes chegam: ' + st.canal + '. Recomendação: ' + resultTitle + '.';
+const validate = () => {
+if (st.step === 1 && !st.negocio) return 'Escolha uma opção para continuar.';
+if (st.step === 1 && st.negocio === 'Outro' && !st.negocioOutro.trim()) return 'Escreva qual é o seu negócio.';
+if (st.step === 2 && st.dores.length === 0) return 'Marque pelo menos uma opção.';
+if (st.step === 2 && has('outro') && !st.dorOutro.trim()) return 'Conta qual é a outra dificuldade.';
+if (st.step === 3 && !st.canal) return 'Escolha uma opção para continuar.';
+if (st.step === 4 && !st.nome.trim()) return 'Escreva o seu nome.';
+if (st.step === 4 && st.whats.replace(/\D/g, '').length < 10) return 'Escreva um WhatsApp com DDD.';
+return '';
+};
+return {
+isStep1: st.step === 1, isStep2: st.step === 2, isStep3: st.step === 3, isStep4: st.step === 4, isResult: st.step === 5,
+showProgress: st.step <= 4, showNav: st.step <= 4,
+stepNumber: Math.min(st.step, 4), percent: Math.round((Math.min(st.step, 4) / 4) * 100) + '%',
+negocios: negocios, dores: dores, canais: canais,
+negocioIsOutro: st.negocio === 'Outro', dorIsOutro: has('outro'),
+negocioOutro: st.negocioOutro, dorOutro: st.dorOutro, nome: st.nome, whats: st.whats,
+setNegocioOutro: (e) => set({ negocioOutro: e.target.value }),
+setDorOutro: (e) => set({ dorOutro: e.target.value }),
+setNome: (e) => set({ nome: e.target.value }),
+setWhats: (e) => set({ whats: e.target.value }),
+error: st.error,
+nextLabel: st.step === 4 ? 'Ver minha recomendação' : 'Continuar',
+backBorder: st.step === 1 ? 'transparent' : '#0a0a0a', backColor: st.step === 1 ? '#5c5c5c' : '#0a0a0a',
+back: () => { if (st.step > 1) set({ step: st.step - 1 }); },
+next: () => { const err = validate(); if (err) { this.setState({ error: err }); return; } set({ step: st.step + 1 }); },
+restart: () => set({ step: 1, negocio: '', negocioOutro: '', dores: [], dorOutro: '', canal: '', nome: '', whats: '' }),
+resultTitle: resultTitle, resultItems: recs,
+whatsLink: 'https://wa.me/5532988618246?text=' + encodeURIComponent(msg)
+};
+}
+renderVals() {
+return {
+accent: this.props.accent ?? '#166534',
+heroBoxRef: this.heroBoxRef,
+heroTransform: 'scale(' + (this.state.heroScale || 0.96) + ')',
+q: this.quizVals()
+};
+}
+}
+</script>
 </body>
 </html>
