@@ -320,6 +320,37 @@ header nav a:last-child{padding:8px 12px !important;font-size:12.5px;border-radi
 </div>
 <p style="margin: 0; font-size: 12px; color: #5c5c5c">A demonstração usa dados fictícios.</p>
 </div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<style>
+.lm-a{animation:lmSwap 10s ease-in-out infinite}
+@keyframes lmSwap{0%,42%{opacity:1}50%,92%{opacity:0}100%{opacity:1}}
+.lm-tag{animation:lmTag 10s ease-in-out infinite}
+@keyframes lmTag{0%,42%{opacity:1}50%,92%{opacity:0}100%{opacity:1}}
+.lm-tag2{animation:lmTag 10s ease-in-out infinite reverse}
+@media (prefers-reduced-motion: reduce){.lm-a,.lm-tag,.lm-tag2{animation:none}.lm-tag2{opacity:0}}
+</style>
+<div class="glass" style="width: 100%; aspect-ratio: 4 / 3; border-radius: 24px; position: relative; display: flex; align-items: center; justify-content: center; padding: 6%; box-sizing: border-box">
+<div style="width:84%;position:relative">
+<div style="background:#1a1a1a;border-radius:3% 3% 0 0 / 5% 5% 0 0;padding:1.6%;box-shadow:0 18px 40px rgba(10,10,10,.22)"><div style="aspect-ratio:16/10;border-radius:4px;overflow:hidden;position:relative;background:#FAF6F4">
+<img src="assets/portfolio/lumi-painel.webp" alt="Painel do sistema da Clínica Lumi com agenda, pedidos para aprovar e financeiro" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left">
+<img class="lm-a" src="assets/portfolio/lumi-site.webp" alt="Site da Clínica Lumi com agendamento online" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left">
+<span class="lm-tag" style="position:absolute;left:3%;bottom:5%;background:rgba(10,10,10,.78);color:#fff;border-radius:999px;padding:3px 8px;font-size:9px;font-weight:600">Site do paciente</span>
+<span class="lm-tag2" style="position:absolute;left:3%;bottom:5%;background:rgba(10,10,10,.78);color:#fff;border-radius:999px;padding:3px 8px;font-size:9px;font-weight:600">Sistema da clínica</span>
+</div></div>
+<div style="height:3%;min-height:6px;background:linear-gradient(#d9d9d9,#bdbdbd);border-radius:0 0 14px 14px;margin:0 -5%"></div>
+<div style="position:absolute;right:-7%;bottom:-10%;width:26%;background:#111;border-radius:18%/9%;padding:1.5%;box-shadow:0 14px 30px rgba(10,10,10,.3)"><div style="aspect-ratio:9/19;border-radius:16%/8%;overflow:hidden;background:#FAF6F4"><img src="assets/portfolio/lumi-site-mobile.webp" alt="" aria-hidden="true" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top"></div></div>
+</div></div>
+<div>
+<h3 style="margin: 0; font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 600">Clínica Lumi</h3>
+<p style="margin: 0; font-size: 14px; color: #5c5c5c">Site + sistema de agendamento · Clínica e consultório</p>
+</div>
+<div class="btn-row" style="display: flex; flex-wrap: wrap; gap: 8px">
+<a href="/demo/clinica-lumi" target="_blank" rel="noopener" style="background: #0a0a0a; color: #fff; border-radius: 14px; padding: 12px 18px; font-size: 14px; font-weight: 500">Testar o site</a>
+<a href="/demo/clinica-lumi/painel" target="_blank" rel="noopener" style="border: 1px solid #0a0a0a; border-radius: 14px; padding: 11px 17px; font-size: 14px; font-weight: 500">Testar o sistema</a>
+<a href="https://wa.me/5532988618246?text=Ol%C3%A1%2C%20quero%20um%20site%20com%20agendamento%20para%20a%20minha%20cl%C3%ADnica" style="border: 1px solid #0a0a0a; border-radius: 14px; padding: 11px 17px; font-size: 14px; font-weight: 500">Quero um assim</a>
+</div>
+<p style="margin: 0; font-size: 12px; color: #5c5c5c">A demonstração usa dados fictícios.</p>
+</div>
 </div>
 </section>
 
