@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Sistema Clínica Sorriso Leve · notebook</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+@keyframes syCur{0%,6%{transform:translate(560px,330px)}12%,14%{transform:translate(62px,184px)}13%{transform:translate(62px,184px) scale(.85)}24%,28%{transform:translate(1000px,292px)}26.5%{transform:translate(1000px,292px) scale(.85)}36%,40%{transform:translate(486px,546px)}38.5%{transform:translate(486px,546px) scale(.85)}48%,52%{transform:translate(470px,44px)}50%{transform:translate(470px,44px) scale(.85)}68%{transform:translate(470px,44px)}76%,84%{transform:translate(62px,136px)}82.5%{transform:translate(62px,136px) scale(.85)}92%,100%{transform:translate(560px,330px)}}
+@keyframes sySide{0%,12.8%{transform:translateY(0)}13.8%,82.8%{transform:translateY(48px)}83.8%,100%{transform:translateY(0)}}
+@keyframes vA{0%,13.5%{opacity:1;transform:none}15.5%,83.5%{opacity:0;transform:translateX(-14px)}86%,100%{opacity:1;transform:none}}
+@keyframes vB1{0%,13.5%{opacity:0;transform:translateX(14px)}15.5%,39%{opacity:1;transform:none}41%,100%{opacity:0;transform:translateX(-14px)}}
+@keyframes vB2{0%,39%{opacity:0;transform:translateX(14px)}41%,83.5%{opacity:1;transform:none}85.5%,100%{opacity:0;transform:none}}
+@keyframes tB1{0%,39%{opacity:1}40.5%,100%{opacity:0}}@keyframes tB2{0%,39%{opacity:0}40.5%,100%{opacity:1}}
+@keyframes syAT{0%,26.6%{background:#c9d3d5}27.4%,100%{background:#22c55e}}
+@keyframes syAK{0%,26.6%{transform:translateX(0)}27.4%,100%{transform:translateX(16px)}}
+@keyframes syOld{0%,27%{opacity:1}28%,100%{opacity:0}}@keyframes syNew{0%,27%{opacity:0}28%,100%{opacity:1}}
+@keyframes syFlash{0%,27%,36%,100%{opacity:0;transform:scale(.8)}28.5%,34%{opacity:1;transform:none}}
+@keyframes syPh{0%,50.5%{opacity:1}51%,100%{opacity:0}}
+@keyframes syType{0%,51%{width:0}63%,100%{width:236px}}
+@keyframes syDone{0%,63.5%,86%,100%{opacity:0;transform:scale(.8)}65%,84%{opacity:1;transform:none}}
+@keyframes jOld{0%,65%{opacity:1}66.5%,100%{opacity:0}}@keyframes jNew{0%,65%{opacity:0}66.5%,100%{opacity:1}}
+@keyframes syTab{0%,39%{transform:translateX(0)}40.2%,99%{transform:translateX(124px)}100%{transform:translateX(0)}}
+@keyframes syToast{0%,87%,97%,100%{opacity:0;transform:translateY(12px)}89%,95%{opacity:1;transform:none}}
+@keyframes rG{0%,86.5%{stroke-dasharray:68.1 94.3}90%,99%{stroke-dasharray:73.3 94.3}100%{stroke-dasharray:68.1 94.3}}
+@keyframes rA{0%,86.5%{stroke-dasharray:10.5 94.3;stroke-dashoffset:-68.1}90%,99%{stroke-dasharray:5.2 94.3;stroke-dashoffset:-73.3}100%{stroke-dasharray:10.5 94.3;stroke-dashoffset:-68.1}}
+@keyframes cOld{0%,86.5%{opacity:1}87.5%,99%{opacity:0}100%{opacity:1}}@keyframes cNew{0%,86.5%{opacity:0}87.5%,99%{opacity:1}100%{opacity:0}}
+@keyframes pOld{0%,86.5%{opacity:1}87.5%,99%{opacity:0}100%{opacity:1}}@keyframes pNew{0%,86.5%{opacity:0}87.5%,99%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 1100px; height: 600px; overflow: hidden; position: relative; font-family: 'Plus Jakarta Sans', sans-serif; color: #1d2b2f">
+<img src="/assets/d/d2b60e31bec5404af1ecd05a0313b67a.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(3px) brightness(1.04); transform: scale(1.04)">
+<div style="position: absolute; inset: 0; background: rgba(235,242,242,.35)"></div>
+
+<!-- Barra de cima -->
+<div style="position: absolute; left: 120px; top: 18px; width: 940px; height: 56px; border-radius: 999px; background: rgba(255,255,255,.42); backdrop-filter: blur(18px) saturate(1.3); -webkit-backdrop-filter: blur(18px) saturate(1.3); border: 1px solid rgba(255,255,255,.6); box-shadow: 0 10px 30px -12px rgba(20,40,45,.25); box-sizing: border-box; padding: 0 10px 0 8px; display: flex; align-items: center; gap: 14px">
+<span style="width: 40px; height: 40px; border-radius: 50%; background: #0F766E; color: #ffffff; display: grid; place-items: center; font-family: Outfit, sans-serif; font-weight: 600; font-size: 15px">DM</span>
+<span style="font-family: Outfit, sans-serif; font-size: 19px; font-weight: 600; width: 200px">Bom dia, Dra. Marina</span>
+<span style="position: relative; flex: 1; height: 40px; border-radius: 999px; background: rgba(255,255,255,.55); display: flex; align-items: center; gap: 10px; padding: 0 14px; font-size: 13px">
+<span style="width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #7dd3fc, #0F766E); flex: none"></span>
+<span style="position: relative; flex: 1; height: 18px"><span style="position: absolute; left: 0; top: 0; color: #5b6b6f; white-space: nowrap; animation: syPh 10s linear infinite">Peça algo ao sistema…</span><span style="position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap; width: 0; animation: syType 10s steps(32) infinite">Remarcar Júlia Reis para sexta, 10h</span></span>
+<span style="padding: 4px 10px; border-radius: 999px; background: #22c55e; color: #06240f; font-size: 11px; font-weight: 700; opacity: 0; animation: syDone 10s ease-out infinite">✓ Remarcado</span>
+</span>
+<span style="display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.4); font-size: 12px; font-weight: 600"><span style="padding: 6px 12px; border-radius: 999px; background: #ffffff">Hoje</span><span style="padding: 6px 12px; color: #5b6b6f">Semana</span></span>
+<span style="width: 40px; height: 40px; border-radius: 50%; background: #ffffff; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1d2b2f" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg></span>
+</div>
+
+<!-- Menu lateral -->
+<div style="position: absolute; left: 40px; top: 112px; width: 56px; border-radius: 999px; background: rgba(255,255,255,.42); backdrop-filter: blur(18px) saturate(1.3); -webkit-backdrop-filter: blur(18px) saturate(1.3); border: 1px solid rgba(255,255,255,.6); box-shadow: 0 10px 30px -12px rgba(20,40,45,.25); padding: 8px 0; display: flex; flex-direction: column; align-items: center; gap: 8px">
+<span style="position: absolute; left: 8px; top: 8px; width: 40px; height: 40px; border-radius: 50%; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,.12); animation: sySide 10s cubic-bezier(.4,0,.2,1) infinite"></span>
+<span style="width: 40px; height: 40px; display: grid; place-items: center; position: relative; z-index: 1"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1d2b2f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21H3z"/></svg></span><span style="width: 40px; height: 40px; display: grid; place-items: center; position: relative; z-index: 1"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1d2b2f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4M16 2v4M3 9h18M5 5h14v16H5z"/></svg></span><span style="width: 40px; height: 40px; display: grid; place-items: center; position: relative; z-index: 1"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1d2b2f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0"/></svg></span><span style="width: 40px; height: 40px; display: grid; place-items: center; position: relative; z-index: 1"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1d2b2f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg></span><span style="width: 40px; height: 40px; display: grid; place-items: center; position: relative; z-index: 1"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1d2b2f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><span style="width: 40px; height: 40px; display: grid; place-items: center; position: relative; z-index: 1"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1d2b2f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/></svg></span><span style="width: 40px; height: 40px; display: grid; place-items: center; position: relative; z-index: 1"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1d2b2f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg></span>
+</div>
+
+<!-- Painel principal -->
+<div style="position: absolute; left: 120px; top: 96px; width: 940px; height: 418px; border-radius: 28px; background: rgba(255,255,255,.42); backdrop-filter: blur(18px) saturate(1.3); -webkit-backdrop-filter: blur(18px) saturate(1.3); border: 1px solid rgba(255,255,255,.6); box-shadow: 0 10px 30px -12px rgba(20,40,45,.25); box-sizing: border-box; padding: 18px; overflow: hidden">
+<div style="position: absolute; inset: 18px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 170px 1fr; gap: 14px; animation: vA 10s ease-in-out infinite">
+
+<div style="background: rgba(255,255,255,.5); border: 1px solid rgba(255,255,255,.7); border-radius: 18px; box-sizing: border-box; padding: 14px 16px; display: flex; flex-direction: column">
+<b style="font-family: Outfit, sans-serif; font-size: 16px">Hoje na clínica</b>
+<div style="display: flex; gap: 18px; margin-top: 14px">
+<div><p style="margin: 0; font-family: Outfit, sans-serif; font-size: 34px; font-weight: 700; line-height: 1">18</p><p style="margin: 4px 0 0; font-size: 12px; color: #5b6b6f">consultas</p></div>
+<div><p style="margin: 0; font-family: Outfit, sans-serif; font-size: 34px; font-weight: 700; line-height: 1">7</p><p style="margin: 4px 0 0; font-size: 12px; color: #5b6b6f">pelo site</p></div>
+<div><p style="margin: 0; font-family: Outfit, sans-serif; font-size: 34px; font-weight: 700; line-height: 1">2</p><p style="margin: 4px 0 0; font-size: 12px; color: #5b6b6f">horários livres</p></div>
+</div>
+<p style="margin: auto 0 0; font-size: 12px; color: #5b6b6f">Consultório 1 e 2 · 8h às 18h</p>
+</div>
+
+<div style="background: rgba(255,255,255,.5); border: 1px solid rgba(255,255,255,.7); border-radius: 18px; box-sizing: border-box; padding: 14px 16px; display: flex; gap: 12px; align-items: center">
+<div style="flex: 1"><b style="font-family: Outfit, sans-serif; font-size: 16px">Confirmações</b>
+<p style="margin: 6px 0 8px; font-family: Outfit, sans-serif; font-size: 34px; font-weight: 700; line-height: 1; position: relative; height: 38px"><span style="position: absolute; left: 0; top: 0; animation: cOld 10s linear infinite">13</span><span style="position: absolute; left: 0; top: 0; color: #15803d; opacity: 0; animation: cNew 10s linear infinite">14</span><span style="position: absolute; left: 52px; top: 12px; font-size: 16px; font-weight: 500; color: #5b6b6f">/ 18</span></p>
+<div style="display: grid; gap: 3px"><span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #22c55e"></span>Confirmadas <b style="display: inline-grid"><span style="grid-area: 1 / 1; animation: cOld 10s linear infinite">13</span><span style="grid-area: 1 / 1; opacity: 0; animation: cNew 10s linear infinite">14</span></b></span><span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #f59e0b"></span>Pendentes <b style="display: inline-grid"><span style="grid-area: 1 / 1; animation: pOld 10s linear infinite">2</span><span style="grid-area: 1 / 1; opacity: 0; animation: pNew 10s linear infinite">1</span></b></span><span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #0ea5e9"></span>Remarcadas <b>2</b></span><span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #ef4444"></span>Faltas <b>1</b></span></div></div>
+<svg width="96" height="96" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" fill="none" stroke="rgba(29,43,47,.1)" stroke-width="4.5"/><circle cx="18" cy="18" r="15" fill="none" stroke="#22c55e" stroke-width="4.5" stroke-dasharray="68.1 94.3" stroke-dashoffset="0" transform="rotate(-90 18 18)" style="animation: rG 10s ease-out infinite"/><circle cx="18" cy="18" r="15" fill="none" stroke="#f59e0b" stroke-width="4.5" stroke-dasharray="10.5 94.3" stroke-dashoffset="-68.1" transform="rotate(-90 18 18)" style="animation: rA 10s ease-out infinite"/><circle cx="18" cy="18" r="15" fill="none" stroke="#0ea5e9" stroke-width="4.5" stroke-dasharray="10.5 94.3" stroke-dashoffset="-78.6" transform="rotate(-90 18 18)"/><circle cx="18" cy="18" r="15" fill="none" stroke="#ef4444" stroke-width="4.5" stroke-dasharray="5.2 94.3" stroke-dashoffset="-89.1" transform="rotate(-90 18 18)"/></svg>
+</div>
+
+<div style="background: rgba(255,255,255,.5); border: 1px solid rgba(255,255,255,.7); border-radius: 18px; box-sizing: border-box; padding: 14px 16px; display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between"><b style="font-family: Outfit, sans-serif; font-size: 16px">Recebido hoje</b><span style="font-size: 11px; padding: 3px 8px; border-radius: 999px; background: rgba(34,197,94,.18); color: #15803d; font-weight: 600">+12%</span></div>
+<p style="margin: 8px 0 0; font-family: Outfit, sans-serif; font-size: 30px; font-weight: 700; height: 34px">R$ 4.150</p>
+<div style="flex: 1; display: flex; align-items: flex-end; gap: 7px; margin-top: 8px">
+<span style="flex: 1; height: 40%; border-radius: 6px; background: rgba(29,43,47,.18)"></span><span style="flex: 1; height: 55%; border-radius: 6px; background: rgba(29,43,47,.18)"></span><span style="flex: 1; height: 48%; border-radius: 6px; background: rgba(29,43,47,.18)"></span><span style="flex: 1; height: 70%; border-radius: 6px; background: rgba(29,43,47,.18)"></span><span style="flex: 1; height: 62%; border-radius: 6px; background: rgba(29,43,47,.18)"></span><span style="flex: 1; height: 88%; border-radius: 6px; background: #0F766E"></span><span style="flex: 1; height: 100%; border-radius: 6px; background: #22c55e"></span>
+</div>
+</div>
+
+<div style="background: rgba(255,255,255,.5); border: 1px solid rgba(255,255,255,.7); border-radius: 18px; box-sizing: border-box; padding: 16px; display: flex; flex-direction: column">
+<b style="font-family: Outfit, sans-serif; font-size: 16px">Próximo paciente</b>
+<div style="display: flex; align-items: center; gap: 12px; margin-top: 14px"><span style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #99f6e4, #0F766E); color: #ffffff; display: grid; place-items: center; font-family: Outfit, sans-serif; font-weight: 600">AS</span><span><b style="display: block; font-size: 15px">Ana Souza</b><span style="font-size: 12px; color: #5b6b6f">14h00 · Limpeza · Consultório 1</span></span></div>
+<div style="display: grid; gap: 8px; margin-top: auto">
+<span style="display: flex; justify-content: space-between; padding: 10px 12px; border-radius: 12px; background: rgba(255,255,255,.6); font-size: 13px; font-weight: 500">Abrir prontuário <span>→</span></span>
+<span style="display: flex; justify-content: space-between; padding: 10px 12px; border-radius: 12px; background: rgba(255,255,255,.6); font-size: 13px; font-weight: 500">Enviar receita no WhatsApp <span>→</span></span>
+</div>
+</div>
+
+<div style="background: rgba(255,255,255,.5); border: 1px solid rgba(255,255,255,.7); border-radius: 18px; box-sizing: border-box; padding: 16px; display: flex; flex-direction: column; gap: 6px">
+<b style="font-family: Outfit, sans-serif; font-size: 16px; margin-bottom: 6px">Automações</b>
+<div style="display: flex; justify-content: space-between; align-items: center; height: 36px; font-size: 13px"><span>Lembrete 24h antes</span><span style="position: relative; display: inline-block; width: 38px; height: 22px; border-radius: 999px; background: #22c55e; flex: none; "><span style="position: absolute; left: 2px; top: 2px; width: 18px; height: 18px; border-radius: 50%; background: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transform: translateX(16px); "></span></span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; height: 36px; font-size: 13px"><span>Confirmação pelo WhatsApp</span><span style="position: relative; display: inline-block; width: 38px; height: 22px; border-radius: 999px; background: #22c55e; flex: none; "><span style="position: absolute; left: 2px; top: 2px; width: 18px; height: 18px; border-radius: 50%; background: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transform: translateX(16px); "></span></span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; height: 36px; font-size: 13px"><span>Pesquisa pós-consulta</span><span style="position: relative; display: inline-block; width: 38px; height: 22px; border-radius: 999px; background: #c9d3d5; flex: none; "><span style="position: absolute; left: 2px; top: 2px; width: 18px; height: 18px; border-radius: 50%; background: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transform: translateX(0); "></span></span></div>
+<p style="margin: auto 0 0; font-size: 11.5px; color: #5b6b6f">Tudo roda sozinho. O atendimento continua com a equipe.</p>
+</div>
+
+<div style="background: rgba(255,255,255,.5); border: 1px solid rgba(255,255,255,.7); border-radius: 18px; box-sizing: border-box; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<b style="font-family: Outfit, sans-serif; font-size: 16px">Materiais</b>
+<div><div style="display: flex; justify-content: space-between; font-size: 12.5px"><span>Anestésico</span><b style="color: #b45309">Baixo</b></div><div style="height: 6px; border-radius: 9px; background: rgba(29,43,47,.12); margin-top: 6px"><div style="width: 18%; height: 100%; border-radius: 9px; background: #f59e0b"></div></div></div>
+<div><div style="display: flex; justify-content: space-between; font-size: 12.5px"><span>Luvas</span><span style="color: #5b6b6f">OK</span></div><div style="height: 6px; border-radius: 9px; background: rgba(29,43,47,.12); margin-top: 6px"><div style="width: 72%; height: 100%; border-radius: 9px; background: #0F766E"></div></div></div>
+<div><div style="display: flex; justify-content: space-between; font-size: 12.5px"><span>Resina</span><span style="color: #5b6b6f">OK</span></div><div style="height: 6px; border-radius: 9px; background: rgba(29,43,47,.12); margin-top: 6px"><div style="width: 56%; height: 100%; border-radius: 9px; background: #0F766E"></div></div></div>
+<p style="margin: auto 0 0; font-size: 11.5px; color: #5b6b6f">Pedido de anestésico enviado ao fornecedor</p>
+</div>
+
+</div>
+<div style="position: absolute; inset: 18px; opacity: 0; display: flex; flex-direction: column; gap: 6px; animation: vB1 10s ease-in-out infinite">
+<div style="display: flex; justify-content: space-between; align-items: center; height: 40px"><b style="font-family: Outfit, sans-serif; font-size: 20px">Agenda · Consultório 1</b><span style="font-size: 12px; color: #5b6b6f">Quarta, 23 de dezembro</span></div>
+<div style="display: flex; align-items: center; gap: 16px; height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.7)"><b style="font-family: Outfit, sans-serif; width: 56px">08h00</b><span style="flex: 1; font-size: 14px"><b style="font-weight: 600">Marcos Dias</b> <span style="color: #5b6b6f">· Avaliação</span></span><span style="font-size: 12px; font-weight: 600; color: #15803d">confirmada</span></div>
+<div style="display: flex; align-items: center; gap: 16px; height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.7)"><b style="font-family: Outfit, sans-serif; width: 56px">09h00</b><span style="flex: 1; font-size: 14px"><b style="font-weight: 600">Ana Souza</b> <span style="color: #5b6b6f">· Limpeza</span></span><span style="font-size: 12px; font-weight: 600; color: #15803d">confirmada</span></div>
+<div style="display: flex; align-items: center; gap: 16px; height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.7)"><b style="font-family: Outfit, sans-serif; width: 56px">10h00</b><span style="flex: 1; font-size: 14px"><b style="font-weight: 600">Carlos Lima</b> <span style="color: #5b6b6f">· Avaliação</span></span><span style="position: relative; width: 84px; font-size: 12px; font-weight: 600"><span style="position: absolute; right: 0; top: -9px; color: #b45309; animation: syOld 10s linear infinite">pendente</span><span style="position: absolute; right: 0; top: -9px; color: #15803d; opacity: 0; animation: syNew 10s linear infinite">confirmada</span></span><span style="position: relative; display: inline-block; width: 38px; height: 22px; border-radius: 999px; background: #c9d3d5; flex: none; animation: syAT 10s linear infinite;"><span style="position: absolute; left: 2px; top: 2px; width: 18px; height: 18px; border-radius: 50%; background: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transform: translateX(0); animation: syAK 10s linear infinite;"></span></span></div>
+<div style="display: flex; align-items: center; gap: 16px; height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.7)"><b style="font-family: Outfit, sans-serif; width: 56px">11h00</b><span style="flex: 1; font-size: 14px"><b style="font-weight: 600">Lucas Prado</b> <span style="color: #5b6b6f">· Extração</span></span><span style="font-size: 12px; font-weight: 600; color: #15803d">confirmada</span></div>
+<div style="display: flex; align-items: center; gap: 16px; height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.7)"><b style="font-family: Outfit, sans-serif; width: 56px">14h00</b><span style="flex: 1; font-size: 14px"><b style="font-weight: 600">Pedro Alves</b> <span style="color: #5b6b6f">· Restauração</span></span><span style="font-size: 12px; font-weight: 600; color: #15803d">confirmada</span></div>
+<div style="display: flex; align-items: center; gap: 16px; height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.7)"><b style="font-family: Outfit, sans-serif; width: 56px">15h30</b><span style="flex: 1; font-size: 14px"><b style="font-weight: 600">Horário livre</b> <span style="color: #5b6b6f">· disponível no site</span></span><span style="font-size: 12px; font-weight: 600; color: #5b6b6f">livre</span></div>
+<span style="position: absolute; right: 190px; top: 8px; padding: 6px 12px; border-radius: 999px; background: #22c55e; color: #06240f; font-size: 12px; font-weight: 700; opacity: 0; animation: syFlash 10s ease-out infinite">✓ Confirmado e avisado no WhatsApp</span>
+</div>
+<div style="position: absolute; inset: 18px; opacity: 0; display: flex; flex-direction: column; gap: 6px; animation: vB2 10s ease-in-out infinite">
+<div style="display: flex; justify-content: space-between; align-items: center; height: 40px"><b style="font-family: Outfit, sans-serif; font-size: 20px">Agenda · Consultório 2</b><span style="font-size: 12px; color: #5b6b6f">Quarta, 23 de dezembro</span></div>
+<div style="display: flex; align-items: center; gap: 16px; height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.7)"><b style="font-family: Outfit, sans-serif; width: 56px">08h30</b><span style="flex: 1; font-size: 14px"><b style="font-weight: 600">Beatriz Lopes</b> <span style="color: #5b6b6f">· Ortodontia</span></span><span style="font-size: 12px; font-weight: 600; color: #15803d">confirmada</span></div>
+<div style="display: flex; align-items: center; gap: 16px; height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.7)"><b style="font-family: Outfit, sans-serif; width: 56px">10h00</b><span style="flex: 1; font-size: 14px"><b style="font-weight: 600">Júlia Reis</b> <span style="color: #5b6b6f">· Clareamento</span></span><span style="position: relative; width: 190px; height: 18px; font-size: 12px; font-weight: 600; text-align: right"><span style="position: absolute; right: 0; top: 0; color: #15803d; animation: jOld 10s linear infinite">confirmada</span><span style="position: absolute; right: 0; top: 0; color: #0284c7; opacity: 0; animation: jNew 10s linear infinite">remarcada · sex 10h</span></span></div>
+<div style="display: flex; align-items: center; gap: 16px; height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.7)"><b style="font-family: Outfit, sans-serif; width: 56px">13h00</b><span style="flex: 1; font-size: 14px"><b style="font-weight: 600">Rafael Gomes</b> <span style="color: #5b6b6f">· Canal</span></span><span style="font-size: 12px; font-weight: 600; color: #15803d">confirmada</span></div>
+<div style="display: flex; align-items: center; gap: 16px; height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.7)"><b style="font-family: Outfit, sans-serif; width: 56px">14h30</b><span style="flex: 1; font-size: 14px"><b style="font-weight: 600">Sofia Martins</b> <span style="color: #5b6b6f">· Limpeza</span></span><span style="font-size: 12px; font-weight: 600; color: #15803d">confirmada</span></div>
+<div style="display: flex; align-items: center; gap: 16px; height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.7)"><b style="font-family: Outfit, sans-serif; width: 56px">16h00</b><span style="flex: 1; font-size: 14px"><b style="font-weight: 600">Horário livre</b> <span style="color: #5b6b6f">· disponível no site</span></span><span style="font-size: 12px; font-weight: 600; color: #5b6b6f">livre</span></div>
+</div>
+</div>
+
+<!-- Abas de baixo -->
+<div style="position: absolute; left: 300px; top: 526px; width: 500px; height: 52px; border-radius: 999px; background: rgba(255,255,255,.42); backdrop-filter: blur(18px) saturate(1.3); -webkit-backdrop-filter: blur(18px) saturate(1.3); border: 1px solid rgba(255,255,255,.6); box-shadow: 0 10px 30px -12px rgba(20,40,45,.25); box-sizing: border-box; padding: 6px; display: flex; align-items: center">
+<span style="position: absolute; left: 6px; top: 6px; width: 124px; height: 40px; border-radius: 999px; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,.12); animation: syTab 10s cubic-bezier(.4,0,.2,1) infinite"></span>
+<span style="position: relative; width: 124px; text-align: center; font-size: 13px; font-weight: 600">Consultório 1</span><span style="position: relative; width: 124px; text-align: center; font-size: 13px; font-weight: 600">Consultório 2</span><span style="position: relative; width: 112px; text-align: center; font-size: 13px; font-weight: 600">Recepção</span><span style="position: relative; flex: 1; text-align: center; font-size: 13px; font-weight: 600">Financeiro</span>
+</div>
+
+<!-- Aviso -->
+<div style="position: absolute; right: 24px; bottom: 26px; background: #0a0a0a; color: #ffffff; border-radius: 16px; padding: 12px 16px; display: flex; align-items: center; gap: 10px; font-size: 14px; line-height: 1.35; box-shadow: 0 10px 32px rgba(10,10,10,.25); opacity: 0; animation: syToast 10s ease-out infinite">
+<span style="width: 10px; height: 10px; border-radius: 999px; background: #16a34a; flex: none"></span>
+<span><span style="font-weight: 600">Agenda atualizada</span><br><span style="color: #c8c8c6; font-size: 12px">Carlos confirmado · Júlia remarcada</span></span>
+</div>
+
+<!-- Cursor usando o sistema -->
+<div aria-hidden="true" style="position: absolute; left: 0; top: 0; animation: syCur 10s cubic-bezier(.65,0,.35,1) infinite">
+<svg width="26" height="30" viewBox="0 0 26 30" style="display: block"><path d="M3 2 L3 24 L9 18.5 L13 27 L17 25 L13 16.5 L21 16.5 Z" fill="#166534" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"></path></svg>
+
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1100,"height":600}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

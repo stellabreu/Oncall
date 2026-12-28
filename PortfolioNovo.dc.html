@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Portfólio · nova versão</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+<style>
+@keyframes pfnScA{0%,8%{transform:scale(.5694) translateY(0)}92%,100%{transform:scale(.5694) translateY(-3620px)}}
+@keyframes pfnScB{0%,8%{transform:scale(.5694) translateY(0)}92%,100%{transform:scale(.5694) translateY(-4020px)}}
+@keyframes pfnScL{0%,10%{object-position:top center}90%,100%{object-position:bottom center}}
+@keyframes pfnBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pfnIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pfn-row:hover{background:rgba(255,255,255,.05)}
+.pfn-go:hover{filter:brightness(1.1)}
+@media (prefers-reduced-motion:reduce){.pfn-anim{animation:none!important}}
+</style>
+</helmet>
+<section aria-label="Portfólio" style="position: relative; width: 1440px; height: 920px; box-sizing: border-box; padding: 70px 80px; background: #0b0b0b; color: #ffffff; font-family: 'Plus Jakarta Sans', sans-serif; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; right: -200px; top: -200px; width: 700px; height: 700px; border-radius: 50%; background: radial-gradient(circle, rgba(22,163,74,.18), rgba(22,163,74,0) 65%)"></div>
+<header style="position: relative; display: flex; justify-content: space-between; align-items: flex-end; gap: 40px">
+<div><span style="display: inline-flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #4ade80"><span style="width: 34px; height: 2px; background: #16a34a"></span>Portfólio</span>
+<h2 style="margin: 14px 0 0; font-family: Outfit, sans-serif; font-size: 52px; line-height: 1; letter-spacing: -.02em; font-weight: 700">Projetos que <span style="color: #4ade80">funcionam</span> de verdade.</h2></div>
+<p style="margin: 0; max-width: 360px; color: rgba(255,255,255,.7); font-size: 15px; line-height: 1.6">Clique num projeto para ver o site rodando. Tudo aqui foi feito pela OnCall, do design ao código.</p>
+</header>
+<div style="position: relative; display: grid; grid-template-columns: 380px 1fr; gap: 56px; margin-top: 48px; align-items: start">
+<div role="tablist" aria-label="Projetos" style="display: flex; flex-direction: column; gap: 4px">
+<sc-for list="{{ itens }}" as="p" hint-placeholder-count="4">
+<button type="button" role="tab" class="pfn-row" aria-selected="{{ p.sel }}" onClick="{{ p.pick }}" style="position: relative; display: flex; gap: 18px; align-items: center; text-align: left; padding: 18px 18px; border: 0; border-radius: 16px; cursor: pointer; background: {{ p.bg }}; color: #ffffff; font: inherit; overflow: hidden">
+<span style="font-family: Outfit, sans-serif; font-size: 14px; font-weight: 600; color: {{ p.numC }}">{{ p.num }}</span>
+<span style="flex: 1"><span style="display: block; font-family: Outfit, sans-serif; font-size: 20px; font-weight: 600; color: {{ p.tC }}">{{ p.nome }}</span><span style="display: block; margin-top: 3px; font-size: 13px; color: rgba(255,255,255,.6)">{{ p.tipo }}</span></span>
+<sc-if value="{{ p.on }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" class="pfn-anim" style="position: absolute; left: 18px; right: 18px; bottom: 8px; height: 2px; background: #16a34a; transform-origin: left; animation: pfnBar {{ dur }} linear both"></span></sc-if>
+</button>
+</sc-for>
+<div style="margin-top: 26px; display: flex; gap: 10px; align-items: center"><button type="button" aria-label="Projeto anterior" onClick="{{ prev }}" style="width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255,255,255,.3); background: transparent; color: #ffffff; cursor: pointer; font-size: 18px">←</button><button type="button" aria-label="Próximo projeto" onClick="{{ next }}" style="width: 46px; height: 46px; border-radius: 50%; border: 0; background: #ffffff; color: #0b0b0b; cursor: pointer; font-size: 18px">→</button><span style="margin-left: 8px; font-size: 13px; color: rgba(255,255,255,.55)">{{ contador }}</span></div>
+</div>
+<div onMouseEnter="{{ hold }}" onMouseLeave="{{ free }}">
+<div style="position: relative; width: 824px; border-radius: 18px; background: #1c1c1c; padding: 12px 12px 0; box-shadow: 0 50px 100px -40px rgba(0,0,0,.95), 0 0 0 1px rgba(255,255,255,.08)">
+<div style="display: flex; align-items: center; gap: 8px; padding: 2px 6px 12px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #3a3a3a"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #3a3a3a"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #3a3a3a"></span><span style="flex: 1; margin-left: 12px; padding: 6px 14px; border-radius: 999px; background: #0f0f0f; color: rgba(255,255,255,.6); font-size: 12px">🔒 {{ atual.url }}</span></div>
+<div style="position: relative; width: 800px; height: 500px; overflow: hidden; border-radius: 8px 8px 0 0; background: #ffffff">
+<sc-if value="{{ isLumi }}" hint-placeholder-val="{{ true }}"><img class="pfn-anim" src="/assets/d/f67c77109d6d876f7f08eb40f796ebe5.jpg" alt="Site da Clínica Lumi" style="width: 100%; height: 100%; object-fit: cover; object-position: top center; animation: pfnScL 14s ease-in-out infinite alternate"></sc-if>
+<sc-if value="{{ isChurr }}" hint-placeholder-val="{{ false }}"><div class="pfn-anim" style="position: absolute; left: 0; top: 0; width: 1440px; transform-origin: 0 0; animation: pfnScA 22s ease-in-out infinite alternate; pointer-events: none"><dc-import name="SiteChurrasco" hint-size="1440px,4520px"></dc-import></div></sc-if>
+<sc-if value="{{ isVert }}" hint-placeholder-val="{{ false }}"><div class="pfn-anim" style="position: absolute; left: 0; top: 0; width: 1440px; transform-origin: 0 0; animation: pfnScB 24s ease-in-out infinite alternate; pointer-events: none"><dc-import name="SiteVertice" hint-size="1440px,4920px"></dc-import></div></sc-if>
+<sc-if value="{{ isSis }}" hint-placeholder-val="{{ false }}"><div style="position: absolute; left: 0; top: 0; width: 1100px; height: 600px; transform: scale(.7273); transform-origin: 0 0; pointer-events: none"><dc-import name="Sistema" hint-size="1100px,600px"></dc-import></div><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 64px; background: #0b0b0b"></div></sc-if>
+</div>
+</div>
+<div style="width: 140%; max-width: 900px; height: 14px; margin: 0 0 0 -38px; border-radius: 0 0 18px 18px; background: linear-gradient(#2a2a2a, #141414)"></div>
+<div class="pfn-anim" style="display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-top: 28px; animation: pfnIn .5s ease both">
+<div><p style="margin: 0; font-size: 15px; color: rgba(255,255,255,.8); max-width: 470px; line-height: 1.55">{{ atual.desc }}</p><div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px"><sc-for list="{{ atual.tags }}" as="t" hint-placeholder-count="3"><span style="font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.2); color: rgba(255,255,255,.85)">{{ t }}</span></sc-for></div></div>
+<a class="pfn-go" href="{{ atual.href }}" style="flex: none; display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; border-radius: 999px; background: #16a34a; color: #ffffff; text-decoration: none; font-family: Outfit, sans-serif; font-weight: 600; font-size: 15px">{{ atual.cta }}</a>
+</div>
+</div>
+</div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":920}}'>
+class Component extends DCLogic {
+constructor(props) { super(props); this.state = { i: 0 }; this.tm = null; this.hold = () => clearTimeout(this.tm); this.free = () => this.sched(); }
+componentDidMount() { this.sched(); }
+componentWillUnmount() { clearTimeout(this.tm); }
+sched() { clearTimeout(this.tm); if (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; this.tm = setTimeout(() => { this.setState({ i: (this.state.i + 1) % 4 }); this.sched(); }, 9000); }
+renderVals() {
+const st = this.state;
+const P = [
+ { nome: 'Clínica Lumi', tipo: 'Site + agendamento online', url: 'clinicalumi.com.br', desc: 'O paciente marca a consulta pelo site e a clínica acompanha a agenda, os pacientes e as confirmações num painel só.', tags: ['Site', 'Agendamento', 'Painel'], cta: 'Testar o site ↗', href: 'https://oncall-hazel.vercel.app/demo/clinica-lumi' },
+ { nome: 'Churrasco na Brasa', tipo: 'Site com cardápio e reservas', url: 'churrasconabrasa.com.br', desc: 'Cardápio por categoria, reserva de mesa em poucos cliques e pedido direto no WhatsApp.', tags: ['Site', 'Cardápio', 'Reservas'], cta: 'Quero um assim →', href: '#diagnostico' },
+ { nome: 'Vértice Imóveis', tipo: 'Site imobiliário', url: 'verticeimoveis.com.br', desc: 'Catálogo com filtros por tipo de imóvel e agendamento de visita já com o imóvel escolhido.', tags: ['Site', 'Catálogo', 'Agendamento'], cta: 'Quero um assim →', href: '#diagnostico' },
+ { nome: 'Sistema de gestão', tipo: 'Painel para clínicas', url: 'app.sorrisoleve.com.br', desc: 'Agenda do dia, confirmações automáticas no WhatsApp, recebimentos e materiais, tudo num painel.', tags: ['Sistema', 'Automação', 'Financeiro'], cta: 'Quero um assim →', href: '#diagnostico' },
+];
+const go = (i) => { this.setState({ i }); this.sched(); };
+const itens = P.map((p, i) => ({ nome: p.nome, tipo: p.tipo, num: '0' + (i + 1), on: i === st.i, sel: i === st.i ? 'true' : 'false', bg: i === st.i ? 'rgba(255,255,255,.07)' : 'transparent', numC: i === st.i ? '#4ade80' : 'rgba(255,255,255,.4)', tC: i === st.i ? '#ffffff' : 'rgba(255,255,255,.7)', pick: () => go(i) }));
+return { itens, atual: P[st.i], isLumi: st.i === 0, isChurr: st.i === 1, isVert: st.i === 2, isSis: st.i === 3, dur: '9s', contador: '0' + (st.i + 1) + ' / 04', prev: () => go((st.i + 3) % 4), next: () => go((st.i + 1) % 4), hold: this.hold, free: this.free };
+}
+}
+</script>
+</body>
+</html>

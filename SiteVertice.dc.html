@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Site · Vértice Imóveis</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>.svt *{box-sizing:border-box}
+.svt a{color:inherit;text-decoration:none}
+.svt .hero{position:relative;height:900px;overflow:hidden;display:flex;flex-direction:column}
+.svt .bg{position:absolute;inset:0;background:url('/assets/d/2d34e0dda387b961e7defcdeafa8c291.jpg') center/cover no-repeat;animation:svtKb 22s ease-in-out infinite alternate}
+@keyframes svtKb{from{transform:scale(1.04)}to{transform:scale(1.12) translateX(-1.5%)}}
+.svt .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,12,.55) 0%,rgba(14,14,12,0) 30%,rgba(14,14,12,.25) 60%,rgba(14,14,12,.92) 100%)}
+.svt nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:26px max(24px,calc(50% - 620px))}
+.svt .logo{font-family:'Instrument Serif';font-size:30px;letter-spacing:.02em}
+.svt .logo i{color:#c8a96a}
+.svt .links{display:flex;gap:32px;font-size:14px;color:rgba(244,241,234,.85)}
+.svt .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font-weight:500;font-size:14px;transition:background .25s,color .25s,transform .2s}
+.svt .btn:hover{transform:translateY(-2px)}
+.svt .light{background:#f4f1ea;color:#0e0e0c}
+.svt .light:hover{background:#c8a96a}
+.svt .line{border:1px solid rgba(244,241,234,.5)}
+.svt .line:hover{background:rgba(244,241,234,.12)}
+.svt .wrap{position:relative;z-index:2;margin-top:auto;padding:0 max(24px,calc(50% - 620px)) 40px}
+.svt .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#c8a96a}
+.svt h1{font-family:'Instrument Serif';font-weight:400;font-size:clamp(56px,8.4vw,124px);line-height:.92;margin:14px 0 0;max-width:900px;letter-spacing:-.01em}
+.svt h1 i{color:#c8a96a}
+.svt .row{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-top:28px;flex-wrap:wrap}
+.svt .row p{max-width:420px;margin:0;font-size:16px;line-height:1.6;color:rgba(244,241,234,.82)}
+.svt .search{position:relative;z-index:2;margin:30px max(24px,calc(50% - 620px)) 40px;display:grid;grid-template-columns:repeat(3,1fr) auto;gap:0;background:rgba(244,241,234,.1);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(244,241,234,.2);border-radius:20px;overflow:hidden}
+.svt .search label{display:block;padding:16px 22px;border-right:1px solid rgba(244,241,234,.15);font-size:12px;color:rgba(244,241,234,.6)}
+.svt .search select{display:block;width:100%;margin-top:4px;background:none;border:0;color:#f4f1ea;font:500 15px Inter,sans-serif;appearance:none;cursor:pointer}
+.svt .search select option{color:#0e0e0c}
+.svt .search button{margin:10px;border:0;border-radius:14px;background:#c8a96a;color:#0e0e0c;font:600 15px Inter,sans-serif;padding:0 30px;cursor:pointer;transition:background .25s}
+.svt .search button:hover{background:#f4f1ea}
+.svt .thumbs{display:flex;gap:10px}
+.svt .thumbs img{width:96px;height:68px;object-fit:cover;border-radius:12px;border:1px solid rgba(244,241,234,.3);transition:transform .3s}
+.svt .thumbs img:hover{transform:translateY(-4px)}
+.svt .note{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:5;background:#f4f1ea;color:#0e0e0c;font-size:12px;font-weight:600;padding:8px 14px;border-radius:999px}
+@media (max-width:860px){.svt .links{display:none}
+.svt .search{grid-template-columns:1fr}
+.svt .search label{border-right:0;border-bottom:1px solid rgba(244,241,234,.15)}
+.svt .search button{padding:16px}}
+@media (prefers-reduced-motion:reduce){.svt *{animation:none!important}}
+.svt .sec{padding:120px max(24px,calc(50% - 620px))}
+.svt .ey{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#c8a96a}
+.svt .h2{font-family:'Instrument Serif';font-weight:400;font-size:68px;line-height:1;margin:14px 0 0;letter-spacing:-.01em}
+.svt .h2 i{color:#c8a96a}
+.svt .mt{color:rgba(244,241,234,.72);font-size:16px;line-height:1.7}
+.svt .pill3{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1px solid rgba(244,241,234,.15)}
+.svt .pill3 div{padding:30px 30px 0 0}
+.svt .pill3 b{display:block;font-family:'Instrument Serif';font-weight:400;font-size:46px;color:#c8a96a}
+.svt .pill3 h4{margin:10px 0 8px;font-size:18px;font-weight:500}
+.svt .cat{background:#f4f1ea;color:#0e0e0c}
+.svt .cat .mt{color:#55534c}
+.svt .fbar{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.svt .chips{display:flex;gap:8px;flex-wrap:wrap}
+.svt .chip{font:500 14px Inter,sans-serif;padding:11px 18px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.svt .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.svt .card{background:#ffffff;border-radius:22px;overflow:hidden;border:1px solid #e4e0d6;transition:transform .35s,box-shadow .35s}
+.svt .card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+.svt .card .im{position:relative;height:240px;background-size:cover;background-position:center}
+.svt .card .im span{position:absolute;left:14px;top:14px;background:rgba(14,14,12,.82);color:#f4f1ea;font-size:12px;padding:6px 12px;border-radius:999px}
+.svt .card .bd{padding:22px}
+.svt .card h3{margin:0;font-family:'Instrument Serif';font-weight:400;font-size:28px}
+.svt .card .loc{margin:4px 0 0;color:#6b6860;font-size:14px}
+.svt .card .sp{display:flex;gap:16px;margin:16px 0;font-size:13px;color:#3d3b36}
+.svt .card .ft{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ece8df;padding-top:16px}
+.svt .card .pr{font-family:'Instrument Serif';font-size:26px}
+.svt .card button{font:600 13px Inter,sans-serif;padding:10px 16px;border-radius:999px;border:1.5px solid #0e0e0c;background:none;cursor:pointer;transition:background .2s,color .2s}
+.svt .card button:hover{background:#0e0e0c;color:#f4f1ea}
+.svt .empty{grid-column:1/-1;text-align:center;padding:50px;color:#6b6860}
+.svt .qs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px}
+.svt .qq{border:1px solid rgba(244,241,234,.15);border-radius:22px;padding:30px}
+.svt .qq p{font-family:'Instrument Serif';font-size:24px;line-height:1.3;margin:0 0 22px}
+.svt .qq b{font-size:14px;font-weight:500}
+.svt .qq small{display:block;color:rgba(244,241,234,.55);font-size:13px}
+.svt .vis{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:30px;overflow:hidden;margin:0 max(24px,calc(50% - 620px))}
+.svt .vis .ph{background:url('/assets/d/8c28f3ab8bdf017a36179397462d2c35.jpg') center/cover;min-height:640px}
+.svt .vf{background:#1a1a17;padding:50px}
+.svt .vf label{display:block;font-size:13px;color:rgba(244,241,234,.7);margin-top:16px}
+.svt .vf input,.svt .vf select{display:block;width:100%;margin-top:7px;font:15px Inter,sans-serif;padding:14px 16px;border:1px solid rgba(244,241,234,.2);border-radius:14px;background:rgba(244,241,234,.05);color:#f4f1ea}
+.svt .vf select option{color:#0e0e0c}
+.svt .vf .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.svt .vf .go{margin-top:26px;width:100%;border:0;border-radius:999px;background:#c8a96a;color:#0e0e0c;font:600 16px Inter,sans-serif;padding:16px;cursor:pointer;transition:background .2s}
+.svt .vf .go:hover{background:#f4f1ea}
+.svt .err{margin:14px 0 0;color:#ffb4a8;font-size:14px}
+.svt .ok{padding:60px 0;text-align:center}
+.svt .ok .ic{width:64px;height:64px;margin:0 auto;border-radius:50%;border:1.5px solid #c8a96a;color:#c8a96a;display:grid;place-items:center;font-size:28px}
+.svt .ctc{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:end}
+.svt .ctc .ln{display:grid;gap:0;border-top:1px solid rgba(244,241,234,.15)}
+.svt .ctc .ln div{display:flex;justify-content:space-between;padding:20px 0;border-bottom:1px solid rgba(244,241,234,.15);font-size:15px}
+.svt .ctc .ln small{color:rgba(244,241,234,.55)}
+.svt footer{padding:40px max(24px,calc(50% - 620px)) 50px;display:flex;justify-content:space-between;color:rgba(244,241,234,.5);font-size:14px;border-top:1px solid rgba(244,241,234,.1)}
+
+</style>
+</helmet>
+<div class="svt" style="position: relative; width: 1440px; height: 4920px; overflow: hidden; background: #0e0e0c; color: #f4f1ea; font-family: Inter, system-ui, sans-serif">
+
+<section class="hero">
+<div class="bg" aria-hidden="true"></div>
+<nav>
+<a class="logo" href="#">Vértice <i>Imóveis</i></a>
+<div class="links"><a href="#imoveis">Comprar</a><a href="#imoveis">Lançamentos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+<a class="btn line" href="#visita">Agendar visita</a>
+</nav>
+<div class="wrap">
+<span class="eyebrow">Imóveis de alto padrão</span>
+<h1>Onde o seu <i>próximo capítulo</i> começa.</h1>
+<div class="row">
+<p>Casas e coberturas selecionadas, com atendimento pessoal do primeiro contato até a entrega das chaves.</p>
+<div class="thumbs" aria-label="Destaques"><img src="/assets/d/3e34aca24dcc4c32b6e21561a2b05ec1.jpg" alt="Casa com piscina e jardim"><img src="/assets/d/8c28f3ab8bdf017a36179397462d2c35.jpg" alt="Casa moderna com piscina"><img src="/assets/d/9b15ebcffb2693ebb0e27582f7277227.jpg" alt="Casa térrea com área de lazer"></div>
+</div>
+</div>
+<form class="search" aria-label="Buscar imóveis">
+<label>Tipo<select value="{{ hTipo }}" onChange="{{ setHTipo }}"><option>Todos</option><option>Casa</option><option>Cobertura</option><option>Apartamento</option></select></label>
+<label>Região<select><option>Todas as regiões</option><option>Centro</option><option>Zona Sul</option><option>Condomínios fechados</option></select></label>
+<label>Faixa de valor<select><option>Qualquer valor</option><option>Até R$ 1 milhão</option><option>R$ 1 a 3 milhões</option><option>Acima de R$ 3 milhões</option></select></label>
+<a href="#imoveis" onClick="{{ buscar }}" style="margin:10px;border-radius:14px;background:#c8a96a;color:#0e0e0c;font:600 15px Inter,sans-serif;padding:0 30px;display:grid;place-items:center">Buscar imóveis</a>
+</form>
+</section>
+
+<section class="sec" id="sobre">
+<span class="ey">A Vértice</span>
+<h2 class="h2" style="max-width:900px">Mais do que vender imóveis, a gente <i>encontra o lugar certo</i> para cada história.</h2>
+<div class="pill3">
+<div><b>01</b><h4>Curadoria</h4><p class="mt" style="margin:0">Só entram no nosso portfólio imóveis que a equipe visitou e aprovou.</p></div>
+<div><b>02</b><h4>Atendimento pessoal</h4><p class="mt" style="margin:0">Um corretor do começo ao fim, sem repassar você de mão em mão.</p></div>
+<div><b>03</b><h4>Segurança</h4><p class="mt" style="margin:0">Documentação conferida e acompanhamento jurídico até a escritura.</p></div>
+</div></section>
+
+<section class="sec cat" id="imoveis">
+<div class="fbar"><div><span class="ey" style="color:#8a6d35">Imóveis</span><h2 class="h2">Destaques do <i style="color:#8a6d35">portfólio</i>.</h2></div>
+<div class="chips" role="tablist"><sc-for list="{{ tipos }}" as="t" hint-placeholder-count="4"><button type="button" role="tab" class="chip" aria-selected="{{ t.on }}" onClick="{{ t.pick }}" style="background: {{ t.bg }}; color: {{ t.fg }}; border: 1.5px solid {{ t.bd }}">{{ t.label }}</button></sc-for></div></div>
+<div class="cards">
+<sc-for list="{{ lista }}" as="p" hint-placeholder-count="6"><article class="card"><div class="im" style="background-image: url('{{ p.img }}')"><span>{{ p.tipo }}</span></div><div class="bd"><h3>{{ p.nome }}</h3><p class="loc">{{ p.loc }}</p><div class="sp"><span>{{ p.q }} quartos</span><span>{{ p.v }} vagas</span><span>{{ p.m }} m²</span></div><div class="ft"><span class="pr">{{ p.preco }}</span><button type="button" onClick="{{ p.agendar }}">Agendar visita</button></div></div></article></sc-for>
+<sc-if value="{{ vazio }}" hint-placeholder-val="{{ false }}"><p class="empty">Nenhum imóvel desse tipo no momento. Fale com a gente que buscamos para você.</p></sc-if>
+</div>
+<p class="mt" style="font-size:13px;margin-top:24px">Imóveis e valores ilustrativos.</p>
+</section>
+
+<section class="sec"><span class="ey">Clientes</span><h2 class="h2">Histórias que <i>começaram aqui</i>.</h2>
+<div class="qs">
+<div class="qq"><p>"Visitamos só três casas e a terceira era exatamente o que a gente procurava."</p><b>Carolina e André</b><small>Compraram uma casa em condomínio</small></div>
+<div class="qq"><p>"O corretor resolveu toda a papelada. A gente só precisou escolher a cor das paredes."</p><b>Marcos L.</b><small>Comprou uma cobertura</small></div>
+<div class="qq"><p>"Atendimento atencioso do primeiro ao último dia, sem pressão nenhuma."</p><b>Helena R.</b><small>Comprou um apartamento</small></div>
+</div><p class="mt" style="font-size:13px;margin-top:18px">Depoimentos ilustrativos.</p></section>
+
+<section id="visita" style="padding-bottom:120px"><div class="vis">
+<div class="ph" role="img" aria-label="Casa moderna com piscina"></div>
+<div class="vf">
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}"><div class="ok"><div class="ic">✓</div><h3 class="h2" style="font-size:46px;margin-top:22px">Visita solicitada</h3><p class="mt" style="margin:12px 0 0">{{ resumo }}</p><p class="mt" style="font-size:14px">Um corretor confirma pelo WhatsApp em até 1 hora.</p><button type="button" class="go" onClick="{{ again }}" style="max-width:280px">Agendar outra visita</button></div></sc-if>
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}"><div>
+<span class="ey">Agendar visita</span><h3 class="h2" style="font-size:48px">Conheça o imóvel <i>pessoalmente</i>.</h3>
+<label>Imóvel<select value="{{ imovel }}" onChange="{{ setImovel }}"><sc-for list="{{ opcoes }}" as="o" hint-placeholder-count="6"><option>{{ o }}</option></sc-for></select></label>
+<label>Seu nome<input value="{{ nome }}" onChange="{{ setNome }}" autocomplete="name"></label>
+<label>WhatsApp<input value="{{ whats }}" onChange="{{ setWhats }}" inputmode="tel" autocomplete="tel" placeholder="(32) 9 0000-0000"></label>
+<div class="two"><label>Data<input type="date" value="{{ data }}" onChange="{{ setData }}"></label><label>Período<select value="{{ periodo }}" onChange="{{ setPeriodo }}"><option>Manhã</option><option>Tarde</option><option>Fim de tarde</option></select></label></div>
+<sc-if value="{{ hasErr }}" hint-placeholder-val="{{ false }}"><p class="err" role="alert">{{ err }}</p></sc-if>
+<button type="button" class="go" onClick="{{ send }}">Solicitar visita</button>
+</div></sc-if>
+</div></div></section>
+
+<section class="sec" id="contato" style="padding-top:0"><div class="ctc">
+<div><span class="ey">Contato</span><h2 class="h2">Vamos conversar sobre o seu <i>próximo endereço</i>?</h2>
+<a class="btn light" href="https://wa.me/5500000000000" style="margin-top:30px">Falar no WhatsApp →</a></div>
+<div class="ln"><div><small>Escritório</small><span>Rua das Palmeiras, 450 · Centro</span></div><div><small>Atendimento</small><span>Seg a sáb, 9h às 19h</span></div><div><small>Telefone</small><span>(32) 3000-0000</span></div><div><small>E-mail</small><span>contato@verticeimoveis.com</span></div></div>
+</div></section>
+
+<footer><span class="logo" style="font-size:24px;color:#f4f1ea">Vértice <i>Imóveis</i></span><span>© 2026 Vértice Imóveis · Site ilustrativo criado pela OnCall Solution</span></footer>
+
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4920}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { tipo: 'Todos', hTipo: 'Todos', imovel: '', nome: '', whats: '', data: '', periodo: 'Manhã', sent: false, err: '' };
+}
+renderVals() {
+const st = this.state; const set = (o) => this.setState(o);
+const all = [
+ { nome: 'Casa Jardim das Palmeiras', loc: 'Condomínio Alphaville', tipo: 'Casa', q: 4, v: 4, m: 420, preco: 'R$ 3,9 mi', img: '/assets/d/3e34aca24dcc4c32b6e21561a2b05ec1.jpg' },
+ { nome: 'Residência Horizonte', loc: 'Zona Sul', tipo: 'Casa', q: 5, v: 4, m: 510, preco: 'R$ 4,6 mi', img: '/assets/d/9b15ebcffb2693ebb0e27582f7277227.jpg' },
+ { nome: 'Cobertura Mirante', loc: 'Centro', tipo: 'Cobertura', q: 3, v: 3, m: 280, preco: 'R$ 2,8 mi', img: '/assets/d/8c28f3ab8bdf017a36179397462d2c35.jpg' },
+ { nome: 'Casa Vale Verde', loc: 'Condomínio Vale Verde', tipo: 'Casa', q: 4, v: 3, m: 380, preco: 'R$ 2,9 mi', img: '/assets/d/2d34e0dda387b961e7defcdeafa8c291.jpg' },
+ { nome: 'Apartamento Solar', loc: 'Bairro Jardins', tipo: 'Apartamento', q: 3, v: 2, m: 160, preco: 'R$ 1,4 mi', img: '/assets/d/3e34aca24dcc4c32b6e21561a2b05ec1.jpg' },
+ { nome: 'Cobertura Duplex Aurora', loc: 'Zona Sul', tipo: 'Cobertura', q: 4, v: 3, m: 340, preco: 'R$ 3,4 mi', img: '/assets/d/8c28f3ab8bdf017a36179397462d2c35.jpg' },
+];
+const tipos = ['Todos', 'Casa', 'Cobertura', 'Apartamento'].map((t) => ({ label: t, on: t === st.tipo ? 'true' : 'false', bg: t === st.tipo ? '#0e0e0c' : 'transparent', fg: t === st.tipo ? '#f4f1ea' : '#0e0e0c', bd: t === st.tipo ? '#0e0e0c' : '#cfcac0', pick: () => set({ tipo: t }) }));
+const goVisit = () => { const el = typeof document !== 'undefined' && document.getElementById('visita'); if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth' }); };
+const lista = all.filter((p) => st.tipo === 'Todos' || p.tipo === st.tipo).map((p) => Object.assign({}, p, { agendar: () => { set({ imovel: p.nome, sent: false }); goVisit(); } }));
+const opcoes = all.map((p) => p.nome);
+const imovel = st.imovel || opcoes[0];
+const send = () => {
+  if (!st.nome.trim()) return set({ err: 'Coloque seu nome.' });
+  if (st.whats.replace(/\D/g, '').length < 10) return set({ err: 'Coloque um WhatsApp com DDD.' });
+  if (!st.data) return set({ err: 'Escolha o dia da visita.' });
+  set({ sent: true, err: '' });
+};
+const dt = st.data ? st.data.split('-').reverse().join('/') : '';
+return {
+  tipos, lista, vazio: lista.length === 0, opcoes, imovel,
+  hTipo: st.hTipo, setHTipo: (e) => set({ hTipo: e.target.value }), buscar: () => set({ tipo: st.hTipo }),
+  nome: st.nome, whats: st.whats, data: st.data, periodo: st.periodo,
+  setImovel: (e) => set({ imovel: e.target.value }), setNome: (e) => set({ nome: e.target.value, err: '' }), setWhats: (e) => set({ whats: e.target.value, err: '' }),
+  setData: (e) => set({ data: e.target.value, err: '' }), setPeriodo: (e) => set({ periodo: e.target.value }),
+  send, sent: st.sent, notSent: !st.sent, hasErr: !!st.err, err: st.err,
+  resumo: st.nome.split(' ')[0] + ', visita ao ' + imovel + ' em ' + dt + ' (' + st.periodo.toLowerCase() + ').',
+  again: () => set({ sent: false, nome: '', whats: '', data: '' }),
+};
+}
+}
+</script>
+</body>
+</html>

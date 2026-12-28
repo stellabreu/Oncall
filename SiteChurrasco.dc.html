@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Site · Churrasco na Brasa</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>.sch *{box-sizing:border-box}
+.sch a{color:inherit;text-decoration:none}
+.sch .hero{position:relative;height:900px;overflow:hidden;display:flex;flex-direction:column}
+.sch .bg{position:absolute;inset:0;background:url('/assets/d/f855164ee3f252e1f817acd7599f8cd9.jpg') center 30%/cover no-repeat;transform:scale(1.06);animation:schZoom 18s ease-in-out infinite alternate}
+.sch .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,12,8,.96) 0%,rgba(18,12,8,.82) 38%,rgba(18,12,8,.35) 70%,rgba(18,12,8,.55) 100%),linear-gradient(0deg,rgba(18,12,8,.9),rgba(18,12,8,0) 35%)}
+@keyframes schZoom{to{transform:scale(1.14)}}
+.sch .ember{position:absolute;width:6px;height:6px;border-radius:50%;background:#ff7a2b;box-shadow:0 0 12px 3px rgba(255,122,43,.7);opacity:0;animation:schRise 6s linear infinite}
+@keyframes schRise{0%{opacity:0;transform:translateY(0)}10%{opacity:1}100%{opacity:0;transform:translateY(-620px) translateX(40px)}}
+.sch nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:26px max(24px,calc(50% - 600px))}
+.sch .logo{font-family:'Bebas Neue';font-size:30px;letter-spacing:.04em}
+.sch .logo span{color:#ff6a1a}
+.sch .links{display:flex;gap:30px;font-size:14px;color:rgba(246,239,230,.8)}
+.sch .links a:hover{color:#fff}
+.sch .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .2s,background .2s}
+.sch .btn:hover{transform:translateY(-2px)}
+.sch .fire{background:#ff6a1a;color:#1a0d05}
+.sch .fire:hover{background:#ff8340}
+.sch .ghost{border:1.5px solid rgba(246,239,230,.45)}
+.sch .wrap{position:relative;z-index:2;flex:1;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:20px max(24px,calc(50% - 600px)) 70px}
+.sch .tag{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#ffb27a}
+.sch .tag::before{content:"";width:30px;height:2px;background:#ff6a1a}
+.sch h1{font-family:'Bebas Neue';font-weight:400;font-size:clamp(64px,9vw,128px);line-height:.88;margin:18px 0 0;letter-spacing:.01em}
+.sch h1 em{font-style:normal;color:#ff6a1a}
+.sch .lead{max-width:440px;font-size:17px;line-height:1.6;color:rgba(246,239,230,.82);margin:22px 0 30px}
+.sch .cta{display:flex;gap:12px;flex-wrap:wrap}
+.sch .info{display:flex;gap:30px;margin-top:40px;font-size:13px;color:rgba(246,239,230,.7)}
+.sch .info b{display:block;font-family:'Bebas Neue';font-weight:400;font-size:30px;color:#f6efe6;letter-spacing:.03em}
+.sch .plate{justify-self:end;width:min(380px,100%);border-radius:24px;overflow:hidden;background:#1f150e;border:1px solid rgba(255,255,255,.08);box-shadow:0 40px 80px -30px rgba(0,0,0,.9);animation:schFloat 7s ease-in-out infinite}
+@keyframes schFloat{50%{transform:translateY(-10px)}}
+.sch .plate img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.sch .plate div{padding:16px 20px;display:flex;justify-content:space-between;align-items:center}
+.sch .plate small{color:rgba(246,239,230,.6);display:block;font-size:12px}
+.sch .plate strong{font-family:'Bebas Neue';font-weight:400;font-size:26px;letter-spacing:.03em}
+.sch .chip{font-size:12px;padding:6px 10px;border-radius:999px;background:rgba(255,106,26,.15);color:#ffb27a}
+.sch .note{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:5;background:#f6efe6;color:#120c08;font-size:12px;font-weight:600;padding:8px 14px;border-radius:999px}
+@media (max-width:860px){.sch .links{display:none}
+.sch .wrap{grid-template-columns:1fr}
+.sch .plate{justify-self:start;width:260px}}
+@media (prefers-reduced-motion:reduce){.sch *{animation:none!important}}
+.sch .sec{padding:110px max(24px,calc(50% - 600px))}
+.sch .kick{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#ffb27a}
+.sch .kick::before{content:"";width:30px;height:2px;background:#ff6a1a}
+.sch .h2{font-family:'Bebas Neue';font-weight:400;font-size:72px;line-height:.92;margin:16px 0 0;letter-spacing:.01em}
+.sch .h2 em{font-style:normal;color:#ff6a1a}
+.sch .muted{color:rgba(246,239,230,.75);font-size:16px;line-height:1.65}
+.sch .about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.sch .about .ph{position:relative;height:520px;border-radius:26px;overflow:hidden;background:url('/assets/d/f855164ee3f252e1f817acd7599f8cd9.jpg') center/cover}
+.sch .about .ph span{position:absolute;left:20px;bottom:20px;background:#ff6a1a;color:#1a0d05;font-weight:600;font-size:14px;padding:10px 16px;border-radius:999px}
+.sch .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.sch .stats div{background:#1c130c;border:1px solid rgba(255,255,255,.07);border-radius:18px;padding:20px}
+.sch .stats b{display:block;font-family:'Bebas Neue';font-weight:400;font-size:40px;color:#ff6a1a}
+.sch .stats small{color:rgba(246,239,230,.7);font-size:13px}
+.sch .menu{background:#1a110b}
+.sch .tabs{display:flex;gap:10px;margin:34px 0 30px;flex-wrap:wrap}
+.sch .tab{font:600 14px Inter,sans-serif;padding:12px 20px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.sch .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px 40px}
+.sch .item{display:flex;gap:18px;align-items:baseline;padding:20px 0;border-bottom:1px dashed rgba(246,239,230,.18)}
+.sch .item h4{margin:0;font-size:18px;font-weight:600}
+.sch .item p{margin:4px 0 0;font-size:14px;color:rgba(246,239,230,.65)}
+.sch .item .dots{flex:1}
+.sch .item .pr{font-family:'Bebas Neue';font-size:26px;color:#ffb27a;white-space:nowrap}
+.sch .hl{display:inline-block;margin-left:8px;font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px;background:rgba(255,106,26,.18);color:#ffb27a;vertical-align:middle}
+.sch .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.sch .q{background:#1c130c;border:1px solid rgba(255,255,255,.07);border-radius:22px;padding:28px}
+.sch .q .st{color:#ff8a3d;letter-spacing:3px;font-size:15px}
+.sch .q p{font-size:16px;line-height:1.6;margin:14px 0 18px}
+.sch .q b{font-size:14px}
+.sch .q small{display:block;color:rgba(246,239,230,.55);font-size:13px}
+.sch .res{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.sch .form{background:#f6efe6;color:#1a0d05;border-radius:26px;padding:36px}
+.sch .form label{display:block;font-size:13px;font-weight:600;margin-top:16px}
+.sch .form input,.sch .form select{display:block;width:100%;margin-top:7px;font:15px Inter,sans-serif;padding:14px 16px;border:1.5px solid #e4d9c9;border-radius:14px;background:#fffaf3;color:#1a0d05}
+.sch .form .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sch .form button{margin-top:24px;width:100%;border:0;border-radius:999px;background:#ff6a1a;color:#1a0d05;font:700 16px Inter,sans-serif;padding:16px;cursor:pointer;transition:background .2s}
+.sch .form button:hover{background:#ff8340}
+.sch .err{margin:14px 0 0;color:#b42318;font-size:14px;font-weight:600}
+.sch .ok{text-align:center;padding:30px 10px}
+.sch .ok .ic{width:64px;height:64px;margin:0 auto;border-radius:50%;background:#ff6a1a;display:grid;place-items:center;font-size:30px;color:#1a0d05}
+.sch .perks{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.sch .perks li{display:flex;gap:12px;align-items:center;font-size:15px}
+.sch .perks li::before{content:"";width:8px;height:8px;border-radius:50%;background:#ff6a1a;flex:none}
+.sch .contact{background:#ff6a1a;color:#1a0d05;border-radius:30px;margin:0 max(24px,calc(50% - 600px));padding:60px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.sch .contact .h2 em{color:#fff}
+.sch .cinfo{display:grid;gap:14px;font-size:15px}
+.sch .cinfo div{background:rgba(26,13,5,.08);border-radius:16px;padding:16px 18px}
+.sch .cinfo small{display:block;font-size:12px;opacity:.7}
+.sch .wa{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:#1a0d05;color:#f6efe6;padding:16px 26px;border-radius:999px;font-weight:600}
+.sch footer{padding:60px max(24px,calc(50% - 600px)) 50px;display:flex;justify-content:space-between;align-items:center;color:rgba(246,239,230,.6);font-size:14px}
+
+</style>
+</helmet>
+<div class="sch" style="position: relative; width: 1440px; height: 4520px; overflow: hidden; background: #120c08; color: #f6efe6; font-family: Inter, system-ui, sans-serif">
+
+<section class="hero">
+<div class="bg" aria-hidden="true"></div>
+<span class="ember" style="left:62%;bottom:10%;animation-delay:0s"></span>
+<span class="ember" style="left:70%;bottom:6%;animation-delay:1.6s"></span>
+<span class="ember" style="left:78%;bottom:12%;animation-delay:3.1s"></span>
+<span class="ember" style="left:55%;bottom:4%;animation-delay:4.4s"></span>
+<nav>
+<a class="logo" href="#">Churrasco <span>na Brasa</span></a>
+<div class="links"><a href="#cardapio">Cardápio</a><a href="#reserva">Reservas</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+<a class="btn fire" href="#reserva">Reservar mesa</a>
+</nav>
+<div class="wrap">
+<div>
+<span class="tag">Churrascaria · desde 2009</span>
+<h1>O sabor da<br><em>brasa</em> de<br>verdade.</h1>
+<p class="lead">Cortes nobres assados lentamente na brasa de lenha, acompanhamentos da casa e aquele clima de domingo em família.</p>
+<div class="cta"><a class="btn fire" href="#reserva">Reservar mesa →</a><a class="btn ghost" href="#cardapio">Ver cardápio</a></div>
+<div class="info"><span><b>12h–23h</b>Todos os dias</span><span><b>+30</b>Cortes no rodízio</span><span><b>Delivery</b>Pelo WhatsApp</span></div>
+</div>
+<figure class="plate" style="margin:0">
+<img src="/assets/d/c4a6fa2875a8f5447e0a2a656505b4a3.jpg" alt="Picanha fatiada na chapa com acompanhamentos">
+<div><span><small>Prato da casa</small><strong>Picanha na brasa</strong></span><span class="chip">Mais pedido</span></div>
+</figure>
+</div>
+</section>
+
+<section class="sec" id="sobre"><div class="about">
+<div class="ph" role="img" aria-label="Churrasqueiro preparando os pratos"><span>Brasa acesa todos os dias</span></div>
+<div><span class="kick">Nossa história</span><h2 class="h2">Tradição de família, <em>fogo de chão</em> e muito sabor.</h2>
+<p class="muted" style="margin-top:22px">O Churrasco na Brasa nasceu no quintal da família, nos almoços de domingo. Hoje a receita é a mesma: carne selecionada, sal grosso, lenha de eucalipto e paciência para cada corte chegar no ponto certo.</p>
+<div class="stats"><div><b>15</b><small>anos de brasa</small></div><div><b>+30</b><small>cortes no rodízio</small></div><div><b>4,9</b><small>de nota dos clientes</small></div></div></div>
+</div></section>
+
+<section class="sec menu" id="cardapio">
+<span class="kick">Cardápio</span><h2 class="h2">Escolha o seu <em>corte</em>.</h2>
+<div class="tabs" role="tablist"><sc-for list="{{ cats }}" as="c" hint-placeholder-count="5"><button type="button" role="tab" class="tab" aria-selected="{{ c.on }}" onClick="{{ c.pick }}" style="background: {{ c.bg }}; color: {{ c.fg }}; border: 1.5px solid {{ c.bd }}">{{ c.label }}</button></sc-for></div>
+<div class="grid2"><sc-for list="{{ itens }}" as="it" hint-placeholder-count="6"><div class="item"><div><h4>{{ it.n }}<sc-if value="{{ it.hl }}" hint-placeholder-val="{{ false }}"><span class="hl">Mais pedido</span></sc-if></h4><p>{{ it.d }}</p></div><span class="dots"></span><span class="pr">{{ it.p }}</span></div></sc-for></div>
+<p class="muted" style="font-size:13px;margin-top:26px">Preços ilustrativos.</p>
+</section>
+
+<section class="sec"><span class="kick">Quem já veio</span><h2 class="h2">O que dizem da <em>casa</em>.</h2>
+<div class="quotes">
+<div class="q"><span class="st">★★★★★</span><p>"A picanha chega no ponto exato e o atendimento é de casa. Virou nosso almoço de domingo."</p><b>Mariana S.</b><small>Cliente desde 2019</small></div>
+<div class="q"><span class="st">★★★★★</span><p>"Fizemos o aniversário do meu pai aqui. Reservei pelo site e a mesa estava pronta quando chegamos."</p><b>Rafael T.</b><small>Reservou para 12 pessoas</small></div>
+<div class="q"><span class="st">★★★★★</span><p>"Rodízio caprichado, costela que desmancha e o pão de alho é viciante."</p><b>Juliana P.</b><small>Veio com a família</small></div>
+</div><p class="muted" style="font-size:13px;margin-top:18px">Depoimentos ilustrativos.</p></section>
+
+<section class="sec menu" id="reserva"><div class="res">
+<div><span class="kick">Reservas</span><h2 class="h2">Garanta a sua <em>mesa</em>.</h2>
+<p class="muted" style="margin-top:20px">Escolha o dia, o horário e quantas pessoas vêm. A gente confirma pelo WhatsApp em poucos minutos.</p>
+<ul class="perks"><li>Mesas para grupos de até 30 pessoas</li><li>Espaço kids aos fins de semana</li><li>Estacionamento no local</li></ul></div>
+<div class="form">
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}"><div class="ok"><div class="ic">✓</div><h3 style="font-family:'Bebas Neue';font-weight:400;font-size:40px;margin:18px 0 6px">Reserva recebida!</h3><p style="margin:0;font-size:16px">{{ resumo }}</p><p style="margin:10px 0 0;font-size:14px;color:#6b5a4a">Vamos confirmar pelo WhatsApp.</p><button type="button" onClick="{{ again }}" style="margin-top:24px">Fazer outra reserva</button></div></sc-if>
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}"><div>
+<h3 style="margin:0;font-size:20px">Reservar mesa</h3>
+<label>Seu nome<input value="{{ nome }}" onChange="{{ setNome }}" autocomplete="name" placeholder="Como podemos te chamar?"></label>
+<label>WhatsApp<input value="{{ whats }}" onChange="{{ setWhats }}" inputmode="tel" autocomplete="tel" placeholder="(32) 9 0000-0000"></label>
+<div class="two"><label>Data<input type="date" value="{{ data }}" onChange="{{ setData }}"></label><label>Horário<select value="{{ hora }}" onChange="{{ setHora }}"><option>12:00</option><option>13:00</option><option>14:00</option><option>19:00</option><option>20:00</option><option>21:00</option></select></label></div>
+<label>Pessoas<select value="{{ pessoas }}" onChange="{{ setPessoas }}"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10+</option></select></label>
+<sc-if value="{{ hasErr }}" hint-placeholder-val="{{ false }}"><p class="err" role="alert">{{ err }}</p></sc-if>
+<button type="button" onClick="{{ send }}">Confirmar reserva</button>
+</div></sc-if>
+</div></div></section>
+
+<section style="padding:110px 0 0" id="contato"><div class="contact">
+<div><span class="kick" style="color:#1a0d05">Contato</span><h2 class="h2">Bateu a fome? <em>Chama no zap.</em></h2>
+<p style="font-size:16px;line-height:1.6;margin:18px 0 0;max-width:420px">Pedidos para viagem, delivery e reservas para eventos direto com a gente.</p>
+<a class="wa" href="https://wa.me/5500000000000">Pedir pelo WhatsApp →</a></div>
+<div class="cinfo"><div><small>Endereço</small>Av. das Brasas, 123 · Centro</div><div><small>Horário</small>Todos os dias, das 12h às 23h</div><div><small>Telefone</small>(32) 3000-0000</div></div>
+</div></section>
+
+<footer><span class="logo" style="font-size:26px;color:#f6efe6">Churrasco <span>na Brasa</span></span><span>© 2026 Churrasco na Brasa · Site ilustrativo criado pela OnCall Solution</span></footer>
+
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4520}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { cat: 0, nome: '', whats: '', data: '', hora: '12:00', pessoas: '2', sent: false, err: '' };
+}
+renderVals() {
+const st = this.state; const set = (o) => this.setState(o);
+const menu = [
+ ['Rodízio', [['Rodízio completo', '+30 cortes, buffet de saladas e acompanhamentos', 'R$ 129', true], ['Rodízio kids', 'De 6 a 12 anos', 'R$ 64', false], ['Picanha', 'Fatiada na hora, na brasa de lenha', 'incluso', true], ['Costela fogo de chão', '12 horas no fogo', 'incluso', false], ['Fraldinha', 'Macia e suculenta', 'incluso', false], ['Cupim', 'Assado lentamente', 'incluso', false]]],
+ ['Cortes à la carte', [['Picanha na brasa (500g)', 'Com farofa, vinagrete e arroz', 'R$ 139', true], ['Ancho (400g)', 'Corte do contrafilé com marmoreio', 'R$ 118', false], ['Costela 12h (600g)', 'Com mandioca na manteiga', 'R$ 112', false], ['Maminha (500g)', 'Com batata rústica', 'R$ 98', false]]],
+ ['Acompanhamentos', [['Pão de alho', 'Receita da casa', 'R$ 18', true], ['Mandioca na manteiga', 'Porção para 2', 'R$ 24', false], ['Farofa de bacon', 'Crocante', 'R$ 19', false], ['Vinagrete', 'Tomate, cebola e cheiro-verde', 'R$ 12', false]]],
+ ['Bebidas', [['Chopp artesanal', '500 ml', 'R$ 19', false], ['Caipirinha', 'Limão, maracujá ou morango', 'R$ 24', true], ['Suco natural', '400 ml', 'R$ 12', false], ['Refrigerante', 'Lata', 'R$ 7', false]]],
+ ['Sobremesas', [['Petit gâteau', 'Com sorvete de creme', 'R$ 29', true], ['Pudim de leite', 'Receita da avó', 'R$ 16', false], ['Abacaxi na brasa', 'Com canela e sorvete', 'R$ 22', false]]],
+];
+const cats = menu.map((m, i) => ({ label: m[0], on: i === st.cat ? 'true' : 'false', bg: i === st.cat ? '#ff6a1a' : 'transparent', fg: i === st.cat ? '#1a0d05' : '#f6efe6', bd: i === st.cat ? '#ff6a1a' : 'rgba(246,239,230,.3)', pick: () => set({ cat: i }) }));
+const itens = menu[st.cat][1].map((x) => ({ n: x[0], d: x[1], p: x[2], hl: x[3] }));
+const send = () => {
+  if (!st.nome.trim()) return set({ err: 'Coloque seu nome para a reserva.' });
+  if (st.whats.replace(/\D/g, '').length < 10) return set({ err: 'Coloque um WhatsApp com DDD para confirmarmos.' });
+  if (!st.data) return set({ err: 'Escolha o dia da reserva.' });
+  set({ sent: true, err: '' });
+};
+const dt = st.data ? st.data.split('-').reverse().join('/') : '';
+return {
+  cats, itens, send,
+  nome: st.nome, whats: st.whats, data: st.data, hora: st.hora, pessoas: st.pessoas,
+  setNome: (e) => set({ nome: e.target.value, err: '' }), setWhats: (e) => set({ whats: e.target.value, err: '' }),
+  setData: (e) => set({ data: e.target.value, err: '' }), setHora: (e) => set({ hora: e.target.value }), setPessoas: (e) => set({ pessoas: e.target.value }),
+  sent: st.sent, notSent: !st.sent, hasErr: !!st.err, err: st.err,
+  resumo: st.nome.split(' ')[0] + ', mesa para ' + st.pessoas + ' pessoas em ' + dt + ' às ' + st.hora + '.',
+  again: () => set({ sent: false, nome: '', whats: '', data: '' }),
+};
+}
+}
+</script>
+</body>
+</html>
