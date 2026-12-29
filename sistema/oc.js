@@ -20,7 +20,7 @@
       .catch(function (e) { syncTxt = 'Sem conexão'; emit(); toast(e.message); });
   }
   function salvar(aba, d) {
-    var arr = db[aba], old = d.id && arr.find(function (x) { return x.id === d.id; });
+    var arr = db[aba] || (db[aba] = []), old = d.id && arr.find(function (x) { return x.id === d.id; });
     if (!d.id) d.id = Math.random().toString(36).slice(2, 10);
     if (old) Object.assign(old, d); else { d.criado_em = new Date().toISOString(); arr.unshift(d); }
     emit();
@@ -28,7 +28,7 @@
       .catch(function (e) { toast('Não salvou: ' + e.message); carregar(); });
   }
   function apagar(aba, id) {
-    db[aba] = db[aba].filter(function (x) { return x.id !== id; }); emit();
+    db[aba] = (db[aba] || []).filter(function (x) { return x.id !== id; }); emit();
     return api({ acao: 'apagar', aba: aba, id: id }).then(function () { toast('Apagado'); }).catch(function (e) { toast(e.message); carregar(); });
   }
   function hist(l, txt) { l.historico = (dm(hoje()) + '|' + txt) + (l.historico ? '\n' + l.historico : ''); return l; }
