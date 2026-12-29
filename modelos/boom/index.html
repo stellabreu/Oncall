@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boom Burguer</title>
+<meta name="claude:search" content="Site de demonstração de uma hamburgueria fictícia, em vermelho e amarelo. Um hambúrguer gigante explode em camadas e se monta de novo; o cardápio soma o pedido na tela.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Anton&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h2{font-weight:400;line-height:1;font-size:clamp(44px,8vw,112px);text-wrap:balance}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}.w{width:min(1240px,100% - 40px);margin-inline:auto}section{padding:clamp(72px,11vw,150px) 0}
+nav{position:absolute;z-index:9;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px clamp(20px,4vw,56px)}nav b{font-size:22px;letter-spacing:-.02em}nav div{display:flex;gap:26px;align-items:center}nav a{text-decoration:none;font-weight:500}nav a:not(.b):hover{text-decoration:underline;text-underline-offset:5px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:99px;background:var(--ac);color:var(--on);font-weight:700;text-decoration:none;transition:transform .2s,filter .2s}.b:hover{transform:translateY(-3px);filter:brightness(1.08)}.b:active{transform:scale(.96)}
+.hero{position:relative;height:100svh;min-height:620px;max-height:1100px;overflow:hidden;padding:0}.o{position:absolute;left:50%;translate:-50% 0;height:92%;aspect-ratio:908/1136;pointer-events:none}.o img{width:100%;height:100%}
+.pal{position:absolute;left:0;right:0;text-align:center;line-height:1;white-space:nowrap;margin:0}.lado{position:absolute;z-index:5;max-width:310px}.lado p{font-size:clamp(17px,1.5vw,21px);line-height:1.35;margin-bottom:20px}
+.js .r{opacity:0;transform:translateY(46px)}.js .r.on{opacity:1;transform:none;transition:opacity .8s,transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*90ms)}
+footer{padding:30px 0;font-size:15px;border-top:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+@media(max-width:760px){nav div a:not(.b){display:none}nav .b{min-height:44px;padding:0 18px;font-size:15px}.o{height:auto;width:112vw;max-height:78%;bottom:12%}.lado{left:20px!important;right:20px!important;bottom:26px!important;top:auto!important;max-width:none;text-align:center}.lado p{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.pal,h2,.num{font-family:Anton,Impact,sans-serif;text-transform:uppercase}h2{line-height:1.14}:root{--bg:#a81c08;--ink:#fff3df;--ac:#ffd21e;--on:#3a0a00}
+.hero{background:radial-gradient(60% 60% at 50% 60%,#f0430f,#a81c08 55%,#5e0903)}.pal{top:12%;font-size:clamp(90px,17.6vw,44svh);color:#ffd9a0;letter-spacing:-.02em}
+.o{bottom:-3%;translate:calc(-50% + var(--mx,0)*-26px) calc(var(--my,0)*-16px)}.o i{position:absolute;inset:0;background:url(heroi.webp) center/100% 100%;clip-path:inset(var(--a) 0 calc(99.7% - var(--z)) 0);transition:transform .75s cubic-bezier(.3,1.7,.4,1)}
+.o{pointer-events:auto;cursor:pointer}.solto .o i{transform:translate(var(--x),var(--y)) rotate(var(--g));transition:transform .28s cubic-bezier(.1,.9,.2,1)}.solto .pal{animation:treme .3s 2}@keyframes treme{25%{transform:translate(-10px,6px) rotate(-1deg)}75%{transform:translate(10px,-6px) rotate(1deg)}}
+.f{position:absolute;width:7px;height:7px;border-radius:50%;background:#ffb52e;box-shadow:0 0 14px #ff7a1a;bottom:-12px;animation:sobe linear infinite}@keyframes sobe{to{transform:translateY(-105svh) translateX(40px);opacity:0}}
+.lado{left:clamp(20px,4vw,56px);bottom:7%}.dir{left:auto;right:clamp(20px,4vw,56px);text-align:right}
+.fita{background:var(--ac);color:#3a0a00;overflow:hidden;padding:14px 0;white-space:nowrap}.fita div{display:inline-block;font:400 clamp(26px,3.4vw,44px)/1 Anton;text-transform:uppercase;animation:anda 26s linear infinite}@keyframes anda{to{transform:translateX(-50%)}}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}.menu article{position:relative;border-radius:26px;overflow:hidden;background:#5e0903}.menu img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .6s}.menu article:hover img{transform:scale(1.07) rotate(-2deg)}.menu div{padding:20px 22px 24px}.menu h3{font:400 32px/1.05 Anton;text-transform:uppercase}.menu p{opacity:.86;margin:8px 0 18px;min-height:3em}.menu span{display:flex;justify-content:space-between;align-items:center}.num{font-size:30px}
+.fim{background:var(--ac);color:#3a0a00;text-align:center}.fim h2{font-size:clamp(60px,14vw,210px)}.fim p{margin:18px auto 28px;max-width:34ch;font-size:20px}.fim .b{background:#3a0a00;color:#ffd21e}
+@media(max-width:760px){.dir{display:none}.pal{top:12%;font-size:min(25vw,12.5svh);line-height:1.08}.pal span{display:block}.o{bottom:19%;width:min(112vw,52svh)}.hero::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(transparent,#5e0903 60%)}.menu{grid-template-columns:1fr}.menu p{min-height:0}}
+</style>
+</head>
+<body>
+<header class="hero" id="topo"><nav><b>Boom Burguer</b><div><a href="#menu">Cardápio</a><a href="#pedido">Pedido</a><a class="b" href="#menu">Pedir agora</a></div></nav>
+<h1 class="pal">Boom <span>Burguer</span></h1><div class="o" role="img" aria-label="Hambúrguer explodindo em camadas"><i style="--a:0%;--z:47.6%;--x:-34px;--y:-150px;--g:-16deg"></i><i style="--a:47.6%;--z:59%;--x:40px;--y:-70px;--g:11deg"></i><i style="--a:59%;--z:66.5%;--x:-46px;--y:-6px;--g:-9deg"></i><i style="--a:66.5%;--z:78.5%;--x:38px;--y:60px;--g:8deg"></i><i style="--a:78.5%;--z:100%;--x:-20px;--y:120px;--g:-5deg"></i></div>
+<div class="lado"><p>Smash na chapa quente, cheddar que escorre e pão macio. Hambúrguer que faz barulho.</p><a class="b" href="#menu">Ver o cardápio</a></div>
+<div class="lado dir" ><button class="b" id="boom" style="background:#5e0903;color:#ffd9a0">Explodir de novo</button></div></header>
+<div class="fita" aria-hidden="true"><div>Smash na hora&ensp;✸&ensp;Cheddar escorrendo&ensp;✸&ensp;Pão macio&ensp;✸&ensp;Smash na hora&ensp;✸&ensp;Cheddar escorrendo&ensp;✸&ensp;Pão macio&ensp;✸&ensp;Smash na hora&ensp;✸&ensp;Cheddar escorrendo&ensp;✸&ensp;Pão macio&ensp;✸&ensp;Smash na hora&ensp;✸&ensp;Cheddar escorrendo&ensp;✸&ensp;Pão macio&ensp;✸&ensp;Smash na hora&ensp;✸&ensp;Cheddar escorrendo&ensp;✸&ensp;Pão macio&ensp;✸&ensp;Smash na hora&ensp;✸&ensp;Cheddar escorrendo&ensp;✸&ensp;Pão macio&ensp;✸&ensp;</div></div>
+<section id="menu"><div class="w"><h2 class="r">Escolhe a sua explosão</h2><div class="menu"><article class="r" style="--i:0"><img src="1.webp" alt="Boom Duplo" loading="lazy"><div><h3>Boom Duplo</h3><p>Dois smashes, cheddar derretido e bacon crocante.</p><span><b class="num">R$ 38</b><button class="b" data-v="38">Quero</button></span></div></article><article class="r" style="--i:1"><img src="2.webp" alt="Boom Frango" loading="lazy"><div><h3>Boom Frango</h3><p>Frango frito na hora, salada e molho picante.</p><span><b class="num">R$ 34</b><button class="b" data-v="34">Quero</button></span></div></article><article class="r" style="--i:2"><img src="3.webp" alt="Boom Fritas" loading="lazy"><div><h3>Boom Fritas</h3><p>Batata voando no molho da casa.</p><span><b class="num">R$ 19</b><button class="b" data-v="19">Quero</button></span></div></article></div></div></section>
+<section class="fim" id="pedido"><div class="w"><h2 class="r" id="tot">Bateu a fome?</h2><p id="txt" aria-live="polite">Toque em Quero no cardápio e veja o seu pedido somando aqui.</p><a class="b" href="#menu">Voltar ao cardápio</a></div></section>
+<footer><div class="w"><span>Boom Burguer</span><span>Projeto conceito criado pela <a href="https://www.instagram.com/oncallsolution/">OnCall Solution</a>. Marca, preços e textos são fictícios.</span></div></footer>
+<script>{
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.r').forEach(e=>io.observe(e));
+const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,hero=document.querySelector('.hero');
+if(!calmo)hero.addEventListener('pointermove',e=>{const b=hero.getBoundingClientRect();hero.style.setProperty('--mx',((e.clientX-b.left)/b.width-.5).toFixed(3));hero.style.setProperty('--my',((e.clientY-b.top)/b.height-.5).toFixed(3))});
+const boom=()=>{if(calmo)return;hero.classList.add('solto');setTimeout(()=>hero.classList.remove('solto'),620)};
+document.getElementById('boom').onclick=boom;document.querySelector('.o').onclick=boom;setTimeout(boom,700);
+if(!calmo)for(let k=0;k<22;k++){const f=document.createElement('span');f.className='f';f.style.cssText=`left:${Math.random()*100}%;animation-duration:${4+Math.random()*6}s;animation-delay:-${Math.random()*9}s;scale:${.4+Math.random()}`;hero.append(f)}
+let q=0,s=0;document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{q++;s+=+b.dataset.v;b.textContent='Mais um';document.getElementById('tot').textContent=`R$ ${s}`;document.getElementById('txt').textContent=`${q} ${q>1?'itens':'item'} no pedido. Este é um site de demonstração, nada será cobrado.`});
+}</script>
+</body>
+</html>
