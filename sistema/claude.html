@@ -41,10 +41,10 @@ a{color:inherit;text-decoration:none}
 </aside>
 <main style="flex: 1; padding: 30px 36px; box-sizing: border-box; display: grid; grid-template-columns: 1fr 380px; gap: 20px; min-width: 0">
 <div style="display: flex; flex-direction: column; gap: 18px; min-height: 0">
-<header><p style="margin: 0; color: #5d5d58">O coração da OnCall · prévia com dados de exemplo</p><h1 style="margin: 4px 0 0; font-family: Outfit, sans-serif; font-size: 32px; letter-spacing: -.02em">Central Claude</h1></header>
+<header><p style="margin: 0; color: #5d5d58">O coração da OnCall · sem IA, direto da planilha</p><h1 style="margin: 4px 0 0; font-family: Outfit, sans-serif; font-size: 32px; letter-spacing: -.02em">Central Claude</h1></header>
 <div style="background: #0b0b0b; color: #ffffff; border-radius: 22px; padding: 24px; display: flex; gap: 18px; align-items: flex-start">
 <span style="width: 48px; height: 48px; border-radius: 14px; background: #16a34a; display: grid; place-items: center; flex: none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0112 6a5.5 5.5 0 019.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
-<div><p style="margin: 0; color: #4ade80; font-weight: 600; font-size: 13px">Resumo de hoje</p><p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5">Você tem <b>R$ 800 atrasados</b> da Vértice Imóveis, <b>3 leads</b> do Instagram esperando resposta há mais de 24h e a proposta do <b>Studio Bella</b> pronta para revisar. O fluxo de caixa de janeiro fecha positivo em <b>R$ 9.200</b> se as parcelas entrarem no prazo.</p></div>
+<div><p style="margin: 0; color: #4ade80; font-weight: 600; font-size: 13px">Resumo de hoje</p><p style="margin: 0; line-height: 1.6">{{ resumo }}</p></div>
 </div>
 <div style="display: flex; justify-content: space-between; align-items: center"><h2 style="margin: 0; font-family: Outfit, sans-serif; font-size: 19px">O que o Claude pode fazer agora</h2><span style="font-size: 13px; color: #5d5d58">Você aprova antes de qualquer envio</span></div>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
@@ -61,21 +61,31 @@ a{color:inherit;text-decoration:none}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
 class Component extends DCLogic {
-constructor(props) { super(props); this.state = { txt: '', feito: {}, msgs: [['c', 'Bom dia, Stella! Já li a planilha de leads, o funil e o financeiro. Quer que eu comece pela cobrança da Vértice?']] }; }
+constructor(props) { super(props); this.state = { txt: '', msgs: [['c', 'O chat com o Claude ainda não está ligado. Quando entrar, vai ter limite de custo definido por você.']] }; }
+componentDidMount() { this._off = window.OC.on(() => this.setState({ _t: Date.now() })); }
+componentWillUnmount() { this._off && this._off(); }
 renderVals() {
-const st = this.state; const set = (o) => this.setState(o);
+const st = this.state; const set = (o) => this.setState(o); const OC = window.OC; const DB = OC.db(); const H = OC.hoje();
+const ativos = DB.Leads.filter((l) => l.etapa !== 'Fechado' && l.etapa !== 'Perdido');
+const atras = ativos.filter((l) => l.proximo_contato && l.proximo_contato < H).length;
+const hoje = ativos.filter((l) => l.proximo_contato === H).length;
+const semResp = ativos.filter((l) => l.status === 'Sem resposta').length;
+const novos = ativos.filter((l) => l.tipo === 'Prospecção' && (l.status || 'Novo') === 'Novo').length;
+const prop = ativos.filter((l) => l.etapa === 'Proposta enviada').length;
+const go = (p) => () => { location.href = '/sistema/' + p; };
 const A = [
- ['Financeiro', 'Cobrar parcela atrasada', 'Mensagem educada para a Vértice Imóveis lembrando os R$ 800 de 15/12.', 'Escrever mensagem', ['#e3f3e7', '#15803d']],
- ['Funil', 'Revisar proposta do Studio Bella', 'Proposta de site montada com o modelo da OnCall e os dados do diagnóstico.', 'Abrir rascunho', ['#fdf3dc', '#8a5a00']],
- ['Leads', 'Responder leads do Instagram', '3 respostas prontas, uma para cada lead, para você revisar antes de enviar.', 'Ver respostas', ['#e6eefc', '#1d4ed8']],
- ['Documentos', 'Gerar contrato do Buffet Sabor & Festa', 'Contrato a partir do modelo, com valor, prazo e 50% de entrada.', 'Gerar contrato', ['#efeee9', '#3d3d39']],
- ['Prospecção', 'Encontrar novos prospects', 'Negócios de Juiz de Fora sem site, separados por segmento, direto na planilha.', 'Buscar prospects', ['#e6eefc', '#1d4ed8']],
- ['Relatório', 'Fechamento de dezembro', 'Resumo de entradas, saídas, lucro e clientes que mais compraram.', 'Montar relatório', ['#e3f3e7', '#15803d']],
-];
-const acoes = A.map((a, i) => { const f = !!st.feito[i]; return { area: a[0], t: a[1], d: a[2], bg: a[4][0], fg: a[4][1], status: f ? 'Pronto para aprovar' : 'Sugerido', bt: f ? '✓ Pronto' : a[3], btBg: f ? '#e3f3e7' : '#0b0b0b', btFg: f ? '#15803d' : '#ffffff', run: () => set({ feito: Object.assign({}, st.feito, { [i]: true }), msgs: st.msgs.concat([['c', 'Pronto: ' + a[1].toLowerCase() + '. Está esperando a sua aprovação.']]) }) }; });
-const enviar = () => { const v = st.txt.trim(); if (!v) return; set({ txt: '', msgs: st.msgs.concat([['u', v], ['c', 'Na versão funcionando eu respondo com os dados reais da OnCall. Nesta prévia, a resposta é só um exemplo.']]) }); };
+ ['Leads', 'Falar com quem está atrasado', atras + ' leads com contato atrasado.', atras, 'leads'],
+ ['Leads', 'Contatos de hoje', hoje + ' leads marcados para hoje.', hoje, 'leads'],
+ ['Prospecção', 'Abordar perfis novos', novos + ' perfis em prospecção ainda sem contato.', novos, 'leads'],
+ ['Leads', 'Retomar quem não respondeu', semResp + ' leads sem resposta.', semResp, 'leads'],
+ ['Funil', 'Cobrar retorno das propostas', prop + ' propostas enviadas esperando resposta.', prop, 'funil'],
+].filter((a) => a[3] > 0);
+const cores = { 'Leads': ['#e6eefc', '#1d4ed8'], 'Prospecção': ['#e6eefc', '#1d4ed8'], 'Funil': ['#fdf3dc', '#8a5a00'] };
+const acoes = A.map((a) => ({ area: a[0], t: a[1], d: a[2], bg: cores[a[0]][0], fg: cores[a[0]][1], status: 'Para hoje', bt: 'Abrir', btBg: '#0b0b0b', btFg: '#ffffff', run: go(a[4]) }));
+const resumo = A.length ? 'Hoje: ' + A.map((a) => a[2].replace('.', '')).join(' · ') + '.' : 'Nada pendente nos leads e no funil por enquanto. Cadastre perfis em Leads e prospecção para começar.';
+const enviar = () => { const v = st.txt.trim(); if (!v) return; set({ txt: '', msgs: st.msgs.concat([['u', v], ['c', 'O chat ainda não está ligado. Por enquanto, este resumo vem direto da sua planilha.']]) }); };
 const msgs = st.msgs.map((m) => ({ t: m[1], al: m[0] === 'u' ? 'flex-end' : 'flex-start', bg: m[0] === 'u' ? '#0b0b0b' : '#f3f2ee', fg: m[0] === 'u' ? '#ffffff' : '#0b0b0b' }));
-return { acoes, msgs, txt: st.txt, setTxt: (e) => set({ txt: e.target.value }), enviar, conexoes: ['Planilha de leads', 'Financeiro', 'Funil', 'Documentos'] };
+return { acoes, resumo, msgs, txt: st.txt, setTxt: (e) => set({ txt: e.target.value }), enviar, conexoes: ['Planilha de leads', 'Funil', 'Documentos'] };
 }
 }
 </script>

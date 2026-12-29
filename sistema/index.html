@@ -52,7 +52,7 @@ a{color:inherit;text-decoration:none}
 </section>
 <section style="display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; flex: 1; min-height: 0">
 <div style="background: #ffffff; border: 1px solid #e2e1db; border-radius: 20px; padding: 22px; display: flex; flex-direction: column">
-<div style="display: flex; justify-content: space-between; align-items: center"><h2 style="margin: 0; font-family: Outfit, sans-serif; font-size: 19px">Entradas x saídas</h2><span style="color: #5d5d58; font-size: 13px">Últimos 6 meses</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center"><h2 style="margin: 0; font-family: Outfit, sans-serif; font-size: 19px">Vendas fechadas</h2><span style="color: #5d5d58; font-size: 13px">Últimos 6 meses · saídas entram com o Financeiro</span></div>
 <div style="flex: 1; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; align-items: end; padding: 20px 6px 0">
 <sc-for list="{{ meses }}" as="m" hint-placeholder-count="6"><div style="display: flex; flex-direction: column; align-items: center; gap: 8px; height: 100%; justify-content: flex-end"><div style="display: flex; gap: 6px; align-items: flex-end; height: 220px"><span style="width: 22px; height: {{ m.e }}; background: #16a34a; border-radius: 6px 6px 2px 2px"></span><span style="width: 22px; height: {{ m.s }}; background: #0b0b0b; border-radius: 6px 6px 2px 2px"></span></div><span style="font-size: 12px; color: #5d5d58">{{ m.n }}</span></div></sc-for>
 </div>
@@ -78,7 +78,11 @@ componentDidMount() { this._off = window.OC.on(() => this.setState({ _t: Date.no
 componentWillUnmount() { this._off && this._off(); }
 renderVals() {
 const st = this.state; const set = (o) => this.setState(o); const OC = window.OC; const DB = OC.db(); const H = OC.hoje();
-const meses = [['Jul', 40, 22], ['Ago', 52, 25], ['Set', 48, 30], ['Out', 66, 28], ['Nov', 72, 34], ['Dez', 88, 31]].map((m) => ({ n: m[0], e: m[1] + '%', s: m[2] + '%' }));
+const MN = ['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez']; const d0 = new Date();
+const ult = [5,4,3,2,1,0].map((k) => { const d = new Date(d0.getFullYear(), d0.getMonth() - k, 1); return { n: MN[d.getMonth()], mm: String(d.getMonth() + 1).padStart(2, '0') }; });
+const somaMes = (mm) => DB.Leads.filter((l) => l.etapa === 'Fechado' && String(l.atualizado_em).slice(5, 7) === mm).reduce((a, l) => a + OC.num(l.valor), 0);
+const vals = ult.map((u) => somaMes(u.mm)); const mx = Math.max(1, ...vals);
+const meses = ult.map((u, i) => ({ n: u.n, e: Math.round(100 * vals[i] / mx) + '%', s: '0%' }));
 const tagC = { 'Financeiro': ['#e3f3e7', '#15803d'], 'Funil': ['#fdf3dc', '#8a5a00'], 'Leads': ['#e6eefc', '#1d4ed8'], 'Documentos': ['#efeee9', '#3d3d39'], 'Minha': ['#efeee9', '#3d3d39'] };
 const priC = ['#c8c7bf', '#c8c7bf', '#f59e0b', '#ef4444'];
 const prazoTxt = (p) => !p ? 'Sem prazo' : p < H ? 'Atrasada desde ' + OC.dm(p) : p === H ? 'Hoje' : OC.dm(p);

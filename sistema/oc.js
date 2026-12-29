@@ -3,7 +3,7 @@
   var PLANILHA = 'https://docs.google.com/spreadsheets/d/1LH1kPGANbbuy1OTML9c2x8XHKGuXCqJroA6F-Ad6dAs/edit';
   var cfg = null; try { cfg = JSON.parse(localStorage.getItem('oc_cfg') || 'null'); } catch (e) {}
   (function () { var h = new URLSearchParams(location.hash.slice(1)); if (h.get('u') && h.get('k')) { cfg = { url: h.get('u'), senha: h.get('k') }; localStorage.setItem('oc_cfg', JSON.stringify(cfg)); localStorage.removeItem('oc_db'); history.replaceState(null, '', location.pathname); } })();
-  var db = { Leads: [], Tarefas: [] }; try { db = JSON.parse(localStorage.getItem('oc_db') || 'null') || db; } catch (e) {}
+  var db = { Leads: [], Tarefas: [], Documentos: [] }; try { db = JSON.parse(localStorage.getItem('oc_db') || 'null') || db; } catch (e) {}
   var subs = [], syncTxt = cfg ? 'Atualizando…' : 'Não conectado', lastSync = 0;
   function emit() { try { localStorage.setItem('oc_db', JSON.stringify(db)); } catch (e) {} subs.forEach(function (f) { try { f(); } catch (e) { console.error(e); } }); }
   function api(body) {
@@ -16,7 +16,7 @@
   function carregar() {
     if (!cfg) return Promise.resolve();
     syncTxt = 'Atualizando…'; emit();
-    return api({ acao: 'tudo' }).then(function (j) { db = { Leads: j.Leads, Tarefas: j.Tarefas }; lastSync = Date.now(); syncTxt = 'Sincronizado agora'; emit(); })
+    return api({ acao: 'tudo' }).then(function (j) { db = { Leads: j.Leads, Tarefas: j.Tarefas, Documentos: j.Documentos || [] }; lastSync = Date.now(); syncTxt = 'Sincronizado agora'; emit(); })
       .catch(function (e) { syncTxt = 'Sem conexão'; emit(); toast(e.message); });
   }
   function salvar(aba, d) {
@@ -67,7 +67,7 @@
       '<div class="ac"><span></span><button class="p">Entrar</button></div>', function (f, close) {
         var er = f.querySelector('.er'); var u = f.url.value.trim(); if (!/^https:\/\/script\.google\.com\/.+\/exec/.test(u)) { er.textContent = 'Esse não é o link certo. Use o link que aparece depois de Implantar no Apps Script, começa com script.google.com e termina em /exec.'; return; }
         cfg = { url: u, senha: f.senha.value }; er.textContent = 'Conferindo…';
-        api({ acao: 'tudo' }).then(function (j) { localStorage.setItem('oc_cfg', JSON.stringify(cfg)); db = { Leads: j.Leads, Tarefas: j.Tarefas }; lastSync = Date.now(); syncTxt = 'Sincronizado agora'; emit(); close(); addSair(); })
+        api({ acao: 'tudo' }).then(function (j) { localStorage.setItem('oc_cfg', JSON.stringify(cfg)); db = { Leads: j.Leads, Tarefas: j.Tarefas, Documentos: j.Documentos || [] }; lastSync = Date.now(); syncTxt = 'Sincronizado agora'; emit(); close(); addSair(); })
           .catch(function (e) { er.textContent = e.message === 'Failed to fetch' ? 'Não consegui abrir o link. Confira se é o link /exec da implantação.' : e.message; cfg = null; });
       });
     w.dataset.lock = 1;
@@ -110,6 +110,19 @@
     var del = document.querySelector('.ocx [data-del]');
     if (del) del.onclick = function () { if (confirm('Apagar da planilha?')) { apagar('Leads', l.id); del.closest('.ocx').remove(); } };
   }
+  var PASTAS = ['Contratos', 'Propostas', 'Processos', 'Modelos'];
+  function editarDoc(dc, preset) {
+    dc = Object.assign({ pasta: 'Contratos', status: 'Ativo' }, preset || {}, dc || {}); var novo = !dc.id;
+    modal('<h2>' + (novo ? 'Novo documento' : 'Editar documento') + '</h2>' +
+      '<label>Nome<input name="nome" required value="' + esc(dc.nome) + '" placeholder="Ex.: Contrato · Barbearia do Zé"></label>' +
+      '<div class="g2"><label>Pasta<select name="pasta">' + opts(PASTAS, dc.pasta) + '</select></label><label>Cliente<input name="cliente" value="' + esc(dc.cliente) + '" placeholder="OnCall ou nome do cliente"></label></div>' +
+      '<label>Link (Google Drive, Docs ou outro)<input name="link" type="url" value="' + esc(dc.link) + '" placeholder="https://…"></label>' +
+      '<div class="g2"><label>Status<select name="status">' + opts(['Ativo', 'Rascunho', 'Enviado', 'Assinado'], dc.status) + '</select></label><label>Data<input name="data" type="date" value="' + esc(dc.data || hoje()) + '"></label></div>' +
+      '<div class="ac">' + (novo ? '<span></span>' : '<button type="button" data-del>Apagar</button>') + '<span style="display:flex;gap:8px"><button type="button" data-x>Fechar</button><button class="p">Salvar</button></span></div>',
+      function (f, close) { var d = Object.assign({}, dc); ['nome', 'pasta', 'cliente', 'link', 'status', 'data'].forEach(function (k) { d[k] = f[k].value.trim(); }); salvar('Documentos', d); close(); });
+    var del = document.querySelector('.ocx [data-del]');
+    if (del) del.onclick = function () { if (confirm('Tirar este documento do sistema? O arquivo continua onde está.')) { apagar('Documentos', dc.id); del.closest('.ocx').remove(); } };
+  }
   function moverEtapa(l, etapa) {
     var d = Object.assign({}, l, { etapa: etapa, tipo: etapa ? 'Lead' : l.tipo });
     if (etapa === 'Fechado' && l.etapa !== 'Fechado') { d.status = 'Em conversa'; hist(d, 'Fechou negócio'); toast('Virou cliente'); }
@@ -120,7 +133,7 @@
   window.OC = {
     db: function () { return db; }, sync: function () { return syncTxt; }, hoje: hoje, dm: dm, hist: hist,
     on: function (f) { subs.push(f); return function () { subs = subs.filter(function (x) { return x !== f; }); }; },
-    salvar: salvar, apagar: apagar, carregar: carregar, editarLead: editarLead, moverEtapa: moverEtapa, toast: toast,
+    salvar: salvar, apagar: apagar, editarDoc: editarDoc, abrir: function (u) { if (u) window.open(u, '_blank', 'noopener'); }, carregar: carregar, editarLead: editarLead, moverEtapa: moverEtapa, toast: toast,
     planilha: function () { window.open(PLANILHA, '_blank', 'noopener'); },
     num: function (v) { return parseFloat(String(v || '').replace(/[^\d,.-]/g, '').replace(/\.(?=\d{3})/g, '').replace(',', '.')) || 0; },
     brl: function (v) { return 'R$ ' + Math.round(v).toLocaleString('pt-BR'); }

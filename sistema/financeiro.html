@@ -41,46 +41,38 @@ a{color:inherit;text-decoration:none}
 </aside>
 <main style="flex: 1; padding: 30px 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; min-width: 0">
 <header style="display: flex; justify-content: space-between; align-items: center; gap: 20px">
-<div><p style="margin: 0; color: #5d5d58">Dezembro de 2026</p><h1 style="margin: 4px 0 0; font-family: Outfit, sans-serif; font-size: 32px; letter-spacing: -.02em">Financeiro</h1></div>
+<div><p style="margin: 0; color: #5d5d58">Ainda sem lançamentos · entra numa próxima etapa</p><h1 style="margin: 4px 0 0; font-family: Outfit, sans-serif; font-size: 32px; letter-spacing: -.02em">Financeiro</h1></div>
 <div style="display: flex; gap: 10px; align-items: center"><button type="button" onClick="{{ noop }}" style="padding: 12px 18px; border-radius: 999px; font-weight: 600; font: 600 14px 'Plus Jakarta Sans', sans-serif; cursor: pointer; background: none; border: 1.5px solid #0b0b0b; color: #0b0b0b">Exportar</button><button type="button" onClick="{{ noop }}" style="padding: 12px 18px; border-radius: 999px; font-weight: 600; font: 600 14px 'Plus Jakarta Sans', sans-serif; cursor: pointer; background: #0b0b0b; color: #ffffff; border: 0">+ Lançamento</button></div>
 </header>
 <section style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
-<div style="background: #0b0b0b; color: #ffffff; border-radius: 20px; padding: 20px"><p style="margin: 0; color: #a3a3a3">Saldo em conta</p><p style="margin: 8px 0 0; font-family: Outfit, sans-serif; font-size: 28px; font-weight: 700">R$ 18.240</p></div>
-<div style="background: #ffffff; border: 1px solid #e2e1db; border-radius: 20px; padding: 20px"><p style="margin: 0; color: #5d5d58">Entradas do mês</p><p style="margin: 8px 0 0; font-family: Outfit, sans-serif; font-size: 28px; font-weight: 700; color: #15803d">R$ 12.400</p></div>
-<div style="background: #ffffff; border: 1px solid #e2e1db; border-radius: 20px; padding: 20px"><p style="margin: 0; color: #5d5d58">Saídas do mês</p><p style="margin: 8px 0 0; font-family: Outfit, sans-serif; font-size: 28px; font-weight: 700">R$ 2.310</p></div>
-<div style="background: #ffffff; border: 1px solid #e2e1db; border-radius: 20px; padding: 20px"><p style="margin: 0; color: #5d5d58">A receber (30 dias)</p><p style="margin: 8px 0 0; font-family: Outfit, sans-serif; font-size: 28px; font-weight: 700">R$ 6.800</p></div>
+<div style="background: #0b0b0b; color: #ffffff; border-radius: 20px; padding: 20px"><p style="margin: 0; color: #a3a3a3">Saldo em conta</p><p style="margin: 8px 0 0; font-family: Outfit, sans-serif; font-size: 28px; font-weight: 700">R$ 0</p></div>
+<div style="background: #ffffff; border: 1px solid #e2e1db; border-radius: 20px; padding: 20px"><p style="margin: 0; color: #5d5d58">Entradas do mês</p><p style="margin: 8px 0 0; font-family: Outfit, sans-serif; font-size: 28px; font-weight: 700; color: #15803d">R$ 0</p></div>
+<div style="background: #ffffff; border: 1px solid #e2e1db; border-radius: 20px; padding: 20px"><p style="margin: 0; color: #5d5d58">Saídas do mês</p><p style="margin: 8px 0 0; font-family: Outfit, sans-serif; font-size: 28px; font-weight: 700">R$ 0</p></div>
+<div style="background: #ffffff; border: 1px solid #e2e1db; border-radius: 20px; padding: 20px"><p style="margin: 0; color: #5d5d58">A receber (30 dias)</p><p style="margin: 8px 0 0; font-family: Outfit, sans-serif; font-size: 28px; font-weight: 700">R$ 0</p></div>
 </section>
 <div role="tablist" style="display: flex; gap: 6px; background: #e8e7e1; padding: 5px; border-radius: 999px; align-self: flex-start"><sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4"><button type="button" role="tab" aria-selected="{{ t.sel }}" onClick="{{ t.pick }}" style="border: 0; cursor: pointer; padding: 10px 18px; border-radius: 999px; font: 600 14px 'Plus Jakarta Sans', sans-serif; background: {{ t.bg }}; color: {{ t.fg }}">{{ t.label }}</button></sc-for></div>
 <sc-if value="{{ isTable }}" hint-placeholder-val="{{ true }}"><div style="background: #ffffff; border: 1px solid #e2e1db; border-radius: 20px; overflow: hidden; flex: 1; min-height: 0">
 <table style="width: 100%; border-collapse: collapse"><thead><tr><sc-for list="{{ cols }}" as="c" hint-placeholder-count="5"><th style="text-align: left; font-weight: 600; color: #5d5d58; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; padding: 12px 16px; border-bottom: 1px solid #e2e1db; background: #faf9f6">{{ c }}</th></sc-for></tr></thead>
-<tbody><sc-for list="{{ rows }}" as="r" hint-placeholder-count="7"><tr><td style="padding: 12px 16px; border-bottom: 1px solid #efeee9; color: #5d5d58">{{ r.a }}</td><td style="padding: 12px 16px; border-bottom: 1px solid #efeee9; font-weight: 600">{{ r.b }}</td><td style="padding: 12px 16px; border-bottom: 1px solid #efeee9; color: #5d5d58">{{ r.c }}</td><td style="padding: 12px 16px; border-bottom: 1px solid #efeee9; font-weight: 700; color: {{ r.vc }}">{{ r.v }}</td><td style="padding: 12px 16px; border-bottom: 1px solid #efeee9"><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: {{ r.stBg }}; color: {{ r.stFg }}">{{ r.st }}</span></td></tr></sc-for></tbody></table>
+<tbody><sc-for list="{{ rows }}" as="r" hint-placeholder-count="7"><tr><td style="padding: 12px 16px; border-bottom: 1px solid #efeee9; color: #5d5d58">{{ r.a }}</td><td style="padding: 12px 16px; border-bottom: 1px solid #efeee9; font-weight: 600">{{ r.b }}</td><td style="padding: 12px 16px; border-bottom: 1px solid #efeee9; color: #5d5d58">{{ r.c }}</td><td style="padding: 12px 16px; border-bottom: 1px solid #efeee9; font-weight: 700; color: {{ r.vc }}">{{ r.v }}</td><td style="padding: 12px 16px; border-bottom: 1px solid #efeee9"><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: {{ r.stBg }}; color: {{ r.stFg }}">{{ r.st }}</span></td></tr></sc-for></tbody></table><p style="margin: 0; padding: 40px 20px; text-align: center; color: #5d5d58">Nenhum lançamento ainda.</p>
 </div></sc-if>
 <sc-if value="{{ isRep }}" hint-placeholder-val="{{ false }}"><div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; flex: 1; min-height: 0">
 <div style="background: #ffffff; border: 1px solid #e2e1db; border-radius: 20px; padding: 22px"><h2 style="margin: 0; font-family: Outfit, sans-serif; font-size: 19px">Faturamento por serviço · 2026</h2><div style="display: grid; gap: 16px; margin-top: 22px"><sc-for list="{{ porServ }}" as="p" hint-placeholder-count="3"><div><div style="display: flex; justify-content: space-between; font-weight: 600"><span>{{ p.n }}</span><span>{{ p.v }}</span></div><div style="height: 12px; border-radius: 999px; background: #efeee9; margin-top: 8px; overflow: hidden"><div style="height: 100%; width: {{ p.w }}; background: {{ p.c }}; border-radius: 999px"></div></div></div></sc-for></div></div>
 <div style="background: #ffffff; border: 1px solid #e2e1db; border-radius: 20px; padding: 22px"><h2 style="margin: 0; font-family: Outfit, sans-serif; font-size: 19px">Maiores clientes</h2><sc-for list="{{ porCli }}" as="p" hint-placeholder-count="4"><div style="display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #efeee9"><span style="font-weight: 600">{{ p.n }}</span><span>{{ p.v }}</span></div></sc-for></div>
 </div></sc-if>
-<p style="margin: 0; font-size: 12px; color: #5d5d58">Prévia com dados de exemplo.</p>
+
 </main>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
 class Component extends DCLogic {
 constructor(props) { super(props); this.state = { tab: 0 }; }
+componentDidMount() { this._off = window.OC.on(() => this.setState({ _t: Date.now() })); }
+componentWillUnmount() { this._off && this._off(); }
 renderVals() {
 const st = this.state;
-const mkTabs = (names, cur, key) => names.map((n, i) => ({ label: n, sel: i === cur ? 'true' : 'false', bg: i === cur ? '#0b0b0b' : 'transparent', fg: i === cur ? '#ffffff' : '#3d3d39', pick: () => this.setState({ [key]: i }) }));
-const tone = (s) => ({ 'Pago': ['#e3f3e7', '#15803d'], 'Recebido': ['#e3f3e7', '#15803d'], 'Assinado': ['#e3f3e7', '#15803d'], 'Fechado': ['#e3f3e7', '#15803d'], 'Pendente': ['#fdf3dc', '#8a5a00'], 'A vencer': ['#fdf3dc', '#8a5a00'], 'Enviado': ['#e6eefc', '#1d4ed8'], 'Em conversa': ['#e6eefc', '#1d4ed8'], 'Atrasado': ['#fde7e7', '#b42318'], 'Novo': ['#efeee9', '#3d3d39'], 'Rascunho': ['#efeee9', '#3d3d39'], 'Sem resposta': ['#efeee9', '#3d3d39'] })[s] || ['#efeee9', '#3d3d39'];
-const withTone = (o, k) => Object.assign(o, { [k + 'Bg']: tone(o[k])[0], [k + 'Fg']: tone(o[k])[1] });
-const sets = [
- [['Data', 'Descrição', 'Categoria', 'Valor', 'Status'], [['22/12', 'Clínica Lumi · 1ª parcela', 'Sistema', '+ R$ 1.900', 'Recebido'], ['20/12', 'Braz Coffee · entrada 50%', 'Sistema', '+ R$ 2.500', 'Recebido'], ['18/12', 'Hospedagem Vercel', 'Ferramentas', '− R$ 110', 'Pago'], ['15/12', 'Churrasco na Brasa · site', 'Site', '+ R$ 3.200', 'Recebido'], ['12/12', 'Supabase', 'Ferramentas', '− R$ 130', 'Pago'], ['10/12', 'Automação Padaria Trigo de Ouro', 'Automação', '+ R$ 1.800', 'Recebido'], ['05/12', 'Domínios (3)', 'Ferramentas', '− R$ 210', 'Pago']]],
- [['Vencimento', 'Cliente', 'Parcela', 'Valor', 'Status'], [['28/12', 'Clínica Lumi', '2ª de 2 · entrega', 'R$ 1.900', 'A vencer'], ['05/01', 'Braz Coffee', '50% na entrega', 'R$ 2.500', 'A vencer'], ['10/01', 'Viola, Pagode & Torresmo', '50% de entrada', 'R$ 1.600', 'Pendente'], ['15/12', 'Vértice Imóveis', '50% na entrega', 'R$ 800', 'Atrasado']]],
- [['Vencimento', 'Conta', 'Categoria', 'Valor', 'Status'], [['30/12', 'Canva Pro', 'Ferramentas', 'R$ 35', 'A vencer'], ['02/01', 'Google Workspace', 'Ferramentas', 'R$ 28', 'A vencer'], ['08/01', 'Contador', 'Serviços', 'R$ 350', 'A vencer'], ['18/01', 'Hospedagem Vercel', 'Ferramentas', 'R$ 110', 'A vencer']]],
-];
-const isRep = st.tab === 3; const set = sets[Math.min(st.tab, 2)];
-const rows = set[1].map((r) => withTone({ a: r[0], b: r[1], c: r[2], v: r[3], vc: r[3].indexOf('−') === 0 ? '#0b0b0b' : (st.tab === 0 ? '#15803d' : '#0b0b0b'), st: r[4] }, 'st'));
-return { noop: () => {}, tabs: mkTabs(['Lançamentos', 'A receber', 'A pagar', 'Relatórios'], st.tab, 'tab'), isTable: !isRep, isRep, cols: set[0], rows,
- porServ: [['Sites', 'R$ 28.600', '78%', '#16a34a'], ['Sistemas', 'R$ 36.400', '100%', '#0b0b0b'], ['Automações', 'R$ 14.200', '39%', '#4ade80']].map((p) => ({ n: p[0], v: p[1], w: p[2], c: p[3] })),
- porCli: [['Braz Coffee', 'R$ 5.000'], ['Clínica Lumi', 'R$ 3.800'], ['Churrasco na Brasa', 'R$ 3.200'], ['Viola, Pagode & Torresmo', 'R$ 3.200'], ['Padaria Trigo de Ouro', 'R$ 1.800']].map((p) => ({ n: p[0], v: p[1] })) };
+const mkTabs = (names, cur) => names.map((n, i) => ({ label: n, sel: i === cur ? 'true' : 'false', bg: i === cur ? '#0b0b0b' : 'transparent', fg: i === cur ? '#ffffff' : '#3d3d39', pick: () => this.setState({ tab: i }) }));
+const cols = [['Data', 'Descrição', 'Categoria', 'Valor', 'Status'], ['Vencimento', 'Cliente', 'Parcela', 'Valor', 'Status'], ['Vencimento', 'Conta', 'Categoria', 'Valor', 'Status']][Math.min(st.tab, 2)];
+return { noop: () => {}, tabs: mkTabs(['Lançamentos', 'A receber', 'A pagar', 'Relatórios'], st.tab), isTable: st.tab !== 3, isRep: st.tab === 3, cols, rows: [], porServ: [], porCli: [] };
 }
 }
 </script>
