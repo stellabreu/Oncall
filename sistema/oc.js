@@ -64,7 +64,8 @@
       '<label>Link do Apps Script<input name="url" type="url" required placeholder="https://script.google.com/macros/s/…/exec"></label>' +
       '<label>Senha<input name="senha" type="password" required autocomplete="current-password"></label><div class="er"></div>' +
       '<div class="ac"><span></span><button class="p">Entrar</button></div>', function (f, close) {
-        cfg = { url: f.url.value.trim(), senha: f.senha.value }; var er = f.querySelector('.er'); er.textContent = 'Conferindo…';
+        var er = f.querySelector('.er'); var u = f.url.value.trim(); if (!/^https:\/\/script\.google\.com\/.+\/exec/.test(u)) { er.textContent = 'Esse não é o link certo. Use o link que aparece depois de Implantar no Apps Script, começa com script.google.com e termina em /exec.'; return; }
+        cfg = { url: u, senha: f.senha.value }; er.textContent = 'Conferindo…';
         api({ acao: 'tudo' }).then(function (j) { localStorage.setItem('oc_cfg', JSON.stringify(cfg)); db = { Leads: j.Leads, Tarefas: j.Tarefas }; lastSync = Date.now(); syncTxt = 'Sincronizado agora'; emit(); close(); addSair(); })
           .catch(function (e) { er.textContent = e.message === 'Failed to fetch' ? 'Não consegui abrir o link. Confira se é o link /exec da implantação.' : e.message; cfg = null; });
       });
