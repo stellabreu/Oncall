@@ -2,6 +2,7 @@
 (function () {
   var PLANILHA = 'https://docs.google.com/spreadsheets/d/1LH1kPGANbbuy1OTML9c2x8XHKGuXCqJroA6F-Ad6dAs/edit';
   var cfg = null; try { cfg = JSON.parse(localStorage.getItem('oc_cfg') || 'null'); } catch (e) {}
+  (function () { var h = new URLSearchParams(location.hash.slice(1)); if (h.get('u') && h.get('k')) { cfg = { url: h.get('u'), senha: h.get('k') }; localStorage.setItem('oc_cfg', JSON.stringify(cfg)); localStorage.removeItem('oc_db'); history.replaceState(null, '', location.pathname); } })();
   var db = { Leads: [], Tarefas: [] }; try { db = JSON.parse(localStorage.getItem('oc_db') || 'null') || db; } catch (e) {}
   var subs = [], syncTxt = cfg ? 'Atualizando…' : 'Não conectado', lastSync = 0;
   function emit() { try { localStorage.setItem('oc_db', JSON.stringify(db)); } catch (e) {} subs.forEach(function (f) { try { f(); } catch (e) { console.error(e); } }); }
@@ -60,9 +61,9 @@
     document.body.appendChild(w); var i = f.querySelector('input,select'); if (i) i.focus(); return w;
   }
   function login() {
-    var w = modal('<h2>Sistema OnCall</h2><p>Cole o link do Apps Script (termina em /exec) e a sua senha. Ficam salvos só neste aparelho.</p>' +
+    var w = modal('<h2>Sistema OnCall</h2><p>Para entrar, abra a planilha OnCall · Leads e Clientes e clique no menu <b>OnCall › Conectar o sistema</b>. Ou cole aqui o link e a chave.</p>' +
       '<label>Link do Apps Script<input name="url" type="url" required placeholder="https://script.google.com/macros/s/…/exec"></label>' +
-      '<label>Senha<input name="senha" type="password" required autocomplete="current-password"></label><div class="er"></div>' +
+      '<label>Chave de acesso<input name="senha" type="password" required autocomplete="off"></label><div class="er"></div>' +
       '<div class="ac"><span></span><button class="p">Entrar</button></div>', function (f, close) {
         var er = f.querySelector('.er'); var u = f.url.value.trim(); if (!/^https:\/\/script\.google\.com\/.+\/exec/.test(u)) { er.textContent = 'Esse não é o link certo. Use o link que aparece depois de Implantar no Apps Script, começa com script.google.com e termina em /exec.'; return; }
         cfg = { url: u, senha: f.senha.value }; er.textContent = 'Conferindo…';
